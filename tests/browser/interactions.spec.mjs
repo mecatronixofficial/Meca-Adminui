@@ -1,0 +1,18 @@
+import{test,expect}from'@playwright/test';import{existsSync,writeFileSync}from'node:fs';
+const widths=[320,375,390,768,1024,1440,1920];
+test('admin keyboard, history and unsaved case-study interactions without writes',async({browser,baseURL})=>{
+ test.skip(!existsSync('audit/admin-auth.local'),'No approved authenticated session is available.');
+ const context=await browser.newContext({storageState:'audit/admin-auth.local'});const page=await context.newPage();const checks=[];const writes=[];
+ await page.route('**/*',route=>{if(['GET','HEAD','OPTIONS'].includes(route.request().method()))return route.continue();writes.push({method:route.request().method(),path:new URL(route.request().url()).pathname});return route.abort()});
+ try{
+ await page.goto(baseURL+'/mec-admin/work');await expect(page.getByRole('heading',{name:'Works',exact:true})).toBeVisible();
+ const search=page.getByRole('searchbox');await search.fill('audit-nonmatching-query');await expect(page).toHaveURL(/search=audit-nonmatching-query/);await page.goBack();await expect(search).toHaveValue('');checks.push('search history restored');
+ await page.getByRole('button',{name:'New work',exact:true}).first().click();const modal=page.getByRole('dialog',{name:'New work',exact:true});await expect(modal).toBeVisible();await modal.getByRole('button',{name:'Close',exact:true}).focus();await page.keyboard.press('Shift+Tab');await expect(modal.getByRole('button',{name:'Create work',exact:true})).toBeFocused();checks.push('modal focus wraps');await modal.getByLabel(/^Title/).fill('Unsaved browser audit');await modal.getByRole('button',{name:'Add section',exact:true}).click();
+ for(const width of widths){await page.setViewportSize({width,height:1000});await page.waitForTimeout(100);expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),`No horizontal overflow at ${width}px`).toBe(true)}checks.push('dynamic sections fit every requested width');
+ await modal.getByRole('button',{name:'Cancel',exact:true}).click();await expect(page.getByRole('heading',{name:'Discard changes?',exact:true})).toBeVisible();await page.getByRole('button',{name:'Discard',exact:true}).click();await expect(modal).toBeHidden();checks.push('unsaved create cancelled without persistence');
+ await page.setViewportSize({width:375,height:1000});const opener=page.getByRole('button',{name:'Open menu',exact:true});await opener.click();await page.keyboard.press('Shift+Tab');await expect(page.getByRole('dialog').getByRole('button',{name:'Sign out',exact:true})).toBeFocused();await page.keyboard.press('Escape');await expect(opener).toBeFocused();checks.push('mobile Escape restores focus');
+ await page.goto(baseURL+'/mec-admin/reviews');const radio=page.getByRole('radio',{name:'All',exact:true});await radio.focus();await page.keyboard.press('ArrowRight');await expect(page.getByRole('radio',{name:'Pending',exact:true})).toHaveAttribute('aria-checked','true');checks.push('status filter keyboard selection');
+ await page.goto(baseURL+'/mec-admin/project-media');await page.getByRole('button',{name:'Edit work details',exact:true}).click();await expect(page.getByRole('dialog')).toBeVisible();for(const width of widths){await page.setViewportSize({width,height:1000});await page.waitForTimeout(100);expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),`No horizontal overflow at ${width}px`).toBe(true)}await page.getByRole('button',{name:'Cancel',exact:true}).click();checks.push('existing case-study detail modal responsive');
+ expect(writes).toEqual([]);writeFileSync('audit/admin-interactions.json',JSON.stringify({checks,writesAttempted:writes},null,2));
+ }finally{await context.close()}
+});

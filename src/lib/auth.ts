@@ -12,7 +12,7 @@ export function describeAuthError(error: unknown, fallback: string) {
 
 /** Only in-app admin paths are valid return targets after sign-in. */
 export const safeNext = (value: string | null) =>
-  value && value.startsWith("/mec-admin") && !value.startsWith("//") ? value : "/mec-admin";
+  value && /^\/mec-admin(?:\/|\?|$)/.test(value) ? value : "/mec-admin";
 
 const REMEMBER_KEY = "mecatronix-admin:email";
 

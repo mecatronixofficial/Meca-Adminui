@@ -15,6 +15,18 @@ npm install && npm run dev
 Open `http://localhost:5174`. API requests default to `/mec-api`; Vite proxies
 that path to `http://localhost:5000/mec-api` during development (and in `vite preview`).
 
+If Vite reports an HTTP proxy connection error for `/mec-api/auth/check_login`,
+make sure the backend is running at `VITE_API_PROXY_TARGET`. To use the deployed
+backend instead, set `VITE_API_PROXY_TARGET=https://mecaserver.vercel.app` in `.env`
+and restart Vite. Keep `VITE_API_BASE_URL=/mec-api` so authentication requests
+continue through the same-origin proxy. `.env.production` is not loaded by `dev`.
+
+If the work library reports that the website project list could not be loaded,
+check that `VITE_API_CUSTOMER_BASE_URL` points to a running public website. Set it
+to `https://www.mecatronix.one` in `.env` to use the deployed website, or start the
+local website on `http://localhost:3000`, then restart Vite. The website must serve
+`/api/portfolio` and allow cross-origin requests from the admin app.
+
 ## Scripts
 
 | Script      | What it does                                                         |
@@ -110,3 +122,19 @@ In development, error screens include the stack trace.
 Media uploads go directly to mec-api using short-lived upload permissions. Allow the admin origin through the backend's `ADMIN_URL`; `API_URL` must be reachable from the browser. Screenshots support JPEG, PNG, WebP and GIF up to 10 MB (30/project); videos support MP4/WebM up to 100 MB (10/project).
 
 Website content is stored by the existing backend. Configure its `SITE_REVALIDATE_URL` and `SITE_REVALIDATE_SECRET` to match the public website for immediate updates, with a 60-second cache fallback. Deploy the public website update before using the new catalog endpoint. The public website no longer hosts an admin login or `/api/admin` proxy.
+
+## Audit checks and deployment prerequisites
+
+The 28 November 2026 findings and verification limits are in `PROJECT_AUDIT_REPORT.md`.
+
+- `bun run check` runs lint, TypeScript and the production build.
+- `bun test tests/unit` runs request, validation, credential and CSV regressions.
+- `bunx playwright test` uses installed Google Chrome and serves the admin build on port 4184. Build first. Public checks default to the deployed website; set `AUDIT_PUBLIC_URL` for a local production build.
+- Authenticated browser checks are skipped unless an explicitly approved Playwright storage state exists at `audit/admin-auth.local`. It contains a live session: keep it ignored and delete it after testing. Every browser mutation request is blocked. Do not treat these checks as proof of saved CRUD operations.
+- To inspect the complete source inventory, run `bun scripts/audit-inventory.mjs . "<website-root>" "<backend-root>"`.
+
+Before deploying the accompanying backend changes, configure a trusted PostgreSQL `DB_SSL_CA`, take a backup, review/apply the additive `EnquiryMessageLength1795840000000` migration, and verify the migrated schema. Deploy the API publication changes before the public website, then deploy this admin build. Existing admin sessions will need to sign in again because credentials now bind the signed token to the current password hash.
+
+The advertised 100 MB project video limit needs direct-to-storage uploads or a suitable upload host. Vercel's default function request limit is smaller; even its optional 20 MiB beta is insufficient for 100 MB. The current upload-ticket flow still sends file bytes through the API function. Do not sign off large uploads without resolving that hosting constraint and testing isolated data.
+
+When `/health` returns Vercel `FUNCTION_INVOCATION_FAILED`, check the function startup logs and database/CA/environment configuration. Changing the browser URL or reloading cannot repair a failing backend function. The admin now presents a retryable unavailable screen for that response.

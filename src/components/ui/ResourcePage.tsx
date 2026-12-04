@@ -1,7 +1,9 @@
 import { Pencil, Plus, Trash2 } from "lucide-react";
 import { useEffect, useRef, useState, type FormEvent, type ReactNode } from "react";
+import { useSearchParams } from "react-router-dom";
 import { api, useApiData } from "../../api/api";
 import { cn } from "../../lib/cn";
+import { useUnsavedChanges } from "../../lib/useUnsavedChanges";
 import type { Paginated } from "../../lib/types";
 import { useFeedback } from "./feedback-context";
 import { emptyValues, toPayload, toValues, validate, type FieldDef, type Option, type Values } from "./fields";
@@ -63,13 +65,25 @@ const PAGE_SIZE = 20;
 /** Bump `refreshKey` to reload the list after a change made outside this component. */
 export function ResourcePage<T extends { id: string }>({ config, refreshKey = 0 }: { config: ResourceConfig<T>; refreshKey?: number }) {
   const { toast, confirm } = useFeedback();
-  const [page, setPage] = useState(1);
-  const [search, setSearch] = useState("");
-  const [filters, setFilters] = useState<Record<string, string>>({});
+  const [params, setParams] = useSearchParams();
+  const requestedPage = Number(params.get("page") ?? 1);
+  const page = Number.isSafeInteger(requestedPage) && requestedPage > 0 ? requestedPage : 1;
+  const search = params.get("search") ?? "";
+  const filters = Object.fromEntries((config.filters ?? []).map(filter => [filter.name, params.get(filter.name) ?? ""]));
+  const updateParams = (patch: Record<string, string>) => setParams(current => {
+    const next = new URLSearchParams(current);
+    for (const [key, value] of Object.entries(patch)) { if (value) next.set(key, value); else next.delete(key); }
+    return next;
+  });
+  const setPage = (value: number) => updateParams({ page: value === 1 ? "" : String(value) });
   const [editing, setEditing] = useState<{ row: T | null; values: Values } | null>(null);
   const [saving, setSaving] = useState(false);
+  const [uploads, setUploads] = useState(0);
+  const uploadChanged = (delta: number) => setUploads(count => Math.max(0, count + delta));
   const [formError, setFormError] = useState<string | null>(null);
   const initialValues = useRef("");
+  const dirty = !!editing && JSON.stringify(editing.values) !== initialValues.current;
+  useUnsavedChanges(dirty || saving || uploads > 0);
 
   const list = useApiData<Paginated<T>>(config.listPath, { page, limit: PAGE_SIZE, search, ...filters });
   const { reload } = list;
@@ -90,7 +104,7 @@ export function ResourcePage<T extends { id: string }>({ config, refreshKey = 0 
   };
 
   const closeForm = async () => {
-    if (saving || !editing) return;
+    if (saving || uploads || !editing) return;
     if (JSON.stringify(editing.values) !== initialValues.current) {
       const discard = await confirm({ title: "Discard changes?", message: "Your edits to this form haven't been saved.", confirmLabel: "Discard" });
       if (!discard) return;
@@ -100,7 +114,7 @@ export function ResourcePage<T extends { id: string }>({ config, refreshKey = 0 
 
   const submit = async (event: FormEvent) => {
     event.preventDefault();
-    if (!editing) return;
+    if (!editing || saving || uploads) return;
     const { row, values } = editing;
     const fields = fieldsFor(row);
     const problem = validate(fields, values);
@@ -152,8 +166,7 @@ export function ResourcePage<T extends { id: string }>({ config, refreshKey = 0 
   };
 
   const setFilter = (name: string, value: string) => {
-    setFilters({ ...filters, [name]: value });
-    setPage(1);
+    updateParams({ [name]: value, page: "" });
   };
 
   const canCreate = !!config.createPath && !!config.fields;
@@ -187,8 +200,7 @@ export function ResourcePage<T extends { id: string }>({ config, refreshKey = 0 
             value={search}
             placeholder={config.searchPlaceholder ?? `Search ${config.title.toLowerCase()}`}
             onChange={(value) => {
-              setSearch(value);
-              setPage(1);
+              updateParams({ search: value, page: "" });
             }}
           />
           {config.filters?.map((filter) =>
@@ -224,6 +236,7 @@ export function ResourcePage<T extends { id: string }>({ config, refreshKey = 0 
           )}
         </div>
 
+        {list.error && result && <div className="p-4"><Alert tone="warning">Couldn't refresh this list: {list.error} Showing the previous results. <button type="button" className="underline" onClick={list.reload}>Retry</button></Alert></div>}
         {list.error && !result ? (
           <ErrorState message={list.error} onRetry={list.reload} />
         ) : !result ? (
@@ -295,10 +308,10 @@ export function ResourcePage<T extends { id: string }>({ config, refreshKey = 0 
           size={config.formSize ?? "lg"}
           footer={
             <>
-              <Button variant="secondary" onClick={closeForm} disabled={saving}>
+              <Button variant="secondary" onClick={closeForm} disabled={saving || uploads > 0}>
                 Cancel
               </Button>
-              <Button type="submit" form="resource-form" loading={saving}>
+              <Button type="submit" form="resource-form" loading={saving} disabled={uploads > 0}>
                 {editing.row ? "Save changes" : (config.confirmCreate?.confirmLabel ?? `Create ${config.noun}`)}
               </Button>
             </>
@@ -310,7 +323,9 @@ export function ResourcePage<T extends { id: string }>({ config, refreshKey = 0 
                 <span className="font-medium">Couldn&apos;t save.</span> {formError}
               </Alert>
             )}
-            <FormFields fields={fieldsFor(editing.row)} values={editing.values} onChange={(values) => setEditing({ ...editing, values })} />
+            <fieldset disabled={saving || uploads > 0}>
+              <FormFields fields={fieldsFor(editing.row)} values={editing.values} onChange={(values) => setEditing({ ...editing, values })} onUploadStateChange={uploadChanged} />
+            </fieldset>
             {config.formExtra?.(editing.values)}
           </form>
         </Modal>

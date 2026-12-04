@@ -25,11 +25,12 @@ const fields = (row: Admin | null): FieldDef[] => [
     name: "password",
     label: row ? "New password" : "Password",
     type: "password",
+    minLength: 8,
     required: !row,
     autoComplete: "new-password",
     hint: row
-      ? "Leave blank to keep the current password. A new one is emailed to the admin."
-      : "At least 8 characters. It's emailed to the new admin with their sign-in link.",
+      ? "Leave blank to keep the current password. The admin receives a notification when it changes."
+      : "At least 8 characters. The admin receives an account notification and can use Forgot password to set their own password.",
   },
   { name: "img", label: "Photo", type: "image", folder: "admins" },
 ];

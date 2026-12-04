@@ -34,7 +34,7 @@ export default function Previews() {
     refreshCounts();
   };
 
-  const view = (id: string) => setParams({ open: id });
+  const view = (id: string) => setParams(current => { const next = new URLSearchParams(current); next.set("open", id); return next; });
 
   const setContacted = async (row: SitePreview, contacted: boolean) => {
     try {
@@ -115,7 +115,7 @@ export default function Previews() {
   };
 
   const close = () => {
-    setParams({}, { replace: true });
+    setParams(current => { const next = new URLSearchParams(current); next.delete("open"); return next; }, { replace: true });
     reload();
   };
 

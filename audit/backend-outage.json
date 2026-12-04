@@ -1,0 +1,23 @@
+[
+  {
+    "path": "/health",
+    "status": 500,
+    "contentType": "text/plain; charset=utf-8",
+    "platformError": "FUNCTION_INVOCATION_FAILED",
+    "body": "A server error has occurred\n\nFUNCTION_INVOCATION_FAILED\n\nbom1::n64jc-1795856524317-1b537664ebce\n"
+  },
+  {
+    "path": "/mec-api/auth/check_login",
+    "status": 500,
+    "contentType": "text/plain; charset=utf-8",
+    "platformError": "FUNCTION_INVOCATION_FAILED",
+    "body": "A server error has occurred\n\nFUNCTION_INVOCATION_FAILED\n\nbom1::blb27-1795856530733-87ccc750cf23\n"
+  },
+  {
+    "path": "/mec-api/project/all",
+    "status": 500,
+    "contentType": "text/plain; charset=utf-8",
+    "platformError": "FUNCTION_INVOCATION_FAILED",
+    "body": "A server error has occurred\n\nFUNCTION_INVOCATION_FAILED\n\nbom1::bjhxs-1795856537178-7036b63e69eb\n"
+  }
+]

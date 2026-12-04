@@ -17,6 +17,7 @@ interface BaseField {
   label: string;
   hint?: string;
   required?: boolean;
+  minLength?: number;
   /** Fields are half width on wide screens unless they hold long content. */
   wide?: boolean;
 }
@@ -105,7 +106,6 @@ export function toPayload(fields: FieldDef[], values: Values): Values {
       case "email":
       case "url":
       case "tel":
-      case "password":
       case "time":
       case "textarea":
         out[field.name] = typeof value === "string" ? value.trim() : value;
@@ -125,10 +125,33 @@ export function validate(fields: FieldDef[], values: Values, prefix = ""): strin
   for (const field of fields) {
     const value = values[field.name];
     const name = `${prefix}${field.label}`;
+    const text = typeof value === "string" ? (field.type === "password" ? value : value.trim()) : value == null ? "" : String(value);
+    if (field.type === "password" && new TextEncoder().encode(text).length > 72) return `${name}: use a shorter password.`;
+    if (!["switch", "group", "list", "images", "image"].includes(field.type)) {
+      if (field.required && !text) return `${name}: enter a value.`;
+      if (text && field.minLength && text.length < field.minLength) return `${name}: use at least ${field.minLength} characters.`;
+      if (text && "maxLength" in field && field.maxLength && text.length > field.maxLength) return `${name}: use at most ${field.maxLength} characters.`;
+      if (text && field.type === "email" && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(text)) return `${name}: enter a valid email address.`;
+      if (text && field.type === "url") {
+        try { if (!["https:", "http:"].includes(new URL(text).protocol)) return `${name}: use an http(s) URL.`; }
+        catch { return `${name}: enter a valid http(s) URL.`; }
+      }
+      if (text && field.type === "number") {
+        const number = Number(text);
+        if (!Number.isFinite(number)) return `${name}: enter a valid number.`;
+        if (field.min !== undefined && number < field.min) return `${name}: use ${field.min} or more.`;
+        if (field.max !== undefined && number > field.max) return `${name}: use ${field.max} or less.`;
+        const step = field.step ?? 1;
+        const distance = (number - (field.min ?? 0)) / step;
+        if (step > 0 && Math.abs(distance - Math.round(distance)) > 0.000001) return `${name}: use increments of ${step}.`;
+      }
+      if (text && field.type === "select" && !field.options.some(option => option.value === text)) return `${name}: choose a valid option.`;
+    }
     if (field.type === "image" && field.required && !value) return `${name}: upload an image.`;
     if (field.type === "images" && field.required && !(value as string[])?.length) return `${name}: add at least one image.`;
     if (field.type === "list" && field.required && !(value as string[])?.some((v) => v.trim())) return `${name}: add at least one.`;
     if (field.type === "group") {
+      if (value != null && !Array.isArray(value)) return `${name}: invalid sections.`;
       const items = (value as Values[]) ?? [];
       if ((field.min ?? 0) > items.length || (field.required && !items.length)) return `${name}: add at least ${Math.max(field.min ?? 1, 1)}.`;
       for (const [index, item] of items.entries()) {

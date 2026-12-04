@@ -1,0 +1,264 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Users\\sivak\\AppData\\Local\\Temp\\bunx-646365667-node-win-x64@22\\node_modules\\node-win-x64\\bin\\node.exe",
+      "D:\\Mecatronix Projects\\Meca AdminUi\\Meca-Adminui\\node_modules\\@playwright\\test\\cli.js",
+      "test"
+    ],
+    "configFile": "D:\\Mecatronix Projects\\Meca AdminUi\\Meca-Adminui\\playwright.config.mjs",
+    "rootDir": "D:/Mecatronix Projects/Meca AdminUi/Meca-Adminui/tests/browser",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "D:/Mecatronix Projects/Meca AdminUi/Meca-Adminui/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "D:/Mecatronix Projects/Meca AdminUi/Meca-Adminui/tests/browser",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 240000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "D:\\Mecatronix Projects\\Meca AdminUi\\Meca-Adminui\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "D:\\Mecatronix Projects\\Meca AdminUi\\Meca-Adminui\\tests\\browser",
+        "snapshotDir": "D:\\Mecatronix Projects\\Meca AdminUi\\Meca-Adminui\\tests\\browser",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 240000,
+        "use": {
+          "browserName": "chromium",
+          "channel": "chrome",
+          "baseURL": "http://localhost:4184",
+          "viewport": {
+            "width": 1440,
+            "height": 1000
+          },
+          "screenshot": "only-on-failure",
+          "trace": "off"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "audit/browser-results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.1",
+    "workers": 1,
+    "webServer": {
+      "command": "bun --bun node_modules/vite/bin/vite.js preview --host localhost --port 4184 --strictPort",
+      "url": "http://localhost:4184",
+      "reuseExistingServer": false,
+      "timeout": 30000
+    }
+  },
+  "suites": [
+    {
+      "title": "audit.spec.mjs",
+      "file": "audit.spec.mjs",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "anonymous users cannot open admin modules",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 24678,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T08:19:14.604Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "195cb0d734c7fb6d1c64-8b41abf31b32dc9b3b67",
+          "file": "audit.spec.mjs",
+          "line": 23,
+          "column": 1
+        },
+        {
+          "title": "authenticated admin modules: real read-only APIs, forms and responsive layouts",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 92497,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T08:19:39.788Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "195cb0d734c7fb6d1c64-f16b0b39f510fa87f384",
+          "file": "audit.spec.mjs",
+          "line": 37,
+          "column": 1
+        },
+        {
+          "title": "public website: every discovered static route and portfolio details",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 132349,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 3\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.\",\u001b[39m\n\u001b[31m+ ]\u001b[39m",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 3\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n    at D:\\Mecatronix Projects\\Meca AdminUi\\Meca-Adminui\\tests\\browser\\audit.spec.mjs:86:20",
+                    "location": {
+                      "file": "D:\\Mecatronix Projects\\Meca AdminUi\\Meca-Adminui\\tests\\browser\\audit.spec.mjs",
+                      "column": 20,
+                      "line": 86
+                    },
+                    "snippet": " \u001b[90m 84 |\u001b[39m     }\n \u001b[90m 85 |\u001b[39m     evidence\u001b[33m.\u001b[39mfailures\u001b[33m.\u001b[39mpush(\u001b[33m...\u001b[39merrors\u001b[33m.\u001b[39mmap(message\u001b[33m=>\u001b[39m({type\u001b[33m:\u001b[39m\u001b[32m'public-runtime'\u001b[39m\u001b[33m,\u001b[39mmessage})))\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 86 |\u001b[39m     expect(errors)\u001b[33m.\u001b[39mtoEqual([])\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 87 |\u001b[39m   }\u001b[36mfinally\u001b[39m{\u001b[36mawait\u001b[39m context\u001b[33m.\u001b[39mclose()\u001b[33m;\u001b[39m}\n \u001b[90m 88 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 89 |\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "D:\\Mecatronix Projects\\Meca AdminUi\\Meca-Adminui\\tests\\browser\\audit.spec.mjs",
+                        "column": 20,
+                        "line": 86
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 3\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n\n  84 |     }\n  85 |     evidence.failures.push(...errors.map(message=>({type:'public-runtime',message})));\n> 86 |     expect(errors).toEqual([]);\n     |                    ^\n  87 |   }finally{await context.close();}\n  88 | });\n  89 |\n    at D:\\Mecatronix Projects\\Meca AdminUi\\Meca-Adminui\\tests\\browser\\audit.spec.mjs:86:20"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T08:21:12.311Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "D:\\Mecatronix Projects\\Meca AdminUi\\Meca-Adminui\\test-results\\audit-public-website-every-badfe-route-and-portfolio-details\\test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "D:\\Mecatronix Projects\\Meca AdminUi\\Meca-Adminui\\test-results\\audit-public-website-every-badfe-route-and-portfolio-details\\error-context.md"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "D:\\Mecatronix Projects\\Meca AdminUi\\Meca-Adminui\\test-results\\audit-public-website-every-badfe-route-and-portfolio-details\\error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "D:\\Mecatronix Projects\\Meca AdminUi\\Meca-Adminui\\tests\\browser\\audit.spec.mjs",
+                    "column": 20,
+                    "line": 86
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "195cb0d734c7fb6d1c64-a3d8f8fd5e7c95411736",
+          "file": "audit.spec.mjs",
+          "line": 67,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-28T08:19:11.240Z",
+    "duration": 254247.343,
+    "expected": 2,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}

@@ -1,0 +1,492 @@
+[
+  {
+    "id": "A01",
+    "severity": "P1",
+    "status": "fixed",
+    "files": "admin: .env (ignored), .env.production, README.md",
+    "route": "/mec-api/auth/check_login",
+    "cause": "Local proxy targeted an absent localhost:5000 backend.",
+    "solution": "Configure the existing deployed API for local dev/preview; document same-origin cookie proxy.",
+    "verification": "Original localhost:5174 work URL returns 200; anonymous session check returns expected 401; authenticated Works opens without runtime errors/alerts after restarting the stopped dev server on final review. Final module suite passes."
+  },
+  {
+    "id": "A02",
+    "severity": "P1",
+    "status": "fixed",
+    "files": "admin: .env (ignored), README.md",
+    "route": "/mec-admin/project-media",
+    "cause": "Website catalog URL targeted absent localhost:3000.",
+    "solution": "Point local catalog reads to https://www.mecatronix.one.",
+    "verification": "Real website catalog, backend projects and saved media load; final module has no alert."
+  },
+  {
+    "id": "A03",
+    "severity": "P2",
+    "status": "fixed",
+    "files": "admin: src/api/api.ts",
+    "route": "All API requests",
+    "cause": "Malformed success envelopes and HTTP 200 success:false could be accepted.",
+    "solution": "Require a boolean success envelope and throw for success:false.",
+    "verification": "Unit regression tests cover invalid JSON shapes, false success and valid responses."
+  },
+  {
+    "id": "A04",
+    "severity": "P2",
+    "status": "fixed",
+    "files": "admin: src/api/api.ts",
+    "route": "All API requests/uploads",
+    "cause": "Fetches could remain pending indefinitely.",
+    "solution": "30-second request and 120-second upload deadlines; preserve caller cancellation.",
+    "verification": "Timeout and cancellation regressions pass."
+  },
+  {
+    "id": "A05",
+    "severity": "P1",
+    "status": "fixed",
+    "files": "admin: src/components/ui/fields.ts",
+    "route": "Admin create/edit",
+    "cause": "Generic payload trimming changed password bytes.",
+    "solution": "Preserve password whitespace; trim ordinary text.",
+    "verification": "Exact credential regression passes."
+  },
+  {
+    "id": "A06",
+    "severity": "P2",
+    "status": "fixed",
+    "files": "admin: src/components/ui/fields.ts, FormFields.tsx, pages/admins/Admins.tsx",
+    "route": "Resource forms",
+    "cause": "Required whitespace, length, URL, numeric and nested constraints were not consistently checked.",
+    "solution": "Validate scalar and nested fields, safe HTTP(S) URLs, selections and numeric ranges/steps before sending.",
+    "verification": "Unit validation matrix and real create-dialog layouts pass."
+  },
+  {
+    "id": "A07",
+    "severity": "P1",
+    "status": "fixed",
+    "files": "admin: fields.ts, Account.tsx, ResetPassword.tsx; API: auth/admin DTOs",
+    "route": "Password creation/replacement",
+    "cause": "bcrypt silently truncates inputs exceeding 72 UTF-8 bytes.",
+    "solution": "Reject oversized new passwords in both clients and DTOs; preserve legacy sign-in behavior.",
+    "verification": "Byte-boundary unit cases; backend DTO types/lint/build pass."
+  },
+  {
+    "id": "A08",
+    "severity": "P2",
+    "status": "fixed",
+    "files": "admin: FormFields.tsx, ResourcePage.tsx, Account.tsx, WorkDetails.tsx",
+    "route": "Image-bearing forms",
+    "cause": "Saving or closing could race an unfinished upload; repeated upload triggers were possible.",
+    "solution": "Propagate upload counts, prevent reentry and disable conflicting controls; reject empty files.",
+    "verification": "Source/control review, lint/types/build, responsive form checks. No live uploads attempted."
+  },
+  {
+    "id": "A09",
+    "severity": "P2",
+    "status": "fixed",
+    "files": "admin: ResourcePage.tsx, Account.tsx, ContactSettings.tsx",
+    "route": "Editing/navigation",
+    "cause": "Unsaved changes were not consistently protected on internal navigation or submission.",
+    "solution": "Use the existing navigation blocker for dirty, saving and uploading states; update saved baselines.",
+    "verification": "Read-only unsaved create/cancel and navigation interaction checks; no saves performed."
+  },
+  {
+    "id": "A10",
+    "severity": "P2",
+    "status": "fixed",
+    "files": "admin: src/components/ui/ResourcePage.tsx",
+    "route": "Resource lists",
+    "cause": "A failed refresh with retained rows silently looked successful.",
+    "solution": "Show a refresh error, retained-data notice and Retry action.",
+    "verification": "Source review and final build; API failure regressions pass."
+  },
+  {
+    "id": "A11",
+    "severity": "P2",
+    "status": "fixed",
+    "files": "admin: ResourcePage.tsx, ui.tsx, Enquiries.tsx, Previews.tsx",
+    "route": "Search/filter/page/detail navigation",
+    "cause": "List state was lost on navigation and search draft did not follow browser history.",
+    "solution": "Keep page/search/filter in URL; preserve unrelated detail parameters and synchronize the search draft.",
+    "verification": "Browser search/back and keyboard filter checks; final list pages load."
+  },
+  {
+    "id": "A12",
+    "severity": "P2",
+    "status": "fixed",
+    "files": "admin: src/pages/invoice/useInvoiceActions.ts",
+    "route": "Invoice WhatsApp action",
+    "cause": "Opening a WhatsApp compose link was treated as evidence that a message was sent.",
+    "solution": "Ask whether it was sent before recording sent status.",
+    "verification": "Source review and build. No external message or status mutation attempted."
+  },
+  {
+    "id": "A13",
+    "severity": "P2",
+    "status": "fixed",
+    "files": "admin: src/lib/csv.ts, pages/subscribers/Subscribers.tsx",
+    "route": "Subscriber CSV export",
+    "cause": "Spreadsheet formula-like values were exported without neutralization; quoting was incomplete.",
+    "solution": "Escape formula prefixes and quote delimiters, quotes and line endings.",
+    "verification": "Seven export regression cases pass."
+  },
+  {
+    "id": "A14",
+    "severity": "P3",
+    "status": "fixed",
+    "files": "admin: src/components/ui/Modal.tsx",
+    "route": "Dialogs",
+    "cause": "Description was not associated and focus cycling could include disabled/hidden controls.",
+    "solution": "Wire aria-describedby and filter the focus list using actual visibility/disabled state.",
+    "verification": "Source review, dialog checks and production build."
+  },
+  {
+    "id": "A15",
+    "severity": "P2",
+    "status": "fixed",
+    "files": "admin: src/components/layout/AdminShell.tsx",
+    "route": "Mobile sidebar",
+    "cause": "Mobile navigation did not trap focus, lock scrolling or consistently restore focus on Escape.",
+    "solution": "Use a modal navigation region with keyboard trap and cleanup.",
+    "verification": "Read-only mobile keyboard interaction test."
+  },
+  {
+    "id": "A16",
+    "severity": "P3",
+    "status": "fixed",
+    "files": "admin: src/components/ui/ui.tsx",
+    "route": "Status segmented filters",
+    "cause": "Radio semantics lacked expected arrow/Home/End behavior and roving tab order.",
+    "solution": "Implement keyboard selection and a single tab stop.",
+    "verification": "Read-only review filter keyboard interaction test."
+  },
+  {
+    "id": "A17",
+    "severity": "P2",
+    "status": "fixed",
+    "files": "admin: Account.tsx, FormFields.tsx, project-media/WorkDetails.tsx, ProjectMedia.tsx",
+    "route": "/mec-admin/account, loaded media page and work-details dialog at 320px",
+    "cause": "Native fieldset/grid minimum sizing, upload-label width and nonwrapping image/media actions forced horizontal overflow; a timer-based check initially measured the media loading state.",
+    "solution": "Use zero-minimum single-column grid/fieldset sizing, wrap action rows/upload label and wait for loaded data before measuring.",
+    "verification": "Final loaded-data module and interaction checks pass at all seven widths, including the existing work-detail dialog and loaded media controls."
+  },
+  {
+    "id": "A18",
+    "severity": "P2",
+    "status": "fixed",
+    "files": "admin: src/lib/auth.ts",
+    "route": "Sign-in return path",
+    "cause": "Prefix matching admitted paths such as /mec-admin-evil.",
+    "solution": "Require the exact admin path boundary.",
+    "verification": "Seven return-path regression cases pass."
+  },
+  {
+    "id": "B01",
+    "severity": "P0",
+    "status": "fixed",
+    "files": "API: admins/admins.service.ts, views/emails/newAdmin.ejs, passwordUpdated.ejs",
+    "route": "Admin credential notifications",
+    "cause": "New/replacement plaintext passwords were included in email payloads.",
+    "solution": "Send notification and recovery instructions without credentials; keep stored bcrypt hashes.",
+    "verification": "Isolated create/update notification tests confirm hashing and no plaintext password in mail data."
+  },
+  {
+    "id": "B02",
+    "severity": "P1",
+    "status": "fixed",
+    "files": "API: common/passwords.ts, guards/jwt-auth.guard.ts, auth/auth.service.ts",
+    "route": "All authenticated endpoints",
+    "cause": "Changing a password did not invalidate previously signed JWTs.",
+    "solution": "Bind sessions to an HMAC fingerprint of the current stored hash; re-read account and role; exclude password material from request.user.",
+    "verification": "Seven credential/session cases pass; source deployment intentionally invalidates old sessions once."
+  },
+  {
+    "id": "B03",
+    "severity": "P1",
+    "status": "fixed",
+    "files": "API: auth/auth.service.ts",
+    "route": "Password reset",
+    "cause": "Token lookup and consumption were not atomic, allowing concurrent replay.",
+    "solution": "Consume the token with DELETE RETURNING and update credentials within one transaction; notify after commit.",
+    "verification": "Consumed-token test and existing auth tests pass. Concurrent real-database test remains a staging requirement."
+  },
+  {
+    "id": "B04",
+    "severity": "P1",
+    "status": "fixed",
+    "files": "API: projects, works, banners controllers/services, project-media.controller.ts, common/content-slug.ts; website: content.ts, project-content.ts",
+    "route": "Anonymous portfolio/publication endpoints",
+    "cause": "Public listing/detail/media responses could expose inactive content; curated fallbacks could resurrect an unpublished work.",
+    "solution": "Apply publication filters, hide inactive linked-work fields, return hidden-slug metadata and suppress matching fallback content.",
+    "verification": "Publication/controller/media and merge regressions pass; backend build passes. New endpoint still undeployed (live GET returns 400)."
+  },
+  {
+    "id": "B05",
+    "severity": "P1",
+    "status": "fixed",
+    "files": "API: reviews/reviews.controller.ts, reviews.service.ts; website: ReviewModal.tsx",
+    "route": "POST /mec-api/review/add",
+    "cause": "A public caller could claim a known client email/company to bypass review moderation.",
+    "solution": "Keep anonymous reviews pending; retain trusted-admin behavior.",
+    "verification": "Two moderation regression cases and backend suite pass."
+  },
+  {
+    "id": "B06",
+    "severity": "P1",
+    "status": "partial",
+    "files": "API: enquiry DTO/entity, database/migrations/1795840000000-EnquiryMessageLength.ts",
+    "route": "Contact enquiries",
+    "cause": "Public form permits 4,000 characters plus context; API/DB allowed 1,000.",
+    "solution": "Raise validated/stored capacity to 5,000 and provide a guarded additive migration.",
+    "verification": "Types/build pass; live metadata confirms varchar(1000). Migration NOT run; persistence verification pending."
+  },
+  {
+    "id": "B07",
+    "severity": "P2",
+    "status": "fixed",
+    "files": "API: storage/storage.service.ts",
+    "route": "DELETE /mec-api/img/delete",
+    "cause": "S3 DeleteObjects can return per-object Errors with an otherwise successful response.",
+    "solution": "Raise a retryable gateway error instead of claiming all keys were deleted.",
+    "verification": "Three isolated storage integrity tests pass; no real storage deletion performed."
+  },
+  {
+    "id": "B08",
+    "severity": "P2",
+    "status": "fixed",
+    "files": "API: common/filters/api-exception.filter.ts",
+    "route": "Missing required values",
+    "cause": "PostgreSQL 23502 was translated into an internal-server error.",
+    "solution": "Return a validation failure (400) with no SQL details.",
+    "verification": "Exception-filter regression and backend suite pass."
+  },
+  {
+    "id": "B09",
+    "severity": "P1",
+    "status": "partial",
+    "files": "API: database/postgres-connection.ts, .env.example, README.md",
+    "route": "Database TLS",
+    "cause": "DB_SSL=true without a configured CA disabled server certificate verification.",
+    "solution": "Default to verified system trust; support explicit provider PEM/file and strip conflicting connection-string ssl parameters.",
+    "verification": "Five TLS regressions pass. Strict live probe fails SELF_SIGNED_CERT_IN_CHAIN; trusted provider CA still required."
+  },
+  {
+    "id": "B10",
+    "severity": "P1",
+    "status": "fixed",
+    "files": "API/public: package.json, bun.lock; admin: test dependency and lockfiles",
+    "route": "Dependency supply chain",
+    "cause": "Baseline dependency advisories included framework/parser/upload and transitive packages.",
+    "solution": "Upgrade Next/Nest/multer and affected transitive dependencies with scoped overrides; synchronize lockfiles.",
+    "verification": "Final dependency audits report no known vulnerabilities in all three repositories; builds/tests pass."
+  },
+  {
+    "id": "W01",
+    "severity": "P1",
+    "status": "fixed",
+    "files": "website: src/app/api/contact/route.ts",
+    "route": "POST /api/contact",
+    "cause": "A legitimate submission under three seconds returned success without delivery.",
+    "solution": "Return a clear retry response (429) instead of silently discarding a fast valid submission.",
+    "verification": "Source review and public tests/build pass; no live enquiry submitted."
+  },
+  {
+    "id": "W02",
+    "severity": "P1",
+    "status": "fixed",
+    "files": "website: lib/backend.ts; contact/newsletter/review/preview handlers",
+    "route": "Public form forwarding",
+    "cause": "An upstream HTTP 200 with success:false could produce misleading local success.",
+    "solution": "Require the backend success contract before acknowledging delivery.",
+    "verification": "Source review, types/build and request/contract regressions. Live form writes deliberately untested."
+  },
+  {
+    "id": "W03",
+    "severity": "P1",
+    "status": "fixed",
+    "files": "website: src/app/api/meca/route.ts, lib/rate-limit.ts",
+    "route": "POST /api/meca",
+    "cause": "Paid chat lacked a local quota/body bound and an explicit short upstream timeout.",
+    "solution": "Limit each IP to 10 requests/10 minutes per instance, cap JSON at 64KiB, initialize client after configuration check and use 20-second timeout with one retry.",
+    "verification": "Rate/body tests pass; no paid model requests made. Distributed enforcement remains pending."
+  },
+  {
+    "id": "W04",
+    "severity": "P2",
+    "status": "fixed",
+    "files": "website: lib/rate-limit.ts and public form handlers",
+    "route": "Public submission APIs",
+    "cause": "Clearing a full limiter map reset active quotas.",
+    "solution": "Keep active buckets and refuse new keys at capacity; expire only elapsed windows.",
+    "verification": "Capacity-bypass and reset-window regressions pass."
+  },
+  {
+    "id": "W05",
+    "severity": "P3",
+    "status": "fixed",
+    "files": "website: src/components/seo/LeadAnalytics.tsx",
+    "route": "Analytics opt-in",
+    "cause": "Existing prefer-rest-params lint violation failed lint.",
+    "solution": "Use a rest-argument gtag shim.",
+    "verification": "Lint and both consent/privacy analytics tests pass."
+  },
+  {
+    "id": "W06",
+    "severity": "P2",
+    "status": "fixed",
+    "files": "website: next.config.ts, home/HeroWall.tsx",
+    "route": "Homepage hero",
+    "cause": "Original full-resolution remote PNG screenshots contributed about 11MB to a small decorative wall.",
+    "solution": "Optimize images from the exact trusted R2 hostname with responsive Next image variants.",
+    "verification": "Lighthouse transfer reduction recorded; public routes/layouts pass."
+  },
+  {
+    "id": "W07",
+    "severity": "P2",
+    "status": "fixed",
+    "files": "website: assistant/MecaAssistant.tsx",
+    "route": "Homepage/mobile assistant",
+    "cause": "WebGL/3D downloaded and initialized during initial mobile loading.",
+    "solution": "Keep the existing flat mascot and defer mobile 3D until pointer/keyboard interaction; preserve desktop idle loading and cleanup.",
+    "verification": "Lighthouse blocking time drops from 1,649ms to about 200-230ms; public/compatibility tests pass."
+  },
+  {
+    "id": "W08",
+    "severity": "P3",
+    "status": "fixed",
+    "files": "website: TechSection.tsx, Footer.tsx, PreviewPrompt.tsx",
+    "route": "Homepage accessibility",
+    "cause": "Invalid definition-list structure, mismatched visible/accessibility name and a scaled tiny Close target.",
+    "solution": "Correct semantic nesting/name and enlarge the scaled control target.",
+    "verification": "Lighthouse accessibility increases from 91 to 100; no AA certification claimed."
+  },
+  {
+    "id": "W09",
+    "severity": "P3",
+    "status": "fixed",
+    "files": "website: Footer.tsx, ContactCTA.tsx",
+    "route": "Brand logo images",
+    "cause": "Some intrinsic dimensions disagreed with the shared 292x352 logo metadata.",
+    "solution": "Use site.logoWidth/site.logoHeight.",
+    "verification": "Lighthouse image-aspect-ratio audit now passes."
+  },
+  {
+    "id": "W10",
+    "severity": "P2",
+    "status": "fixed",
+    "files": "website: preview/SiteTemplate.tsx",
+    "route": "Template stock photos",
+    "cause": "Cross-origin stock photos accepted a third-party _cfuvid cookie.",
+    "solution": "Request provider-supported anonymous CORS images without referrers.",
+    "verification": "Provider CORS checked; final Lighthouse third-party-cookie check passes and best practices reaches 100."
+  },
+  {
+    "id": "O01",
+    "severity": "P0",
+    "status": "pending",
+    "files": "Deployed mecaserver.vercel.app Vercel function (logs unavailable)",
+    "route": "/health and /mec-api/*",
+    "cause": "Observed FUNCTION_INVOCATION_FAILED across public/authenticated routes; startup cause not observable from client.",
+    "solution": "Recorded platform response and requested startup logs. Service later recovered; no deployment or infrastructure change performed.",
+    "verification": "Earlier full run failed during outage; later health/auth/API checks and authenticated suite pass. Root-cause follow-up remains open."
+  },
+  {
+    "id": "O02",
+    "severity": "P2",
+    "status": "fixed",
+    "files": "admin: src/api/api.ts",
+    "route": "/mec-admin/work during a hosting failure",
+    "cause": "Unstructured hosting 500s produced the generic unexpected-page screen.",
+    "solution": "Classify plain-text/JSON platform failures as service unavailability while preserving structured application errors.",
+    "verification": "Three failure-contract tests and a real-outage browser retry check pass."
+  },
+  {
+    "id": "O03",
+    "severity": "P1",
+    "status": "pending",
+    "files": "API upload routes; admin ProjectMedia.tsx; deployment host",
+    "route": "Project images/video uploads",
+    "cause": "UI permits 10MB images/100MB videos while serverless request limits are lower.",
+    "solution": "Choose direct-to-R2 signed uploads or a dedicated upload host; document limits. This architecture change is not implemented.",
+    "verification": "Source and provider limit review only. Default Vercel limit 4.5MB; optional beta 20MiB still does not support 100MB."
+  },
+  {
+    "id": "O04",
+    "severity": "P2",
+    "status": "pending",
+    "files": "Deployed public homepage; framework upgrade in local website",
+    "route": "/",
+    "cause": "React hydration error #418 was observed on the deployed homepage. Exact cause was not proven.",
+    "solution": "Upgraded framework and verified current local production routes; deploy/retest is required before closing the live incident.",
+    "verification": "Old deployed error captured in hydration-results.json; current production browser run has no page errors."
+  },
+  {
+    "id": "O05",
+    "severity": "P2",
+    "status": "pending",
+    "files": "website homepage CSS/JS/rendering",
+    "route": "/",
+    "cause": "Mobile Lighthouse performance remains below the above-90 target after major transfer/CPU reductions.",
+    "solution": "Retain branding and functional animations; continue profiling render-blocking CSS, animation work and below-fold JavaScript.",
+    "verification": "All Lighthouse runs retained in summary; no passing score fabricated or noisy run hidden."
+  },
+  {
+    "id": "O06",
+    "severity": "P3",
+    "status": "pending",
+    "files": "website: _legacy/; API: nested Meca-Server/",
+    "route": "Archived sources",
+    "cause": "Duplicate historical trees complicate maintenance; 13 unresolved imports are confined to _legacy.",
+    "solution": "Leave historical content intact; decide archive ownership and exclude it from the active production root.",
+    "verification": "131 exact duplicate source groups in final scan; active source types/builds pass."
+  },
+  {
+    "id": "O07",
+    "severity": "P2",
+    "status": "pending",
+    "files": "Admin Work/Projects/Media and public data modules",
+    "route": "Portfolio and content CMS",
+    "cause": "Requested category/technology/features/featured/per-project SEO controls and dedicated Services/About/SEO editors are not all present.",
+    "solution": "Report existing fields and product gaps; do not create unrequested modules or invent fields.",
+    "verification": "Source/module inventory; field capability matrix below."
+  },
+  {
+    "id": "O08",
+    "severity": "P2",
+    "status": "pending",
+    "files": "All database-backed mutation flows",
+    "route": "Create/update/delete/publish/upload/send",
+    "cause": "No isolated staging database/environment was provided; authentication authorization was explicitly read-only.",
+    "solution": "Run persistence, concurrency, rollback, upload and external delivery tests on isolated data before sign-off.",
+    "verification": "Live reads and isolated tests pass; live CRUD/email/message/upload success is NOT claimed."
+  },
+  {
+    "id": "O09",
+    "severity": "P2",
+    "status": "pending",
+    "files": "Public rate limiter and backend deployment/WAF",
+    "route": "Public submission/chat quotas",
+    "cause": "In-memory quotas are per instance and reset on restart; not a global financial/abuse limit.",
+    "solution": "Configure a shared edge/WAF or durable limiter before relying on production-wide quotas.",
+    "verification": "Local quota/body tests pass; distributed enforcement not verified."
+  },
+  {
+    "id": "O10",
+    "severity": "P2",
+    "status": "pending",
+    "files": "Hosting/DB/R2/Resend/monitoring configuration",
+    "route": "Deployment operations",
+    "cause": "Backup restoration, alerts, retention and provider permission policies cannot be verified from source alone.",
+    "solution": "Verify backup/restore and monitoring with hosting owners; verify secret rotation, storage CORS and verified email configuration.",
+    "verification": "Read-only schema and health evidence only; operational checks remain open."
+  },
+  {
+    "id": "O11",
+    "severity": "P3",
+    "status": "pending",
+    "files": "Public app routes/navigation",
+    "route": "/terms (absent)",
+    "cause": "A Terms and Conditions route requested for inspection does not exist.",
+    "solution": "Require approved business content before adding a page; existing Privacy page is present.",
+    "verification": "17 discovered public page patterns and browser route inventory."
+  }
+]

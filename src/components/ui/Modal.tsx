@@ -31,6 +31,7 @@ export function Modal({
 }) {
   const panel = useRef<HTMLDivElement>(null);
   const titleId = useId();
+  const descriptionId = useId();
   const close = useRef(onClose);
   useEffect(() => {
     close.current = onClose;
@@ -49,7 +50,7 @@ export function Modal({
         panel.current?.querySelectorAll<HTMLElement>(
           'a[href],button:not([disabled]),input:not([disabled]):not([type="file"]),select:not([disabled]),textarea:not([disabled]),[tabindex]:not([tabindex="-1"])',
         ) ?? [],
-      );
+      ).filter(element => !element.matches(":disabled") && element.getClientRects().length > 0);
     // Focus the first form control, or the dialog itself
     const first = focusable().find((el) => el.matches("input,select,textarea")) ?? panel.current;
     first?.focus();
@@ -91,6 +92,7 @@ export function Modal({
         role="dialog"
         aria-modal="true"
         aria-labelledby={titleId}
+        aria-describedby={description ? descriptionId : undefined}
         tabIndex={-1}
         className={cn(
           "relative flex max-h-[92dvh] w-full flex-col rounded-t-2xl bg-white shadow-window outline-none sm:max-h-[88dvh] sm:rounded-2xl",
@@ -103,7 +105,7 @@ export function Modal({
             <h2 id={titleId} className="font-display text-lg font-semibold text-ink">
               {title}
             </h2>
-            {description && <div className="mt-0.5 text-sm text-muted-ink">{description}</div>}
+            {description && <div id={descriptionId} className="mt-0.5 text-sm text-muted-ink">{description}</div>}
           </div>
           <button type="button" onClick={onClose} aria-label="Close" className="-mr-1 rounded-lg p-1.5 text-muted hover:bg-paper hover:text-ink">
             <X className="size-5" />

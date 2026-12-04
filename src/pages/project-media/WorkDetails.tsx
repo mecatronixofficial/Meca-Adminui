@@ -31,16 +31,18 @@ export default function WorkDetails({ project, projects, works, cover, onClose, 
   const [values, setValues] = useState<Values>({ info: initialInfo.map((section) => ({ ...section, img: section.img || cover || "" })) });
   const [initial, setInitial] = useState(JSON.stringify(values));
   const [busy, setBusy] = useState(false);
+  const [uploads, setUploads] = useState(0);
   const [error, setError] = useState("");
   const { toast, confirm } = useFeedback();
   const dirty = JSON.stringify(values) !== initial;
   const close = async () => {
-    if (busy) return;
+    if (busy || uploads) return;
     if (dirty && !(await confirm({ title: "Discard work details?", message: "Your case-study changes have not been saved.", confirmLabel: "Discard" }))) return;
     onClose();
   };
   async function save(event: FormEvent) {
     event.preventDefault();
+    if (busy || uploads) return;
     const problem = validate(fields, values);
     if (problem) return setError(problem);
     setBusy(true); setError("");
@@ -54,9 +56,9 @@ export default function WorkDetails({ project, projects, works, cover, onClose, 
     finally { setBusy(false); }
   }
   return <Modal open onClose={() => void close()} title={"Work details: " + project.client} size="xl" description="Save the case study to publish these details on the website.">
-    <form onSubmit={save} className="grid gap-5">
+    <form onSubmit={save} className="grid min-w-0 grid-cols-1 gap-5">
       {error && <Alert>{error}</Alert>}
-      <fieldset disabled={busy} className="grid gap-5">
+      <fieldset disabled={busy || uploads > 0} className="grid min-w-0 grid-cols-1 gap-5">
         {linked.length > 1 && <Field label="Case study" htmlFor="linked-work">
           <Select id="linked-work" value={workId} onChange={async (event) => {
             const id = event.target.value;
@@ -65,7 +67,7 @@ export default function WorkDetails({ project, projects, works, cover, onClose, 
             setWorkId(id); setValues(next); setInitial(JSON.stringify(next)); setError("");
           }}>{linked.map((work) => <option key={work.id} value={work.id}>{work.title}</option>)}</Select>
         </Field>}
-        <FormFields fields={fields} values={values} onChange={setValues} />
+        <FormFields fields={fields} values={values} onChange={setValues} onUploadStateChange={delta => setUploads(count => Math.max(0, count + delta))} />
         <div className="flex justify-end gap-2"><Button variant="secondary" onClick={() => void close()}>Cancel</Button><Button type="submit" loading={busy}>Save work details</Button></div>
       </fieldset>
     </form>

@@ -1,0 +1,580 @@
+{
+  "test": "anonymous users cannot open admin modules",
+  "status": "passed",
+  "admin": [
+    {
+      "path": "/mec-admin",
+      "access": "denied-anonymous",
+      "redirect": "/"
+    },
+    {
+      "path": "/mec-admin/enquiries",
+      "access": "denied-anonymous",
+      "redirect": "/"
+    },
+    {
+      "path": "/mec-admin/previews",
+      "access": "denied-anonymous",
+      "redirect": "/"
+    },
+    {
+      "path": "/mec-admin/reviews",
+      "access": "denied-anonymous",
+      "redirect": "/"
+    },
+    {
+      "path": "/mec-admin/subscribers",
+      "access": "denied-anonymous",
+      "redirect": "/"
+    },
+    {
+      "path": "/mec-admin/banners",
+      "access": "denied-anonymous",
+      "redirect": "/"
+    },
+    {
+      "path": "/mec-admin/blogs",
+      "access": "denied-anonymous",
+      "redirect": "/"
+    },
+    {
+      "path": "/mec-admin/work",
+      "access": "denied-anonymous",
+      "redirect": "/"
+    },
+    {
+      "path": "/mec-admin/project",
+      "access": "denied-anonymous",
+      "redirect": "/"
+    },
+    {
+      "path": "/mec-admin/project-media",
+      "access": "denied-anonymous",
+      "redirect": "/"
+    },
+    {
+      "path": "/mec-admin/meca-board",
+      "access": "denied-anonymous",
+      "redirect": "/"
+    },
+    {
+      "path": "/mec-admin/tech",
+      "access": "denied-anonymous",
+      "redirect": "/"
+    },
+    {
+      "path": "/mec-admin/clients",
+      "access": "denied-anonymous",
+      "redirect": "/"
+    },
+    {
+      "path": "/mec-admin/team",
+      "access": "denied-anonymous",
+      "redirect": "/"
+    },
+    {
+      "path": "/mec-admin/contact",
+      "access": "denied-anonymous",
+      "redirect": "/"
+    },
+    {
+      "path": "/mec-admin/invoice",
+      "access": "denied-anonymous",
+      "redirect": "/"
+    },
+    {
+      "path": "/mec-admin/quotation",
+      "access": "denied-anonymous",
+      "redirect": "/"
+    },
+    {
+      "path": "/mec-admin/voucher",
+      "access": "denied-anonymous",
+      "redirect": "/"
+    },
+    {
+      "path": "/mec-admin/admin",
+      "access": "denied-anonymous",
+      "redirect": "/"
+    },
+    {
+      "path": "/mec-admin/account",
+      "access": "denied-anonymous",
+      "redirect": "/"
+    },
+    {
+      "path": "/",
+      "access": "anonymous",
+      "viewports": [
+        {
+          "width": 320,
+          "viewport": 320,
+          "scroll": 320,
+          "overflow": []
+        },
+        {
+          "width": 375,
+          "viewport": 375,
+          "scroll": 375,
+          "overflow": []
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "overflow": []
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "overflow": []
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "overflow": []
+        },
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "overflow": []
+        },
+        {
+          "width": 1920,
+          "viewport": 1920,
+          "scroll": 1920,
+          "overflow": []
+        }
+      ]
+    },
+    {
+      "path": "/forgot-password",
+      "viewports": [
+        {
+          "width": 320,
+          "viewport": 320,
+          "scroll": 320,
+          "overflow": []
+        },
+        {
+          "width": 375,
+          "viewport": 375,
+          "scroll": 375,
+          "overflow": []
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "overflow": []
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "overflow": []
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "overflow": []
+        },
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "overflow": []
+        },
+        {
+          "width": 1920,
+          "viewport": 1920,
+          "scroll": 1920,
+          "overflow": []
+        }
+      ]
+    }
+  ],
+  "public": [],
+  "failures": [],
+  "diagnostics": [
+    {
+      "type": "http-error",
+      "page": "http://localhost:4184/mec-admin",
+      "url": "http://localhost:4184/mec-api/auth/check_login",
+      "status": 401
+    },
+    {
+      "type": "console-error",
+      "page": "http://localhost:4184/mec-admin",
+      "message": "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+    },
+    {
+      "type": "request-failed",
+      "page": "http://localhost:4184/",
+      "url": "http://localhost:4184/mec-api/auth/check_login",
+      "method": "GET",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "type": "http-error",
+      "page": "http://localhost:4184/mec-admin/enquiries",
+      "url": "http://localhost:4184/mec-api/auth/check_login",
+      "status": 401
+    },
+    {
+      "type": "console-error",
+      "page": "http://localhost:4184/mec-admin/enquiries",
+      "message": "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+    },
+    {
+      "type": "request-failed",
+      "page": "http://localhost:4184/",
+      "url": "http://localhost:4184/mec-api/auth/check_login",
+      "method": "GET",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "type": "http-error",
+      "page": "http://localhost:4184/mec-admin/previews",
+      "url": "http://localhost:4184/mec-api/auth/check_login",
+      "status": 401
+    },
+    {
+      "type": "console-error",
+      "page": "http://localhost:4184/mec-admin/previews",
+      "message": "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+    },
+    {
+      "type": "request-failed",
+      "page": "http://localhost:4184/",
+      "url": "http://localhost:4184/mec-api/auth/check_login",
+      "method": "GET",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "type": "http-error",
+      "page": "http://localhost:4184/mec-admin/reviews",
+      "url": "http://localhost:4184/mec-api/auth/check_login",
+      "status": 401
+    },
+    {
+      "type": "console-error",
+      "page": "http://localhost:4184/mec-admin/reviews",
+      "message": "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+    },
+    {
+      "type": "request-failed",
+      "page": "http://localhost:4184/",
+      "url": "http://localhost:4184/mec-api/auth/check_login",
+      "method": "GET",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "type": "http-error",
+      "page": "http://localhost:4184/mec-admin/subscribers",
+      "url": "http://localhost:4184/mec-api/auth/check_login",
+      "status": 401
+    },
+    {
+      "type": "console-error",
+      "page": "http://localhost:4184/mec-admin/subscribers",
+      "message": "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+    },
+    {
+      "type": "request-failed",
+      "page": "http://localhost:4184/",
+      "url": "http://localhost:4184/mec-api/auth/check_login",
+      "method": "GET",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "type": "http-error",
+      "page": "http://localhost:4184/mec-admin/banners",
+      "url": "http://localhost:4184/mec-api/auth/check_login",
+      "status": 401
+    },
+    {
+      "type": "console-error",
+      "page": "http://localhost:4184/mec-admin/banners",
+      "message": "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+    },
+    {
+      "type": "request-failed",
+      "page": "http://localhost:4184/",
+      "url": "http://localhost:4184/mec-api/auth/check_login",
+      "method": "GET",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "type": "http-error",
+      "page": "http://localhost:4184/mec-admin/blogs",
+      "url": "http://localhost:4184/mec-api/auth/check_login",
+      "status": 401
+    },
+    {
+      "type": "console-error",
+      "page": "http://localhost:4184/mec-admin/blogs",
+      "message": "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+    },
+    {
+      "type": "request-failed",
+      "page": "http://localhost:4184/",
+      "url": "http://localhost:4184/mec-api/auth/check_login",
+      "method": "GET",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "type": "http-error",
+      "page": "http://localhost:4184/mec-admin/work",
+      "url": "http://localhost:4184/mec-api/auth/check_login",
+      "status": 401
+    },
+    {
+      "type": "console-error",
+      "page": "http://localhost:4184/mec-admin/work",
+      "message": "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+    },
+    {
+      "type": "request-failed",
+      "page": "http://localhost:4184/",
+      "url": "http://localhost:4184/mec-api/auth/check_login",
+      "method": "GET",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "type": "http-error",
+      "page": "http://localhost:4184/mec-admin/project",
+      "url": "http://localhost:4184/mec-api/auth/check_login",
+      "status": 401
+    },
+    {
+      "type": "console-error",
+      "page": "http://localhost:4184/mec-admin/project",
+      "message": "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+    },
+    {
+      "type": "http-error",
+      "page": "http://localhost:4184/",
+      "url": "http://localhost:4184/mec-api/auth/check_login",
+      "status": 401
+    },
+    {
+      "type": "console-error",
+      "page": "http://localhost:4184/",
+      "message": "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+    },
+    {
+      "type": "http-error",
+      "page": "http://localhost:4184/mec-admin/project-media",
+      "url": "http://localhost:4184/mec-api/auth/check_login",
+      "status": 401
+    },
+    {
+      "type": "console-error",
+      "page": "http://localhost:4184/mec-admin/project-media",
+      "message": "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+    },
+    {
+      "type": "request-failed",
+      "page": "http://localhost:4184/",
+      "url": "http://localhost:4184/mec-api/auth/check_login",
+      "method": "GET",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "type": "http-error",
+      "page": "http://localhost:4184/mec-admin/meca-board",
+      "url": "http://localhost:4184/mec-api/auth/check_login",
+      "status": 401
+    },
+    {
+      "type": "console-error",
+      "page": "http://localhost:4184/mec-admin/meca-board",
+      "message": "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+    },
+    {
+      "type": "request-failed",
+      "page": "http://localhost:4184/",
+      "url": "http://localhost:4184/mec-api/auth/check_login",
+      "method": "GET",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "type": "http-error",
+      "page": "http://localhost:4184/mec-admin/tech",
+      "url": "http://localhost:4184/mec-api/auth/check_login",
+      "status": 401
+    },
+    {
+      "type": "console-error",
+      "page": "http://localhost:4184/mec-admin/tech",
+      "message": "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+    },
+    {
+      "type": "request-failed",
+      "page": "http://localhost:4184/",
+      "url": "http://localhost:4184/mec-api/auth/check_login",
+      "method": "GET",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "type": "http-error",
+      "page": "http://localhost:4184/mec-admin/clients",
+      "url": "http://localhost:4184/mec-api/auth/check_login",
+      "status": 401
+    },
+    {
+      "type": "console-error",
+      "page": "http://localhost:4184/mec-admin/clients",
+      "message": "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+    },
+    {
+      "type": "request-failed",
+      "page": "http://localhost:4184/",
+      "url": "http://localhost:4184/mec-api/auth/check_login",
+      "method": "GET",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "type": "http-error",
+      "page": "http://localhost:4184/mec-admin/team",
+      "url": "http://localhost:4184/mec-api/auth/check_login",
+      "status": 401
+    },
+    {
+      "type": "console-error",
+      "page": "http://localhost:4184/mec-admin/team",
+      "message": "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+    },
+    {
+      "type": "request-failed",
+      "page": "http://localhost:4184/",
+      "url": "http://localhost:4184/mec-api/auth/check_login",
+      "method": "GET",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "type": "http-error",
+      "page": "http://localhost:4184/mec-admin/contact",
+      "url": "http://localhost:4184/mec-api/auth/check_login",
+      "status": 401
+    },
+    {
+      "type": "console-error",
+      "page": "http://localhost:4184/mec-admin/contact",
+      "message": "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+    },
+    {
+      "type": "request-failed",
+      "page": "http://localhost:4184/",
+      "url": "http://localhost:4184/mec-api/auth/check_login",
+      "method": "GET",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "type": "http-error",
+      "page": "http://localhost:4184/mec-admin/invoice",
+      "url": "http://localhost:4184/mec-api/auth/check_login",
+      "status": 401
+    },
+    {
+      "type": "console-error",
+      "page": "http://localhost:4184/mec-admin/invoice",
+      "message": "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+    },
+    {
+      "type": "request-failed",
+      "page": "http://localhost:4184/",
+      "url": "http://localhost:4184/mec-api/auth/check_login",
+      "method": "GET",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "type": "http-error",
+      "page": "http://localhost:4184/mec-admin/quotation",
+      "url": "http://localhost:4184/mec-api/auth/check_login",
+      "status": 401
+    },
+    {
+      "type": "console-error",
+      "page": "http://localhost:4184/mec-admin/quotation",
+      "message": "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+    },
+    {
+      "type": "request-failed",
+      "page": "http://localhost:4184/",
+      "url": "http://localhost:4184/mec-api/auth/check_login",
+      "method": "GET",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "type": "http-error",
+      "page": "http://localhost:4184/mec-admin/voucher",
+      "url": "http://localhost:4184/mec-api/auth/check_login",
+      "status": 401
+    },
+    {
+      "type": "console-error",
+      "page": "http://localhost:4184/mec-admin/voucher",
+      "message": "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+    },
+    {
+      "type": "request-failed",
+      "page": "http://localhost:4184/",
+      "url": "http://localhost:4184/mec-api/auth/check_login",
+      "method": "GET",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "type": "http-error",
+      "page": "http://localhost:4184/mec-admin/admin",
+      "url": "http://localhost:4184/mec-api/auth/check_login",
+      "status": 401
+    },
+    {
+      "type": "console-error",
+      "page": "http://localhost:4184/mec-admin/admin",
+      "message": "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+    },
+    {
+      "type": "http-error",
+      "page": "http://localhost:4184/",
+      "url": "http://localhost:4184/mec-api/auth/check_login",
+      "status": 401
+    },
+    {
+      "type": "console-error",
+      "page": "http://localhost:4184/",
+      "message": "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+    },
+    {
+      "type": "http-error",
+      "page": "http://localhost:4184/mec-admin/account",
+      "url": "http://localhost:4184/mec-api/auth/check_login",
+      "status": 401
+    },
+    {
+      "type": "console-error",
+      "page": "http://localhost:4184/mec-admin/account",
+      "message": "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+    },
+    {
+      "type": "request-failed",
+      "page": "http://localhost:4184/",
+      "url": "http://localhost:4184/mec-api/auth/check_login",
+      "method": "GET",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "type": "request-failed",
+      "page": "http://localhost:4184/",
+      "url": "http://localhost:4184/mec-api/auth/check_login",
+      "method": "GET",
+      "error": "net::ERR_ABORTED"
+    }
+  ]
+}

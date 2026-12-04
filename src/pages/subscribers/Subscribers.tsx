@@ -4,13 +4,11 @@ import { api, useApiData } from "../../api/api";
 import { useFeedback } from "../../components/ui/feedback-context";
 import { Button, Card, EmptyState, ErrorState, PageHeader, Pagination, SearchInput, SkeletonRows } from "../../components/ui/ui";
 import { cn } from "../../lib/cn";
+import { csvCell } from "../../lib/csv";
 import { formatDateTime, timeAgo } from "../../lib/format";
 import type { SubscriberStats } from "../../lib/types";
 
 const PAGE_SIZE = 25;
-
-/** Quote a CSV cell when it contains a delimiter, quote or newline. */
-const csvCell = (value: string) => (/[",\n]/.test(value) ? `"${value.replace(/"/g, '""')}"` : value);
 
 export default function Subscribers() {
   const { toast, confirm } = useFeedback();

@@ -1,0 +1,72 @@
+{
+  "reviewDate": "2026-11-30",
+  "suites": [
+    {
+      "name": "anonymous",
+      "status": "passed",
+      "adminPages": 22,
+      "publicPages": 0,
+      "failures": [],
+      "diagnostics": {
+        "http-error:401": 22,
+        "console-error": 22,
+        "request-failed": 19
+      }
+    },
+    {
+      "name": "admin",
+      "status": "passed",
+      "adminPages": 30,
+      "publicPages": 0,
+      "failures": [],
+      "diagnostics": {
+        "request-failed": 5
+      }
+    },
+    {
+      "name": "public",
+      "status": "passed",
+      "adminPages": 0,
+      "publicPages": 36,
+      "failures": [],
+      "diagnostics": {
+        "request-failed": 12
+      }
+    }
+  ],
+  "browserStats": {
+    "startTime": "2026-11-30T07:10:35.253Z",
+    "duration": 266931.21,
+    "expected": 4,
+    "skipped": 1,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "units": {
+    "admin": 44,
+    "public": 23,
+    "backend": 146,
+    "total": 213
+  },
+  "checks": {
+    "allThreeRepositories": {
+      "lint": "passed",
+      "typecheck": "passed",
+      "productionBuild": "passed",
+      "dependencyAudit": "no known advisories"
+    },
+    "adminLockfile": "matched"
+  },
+  "authenticationFilesRemoved": true,
+  "diagnostics": {
+    "unexpected": [],
+    "expected": "Anonymous 401 responses and navigation-cancelled requests"
+  },
+  "originalWorkPage": {
+    "url": "http://localhost:5174/mec-admin/work",
+    "heading": "Works",
+    "errors": [],
+    "alerts": []
+  },
+  "developmentServer": "Running at http://localhost:5174"
+}
