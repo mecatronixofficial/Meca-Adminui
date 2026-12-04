@@ -1,0 +1,50 @@
+[
+  {
+    "channel": "chrome",
+    "path": "/",
+    "origin": "http://localhost:4185",
+    "heading": "Welcome back",
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "channel": "chrome",
+    "path": "/",
+    "origin": "http://localhost:3002",
+    "heading": "Software developmentin Coimbatore.",
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "channel": "chrome",
+    "path": "/work",
+    "origin": "http://localhost:3002",
+    "heading": "Built with purpose.Designed tomake an impact.",
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "channel": "msedge",
+    "path": "/",
+    "origin": "http://localhost:4185",
+    "heading": "Welcome back",
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "channel": "msedge",
+    "path": "/",
+    "origin": "http://localhost:3002",
+    "heading": "Software developmentin Coimbatore.",
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "channel": "msedge",
+    "path": "/work",
+    "origin": "http://localhost:3002",
+    "heading": "Built with purpose.Designed tomake an impact.",
+    "overflow": false,
+    "errors": []
+  }
+]

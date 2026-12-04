@@ -136,6 +136,11 @@ export function Switch({ checked, onChange, label, description, id }: { checked:
 
 export function SearchInput({ value, onChange, placeholder = "Search" }: { value: string; onChange: (value: string) => void; placeholder?: string }) {
   const [draft, setDraft] = useState(value);
+  const [previousValue, setPreviousValue] = useState(value);
+  if (previousValue !== value) {
+    setPreviousValue(value);
+    setDraft(value);
+  }
   // Debounce so typing doesn't fire a request per keystroke
   useEffect(() => {
     if (draft.trim() === value) return;
@@ -180,6 +185,15 @@ export function Segmented<V extends string>({
           key={option.value}
           type="button"
           role="radio"
+          tabIndex={value === option.value ? 0 : -1}
+          onKeyDown={(event) => {
+            const index = options.findIndex(item => item.value === option.value);
+            const next = event.key === "Home" ? 0 : event.key === "End" ? options.length - 1 : ["ArrowRight", "ArrowDown"].includes(event.key) ? (index + 1) % options.length : ["ArrowLeft", "ArrowUp"].includes(event.key) ? (index + options.length - 1) % options.length : -1;
+            if (next < 0) return;
+            event.preventDefault();
+            onChange(options[next].value);
+            (event.currentTarget.parentElement?.children[next] as HTMLElement | undefined)?.focus();
+          }}
           aria-checked={value === option.value}
           onClick={() => onChange(option.value)}
           className={cn(

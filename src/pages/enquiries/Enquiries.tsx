@@ -23,7 +23,7 @@ export default function Enquiries() {
     refreshCounts();
   };
 
-  const view = (id: string) => setParams({ open: id });
+  const view = (id: string) => setParams(current => { const next = new URLSearchParams(current); next.set("open", id); return next; });
 
   const setOpened = async (row: Enquiry, opened: boolean) => {
     try {
@@ -81,7 +81,7 @@ export default function Enquiries() {
   };
 
   const close = () => {
-    setParams({}, { replace: true });
+    setParams(current => { const next = new URLSearchParams(current); next.delete("open"); return next; }, { replace: true });
     reload();
   };
 

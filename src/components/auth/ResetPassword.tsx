@@ -22,6 +22,7 @@ const schema = z
     password: z
       .string()
       .min(8, "Use at least 8 characters")
+      .refine(value => new TextEncoder().encode(value).length <= 72, "Use a shorter password")
       .refine((value) => passwordScore(value) >= MIN_SCORE, "Add two of: an uppercase letter, a number, a symbol"),
     confirm: z.string().min(1, "Re-enter the new password"),
   })

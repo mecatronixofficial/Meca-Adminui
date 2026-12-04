@@ -35,7 +35,7 @@ export function useInvoiceActions() {
       return ok && run(() => api(`invoice/send-email/${invoice.id}`, { method: "POST" }), "Invoice emailed");
     },
 
-    /** Opens WhatsApp with a prepared message, then records it as sent. */
+    /** Opens a prepared message; records delivery only after the admin confirms sending it. */
     sendWhatsapp: async (invoice: Invoice) => {
       const phone = dialDigits(invoice.clientPhone);
       if (!phone) {
@@ -45,7 +45,8 @@ export function useInvoiceActions() {
       const due = invoice.dueDate ? ` Due date: ${formatDate(invoice.dueDate)}.` : "";
       const text = `Hello ${invoice.clientName}, this is Mecatronix. Your invoice ${invoice.invoiceNo} for ${formatMoney(invoice.total)} is ready.${due} Thank you!`;
       window.open(`https://wa.me/${phone}?text=${encodeURIComponent(text)}`, "_blank", "noopener");
-      return run(() => api(`invoice/send-whatsapp/${invoice.id}`, { method: "PATCH" }), "Marked as sent on WhatsApp");
+      const sent = await confirm({ title: "Did you send the WhatsApp message?", message: "Send the prepared message in WhatsApp, then confirm here to mark this invoice as sent.", confirmLabel: "I sent it", tone: "primary" });
+      return sent && run(() => api(`invoice/send-whatsapp/${invoice.id}`, { method: "PATCH" }), "Marked as sent on WhatsApp");
     },
   };
 }

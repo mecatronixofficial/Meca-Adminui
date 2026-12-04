@@ -110,25 +110,25 @@ export default function ProjectMedia() {
             <div><h2 className="font-display text-xl font-semibold text-ink">{project.client}</h2>
               {CLIENT_URL && <a href={CLIENT_URL.replace(/\/+$/, "") + "/work/" + project.slug} target="_blank" rel="noreferrer" className="text-sm text-accent-ink underline">View on website</a>}
             </div>
-            <div className="flex gap-2">
+            <div className="flex flex-wrap gap-2">
               <Button variant="secondary" disabled={busy} onClick={() => setShowDetails(true)}>Edit work details</Button>
               <Button disabled={busy || !dirty} loading={busy && progress === null} icon={<Save className="size-4" />} onClick={() => void save()}>Save media</Button>
             </div>
           </div>
-          <fieldset disabled={busy} className="grid gap-5 p-5">
+          <fieldset disabled={busy} className="grid min-w-0 grid-cols-1 gap-5 p-5">
             {error && <Alert>{error}</Alert>}
             <p role="status" className="text-sm text-muted-ink">{notice || (dirty ? "You have unpublished media changes." : "The first screenshot becomes the project cover.")}</p>
             {progress !== null && <progress className="h-2 w-full accent-accent" aria-label="Upload progress" value={progress} max={100} />}
             <div className="rounded-xl border border-dashed border-line-strong bg-paper p-6 text-center">
               <Upload className="mx-auto mb-3 size-7 text-accent-ink" aria-hidden />
               <p className="mb-3 text-sm text-muted-ink">Images up to 10 MB. MP4 / WebM videos up to 100 MB.</p>
-              <Button variant="secondary" onClick={() => picker.current?.click()}>Choose screenshots & videos</Button>
+              <Button variant="secondary" className="max-w-full" onClick={() => picker.current?.click()}><span className="whitespace-normal">Choose screenshots & videos</span></Button>
               <input ref={picker} type="file" multiple className="sr-only" tabIndex={-1} aria-label="Upload project screenshots and videos" accept={[...imageTypes, ...videoTypes].join(",")} onChange={(event) => {
                 const files = Array.from(event.target.files ?? []); event.target.value = ""; void upload(files);
               }} />
             </div>
             <h3 className="font-display text-lg font-semibold">Screenshots ({images.length}/30)</h3>
-            <div className="grid gap-4 sm:grid-cols-2">
+            <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
               {images.map((image, index) => <article className="overflow-hidden rounded-xl border border-line" key={image.src + index}>
                 <img src={image.src} alt={image.alt} loading="lazy" className="aspect-video w-full bg-paper object-contain" />
                 <div className="grid gap-3 p-4">
@@ -144,7 +144,7 @@ export default function ProjectMedia() {
             </div>
             {!images.length && <p className="text-sm text-muted">No screenshots yet.</p>}
             <h3 className="flex items-center gap-2 font-display text-lg font-semibold"><Film className="size-5" /> Videos ({videos.length}/10)</h3>
-            <div className="grid gap-4 sm:grid-cols-2">
+            <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
               {videos.map((video, index) => <article className="overflow-hidden rounded-xl border border-line" key={video.src + index}>
                 <video src={video.src} poster={video.poster} controls playsInline preload="metadata" className="aspect-video w-full bg-ink" aria-label={video.title} />
                 <div className="grid gap-3 p-4">

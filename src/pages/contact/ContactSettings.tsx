@@ -1,5 +1,5 @@
 import { ArrowUpRight, Clock, Globe, Mail, MapPin, MessageCircle, Phone, RotateCcw, Save, Star } from "lucide-react";
-import { useEffect, useState, type FormEvent, type ReactNode } from "react";
+import { useState, type FormEvent, type ReactNode } from "react";
 import { api, CLIENT_URL, useApiData } from "../../api/api";
 import { buttonClass } from "../../components/ui/button-class";
 import { useFeedback } from "../../components/ui/feedback-context";
@@ -7,6 +7,7 @@ import { toPayload, toValues, validate, type FieldDef, type Values } from "../..
 import { FormFields } from "../../components/ui/FormFields";
 import { Alert, Badge, Button, Card, CardHeader, ErrorState, PageHeader, Spinner } from "../../components/ui/ui";
 import { cn } from "../../lib/cn";
+import { useUnsavedChanges } from "../../lib/useUnsavedChanges";
 import { formatDateTime, timeAgo } from "../../lib/format";
 import type { ContactSettings as Contact, SocialPlatform } from "../../lib/types";
 
@@ -192,17 +193,11 @@ export default function ContactSettings() {
 
   const dirty = !!values && JSON.stringify(values) !== initial;
 
-  // Warn before leaving the page with unsaved edits
-  useEffect(() => {
-    if (!dirty) return;
-    const warn = (event: BeforeUnloadEvent) => event.preventDefault();
-    window.addEventListener("beforeunload", warn);
-    return () => window.removeEventListener("beforeunload", warn);
-  }, [dirty]);
+  useUnsavedChanges(dirty || saving);
 
   const save = async (event?: FormEvent) => {
     event?.preventDefault();
-    if (!values) return;
+    if (!values || saving) return;
     const problem = problems(values);
     if (problem) return setError(problem);
     setSaving(true);
@@ -210,6 +205,7 @@ export default function ContactSettings() {
     try {
       const { message } = await api<Contact>("settings/contact", { method: "PUT", body: toBody(values) });
       toast.success(message || "Contact details saved");
+      setInitial(JSON.stringify(values));
       settings.reload();
     } catch (err) {
       setError((err as Error).message);

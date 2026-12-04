@@ -40,7 +40,7 @@ export function buildPath(path: string, query?: Query) {
 
 export async function api<T = unknown>(
   path: string,
-  options: { method?: string; body?: unknown; query?: Query; signal?: AbortSignal } = {},
+  options: { method?: string; body?: unknown; query?: Query; signal?: AbortSignal; timeoutMs?: number } = {},
 ): Promise<{ message: string; data: T }> {
   const { body, query, signal } = options;
   const isForm = body instanceof FormData;
@@ -53,17 +53,21 @@ export async function api<T = unknown>(
       body: body === undefined ? undefined : isForm ? body : JSON.stringify(body),
       credentials: "include",
       cache: "no-store",
-      signal,
+      signal: signal ? AbortSignal.any([signal, AbortSignal.timeout(options.timeoutMs ?? 30000)]) : AbortSignal.timeout(options.timeoutMs ?? 30000),
     });
   } catch (error) {
-    if ((error as Error)?.name === "AbortError") throw error;
+    if (signal?.aborted || (error as Error)?.name === "AbortError") throw error;
+    if ((error as Error)?.name === "TimeoutError") throw new ApiError("The server took too long to respond. Please try again.", 504);
     throw new ApiError("Can't reach the server. Check your connection and try again.", 0);
   }
 
   const json = (await res.json().catch(() => null)) as { success?: boolean; message?: unknown; data?: T } | null;
+  if (res.status >= 500 && (json === null || typeof json !== "object" || Array.isArray(json) || typeof json.success !== "boolean")) {
+    throw new ApiError("The API is temporarily unavailable. Please try again shortly.", 503);
+  }
   // An HTML page (hosting fallback) or empty body means the request never reached mec-api.
   // Treating that as success would "sign in" without a session, then bounce back to the login page.
-  if (res.ok && (json === null || typeof json !== "object")) {
+  if (res.ok && (json === null || typeof json !== "object" || Array.isArray(json) || typeof json.success !== "boolean")) {
     throw new ApiError("The API didn't respond correctly. Check that /mec-api reaches the backend (VITE_API_BASE_URL or the host's proxy).", 502);
   }
   if (!res.ok || json?.success === false) {
@@ -72,7 +76,7 @@ export async function api<T = unknown>(
     let message = Array.isArray(raw) ? raw.join(". ") : typeof raw === "string" && raw ? raw : `Request failed (${res.status})`;
     if (res.status === 429) message = "Too many requests. Please wait a moment and try again.";
     if (res.status === 401 && !PUBLIC_AUTH.test(path)) window.dispatchEvent(new Event(UNAUTHORIZED_EVENT));
-    throw new ApiError(message, res.status);
+    throw new ApiError(message, res.ok ? 400 : res.status);
   }
   return { message: typeof json?.message === "string" ? json.message : "", data: json?.data as T };
 }
@@ -82,7 +86,7 @@ export async function uploadFile(file: File, folder: UploadFolder): Promise<stri
   const form = new FormData();
   form.append("images", file);
   form.append("folder", folder);
-  const { data } = await api<{ url: string }[]>("img/upload", { body: form });
+  const { data } = await api<{ url: string }[]>("img/upload", { body: form, timeoutMs: 120000 });
   if (!data?.[0]?.url) throw new ApiError("Upload failed", 500);
   return data[0].url;
 }

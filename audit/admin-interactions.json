@@ -1,0 +1,12 @@
+{
+  "checks": [
+    "search history restored",
+    "modal focus wraps",
+    "dynamic sections fit every requested width",
+    "unsaved create cancelled without persistence",
+    "mobile Escape restores focus",
+    "status filter keyboard selection",
+    "existing case-study detail modal responsive"
+  ],
+  "writesAttempted": []
+}

@@ -25,7 +25,7 @@ import {
   X,
   type LucideIcon,
 } from "lucide-react";
-import { Suspense, useCallback, useEffect, useMemo, useState } from "react";
+import { Suspense, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { Link, NavLink, Outlet, useLocation, useNavigate } from "react-router-dom";
 import { api, ApiError, CLIENT_URL, UNAUTHORIZED_EVENT } from "../../api/api";
 import ErrorPage from "../feedback/ErrorPage";
@@ -110,6 +110,7 @@ export default function AdminShell() {
   const [user, setUser] = useState<Admin | null>(null);
   const [counts, setCounts] = useState<Counts | null>(null);
   const [menuOpen, setMenuOpen] = useState(false);
+  const mobileMenu = useRef<HTMLElement>(null);
   const [openedFor, setOpenedFor] = useState(location.pathname);
   /** HTTP status of a failed session check that wasn't a sign-in problem (0 = unreachable). */
   const [sessionError, setSessionError] = useState<number | null>(null);
@@ -119,6 +120,26 @@ export default function AdminShell() {
     setOpenedFor(location.pathname);
     setMenuOpen(false);
   }
+
+  useEffect(() => {
+    if (!menuOpen) return;
+    const menu = mobileMenu.current;
+    const opener = document.activeElement as HTMLElement | null;
+    const overflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    const focusable = () => Array.from(menu?.querySelectorAll<HTMLElement>('a[href],button:not([disabled])') ?? []).filter(element => element.getClientRects().length > 0);
+    focusable()[0]?.focus();
+    const onKey = (event: KeyboardEvent) => {
+      if (document.querySelector('[role="dialog"][aria-labelledby]')) return;
+      if (event.key === "Escape") { event.preventDefault(); setMenuOpen(false); }
+      if (event.key !== "Tab") return;
+      const items = focusable(), first = items[0], last = items[items.length - 1];
+      if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last?.focus(); }
+      else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first?.focus(); }
+    };
+    document.addEventListener("keydown", onKey);
+    return () => { document.removeEventListener("keydown", onKey); document.body.style.overflow = overflow; opener?.focus(); };
+  }, [menuOpen]);
 
   const toLogin = useCallback(() => {
     const next = window.location.pathname + window.location.search;
@@ -273,6 +294,7 @@ export default function AdminShell() {
             onClick={() => setMenuOpen(true)}
             aria-label="Open menu"
             aria-expanded={menuOpen}
+            aria-controls="mobile-navigation"
             className="relative rounded-lg p-2 text-ink hover:bg-paper"
           >
             <Menu className="size-5" />
@@ -283,7 +305,7 @@ export default function AdminShell() {
         {menuOpen && (
           <div className="fixed inset-0 z-50 lg:hidden">
             <div className="absolute inset-0 animate-fade bg-ink/40" onClick={() => setMenuOpen(false)} aria-hidden />
-            <aside className="absolute inset-y-0 left-0 w-72 max-w-[85vw] animate-rise bg-white shadow-window [animation-duration:200ms]">
+            <aside id="mobile-navigation" ref={mobileMenu} role="dialog" aria-modal="true" aria-label="Navigation" className="absolute inset-y-0 left-0 w-72 max-w-[85vw] animate-rise bg-white shadow-window [animation-duration:200ms]">
               <button
                 type="button"
                 onClick={() => setMenuOpen(false)}

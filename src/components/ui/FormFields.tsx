@@ -1,5 +1,5 @@
 import { ArrowDown, ArrowUp, ImagePlus, LoaderCircle, Plus, Trash2, Upload } from "lucide-react";
-import { useId, useRef, useState, type DragEvent } from "react";
+import { createContext, useContext, useId, useRef, useState, type DragEvent } from "react";
 import { uploadFile } from "../../api/api";
 import { cn } from "../../lib/cn";
 import type { UploadFolder } from "../../lib/types";
@@ -8,15 +8,20 @@ import { emptyValues, isWide, type FieldDef, type Values } from "./fields";
 import { Button, Field, IconButton, Input, Select, Switch, Textarea } from "./ui";
 
 /** Renders a list of FieldDefs as a two-column form grid. */
-export function FormFields({ fields, values, onChange }: { fields: FieldDef[]; values: Values; onChange: (values: Values) => void }) {
+const UploadContext = createContext<((delta: number) => void) | undefined>(undefined);
+
+export function FormFields({ fields, values, onChange, onUploadStateChange }: { fields: FieldDef[]; values: Values; onChange: (values: Values) => void; onUploadStateChange?: (delta: number) => void }) {
+  const parentUploadState = useContext(UploadContext);
   return (
-    <div className="grid gap-x-4 gap-y-5 sm:grid-cols-2">
+    <UploadContext.Provider value={onUploadStateChange ?? parentUploadState}>
+    <div className="grid min-w-0 grid-cols-1 gap-x-4 gap-y-5 sm:grid-cols-2">
       {fields.map((field) => (
-        <div key={field.name} className={cn(isWide(field) && "sm:col-span-2")}>
+        <div key={field.name} className={cn("min-w-0", isWide(field) && "sm:col-span-2")}>
           <FieldInput field={field} value={values[field.name]} onChange={(value) => onChange({ ...values, [field.name]: value })} />
         </div>
       ))}
     </div>
+    </UploadContext.Provider>
   );
 }
 
@@ -38,6 +43,7 @@ function FieldInput({ field, value, onChange }: { field: FieldDef; value: unknow
             value={text}
             required={field.required}
             maxLength={field.maxLength}
+            minLength={field.minLength}
             placeholder={field.placeholder}
             onChange={(e) => onChange(e.target.value)}
           />
@@ -116,6 +122,7 @@ function FieldInput({ field, value, onChange }: { field: FieldDef; value: unknow
             value={text}
             required={field.required}
             maxLength={field.maxLength}
+            minLength={field.minLength}
             placeholder={field.placeholder}
             autoComplete={field.autoComplete ?? "off"}
             onChange={(e) => onChange(e.target.value)}
@@ -133,19 +140,24 @@ const MAX_MB = 10;
 function useUpload(folder: UploadFolder) {
   const { toast } = useFeedback();
   const [busy, setBusy] = useState(false);
+  const running = useRef(false);
+  const uploadStateChanged = useContext(UploadContext);
   const run = async (files: File[]): Promise<string[]> => {
+    if (running.current) return [];
     const valid = files.filter((file) => {
       if (!ACCEPT.split(",").includes(file.type)) {
         toast.error(`${file.name}: use a JPEG, PNG, WebP or GIF image.`);
         return false;
       }
-      if (file.size > MAX_MB * 1024 * 1024) {
+      if (!file.size || file.size > MAX_MB * 1024 * 1024) {
         toast.error(`${file.name} is larger than ${MAX_MB} MB.`);
         return false;
       }
       return true;
     });
     if (!valid.length) return [];
+    running.current = true;
+    uploadStateChanged?.(1);
     setBusy(true);
     const urls: string[] = [];
     try {
@@ -154,6 +166,8 @@ function useUpload(folder: UploadFolder) {
       toast.error((error as Error).message);
     } finally {
       setBusy(false);
+      running.current = false;
+      uploadStateChanged?.(-1);
     }
     return urls;
   };
@@ -201,16 +215,17 @@ function ImageInput({ id, folder, value, onChange }: { id: string; folder: Uploa
           drop.over ? "border-accent bg-accent-soft text-accent-ink" : "border-line-strong",
         )}
         aria-label={value ? "Replace image" : "Upload image"}
+        disabled={busy}
       >
         {busy ? <LoaderCircle className="size-5 animate-spin" /> : value ? <img src={value} alt="" className="size-full object-cover" /> : <ImagePlus className="size-6" />}
       </button>
       <div className="flex min-w-0 flex-col gap-2">
-        <div className="flex gap-2">
+        <div className="flex flex-wrap gap-2">
           <Button size="sm" variant="secondary" icon={<Upload className="size-3.5" />} loading={busy} onClick={() => picker.current?.click()}>
             {value ? "Replace" : "Upload"}
           </Button>
           {value && (
-            <Button size="sm" variant="ghost" onClick={() => onChange("")}>
+            <Button size="sm" variant="ghost" disabled={busy} onClick={() => onChange("")}>
               Remove
             </Button>
           )}
@@ -334,7 +349,7 @@ function GroupInput({ field, value, onChange }: { field: Extract<FieldDef, { typ
   };
 
   return (
-    <fieldset className="flex flex-col gap-3">
+    <fieldset className="flex min-w-0 flex-col gap-3">
       {field.label && (
         <legend className="mb-2 text-[13px] font-medium text-ink">
           {field.label}

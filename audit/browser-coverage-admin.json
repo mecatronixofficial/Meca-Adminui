@@ -1,0 +1,1935 @@
+{
+  "test": "authenticated admin modules: real read-only APIs, forms and responsive layouts",
+  "status": "passed",
+  "admin": [
+    {
+      "path": "/mec-admin",
+      "title": "Good afternoon, Mecatronix",
+      "alerts": [],
+      "access": "authenticated-read-only",
+      "viewports": [
+        {
+          "width": 320,
+          "viewport": 320,
+          "scroll": 320,
+          "overflow": []
+        },
+        {
+          "width": 375,
+          "viewport": 375,
+          "scroll": 375,
+          "overflow": []
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "overflow": []
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "overflow": []
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "overflow": []
+        },
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "overflow": []
+        },
+        {
+          "width": 1920,
+          "viewport": 1920,
+          "scroll": 1920,
+          "overflow": []
+        }
+      ]
+    },
+    {
+      "path": "/mec-admin/enquiries",
+      "title": "Enquiries",
+      "alerts": [],
+      "access": "authenticated-read-only",
+      "viewports": [
+        {
+          "width": 320,
+          "viewport": 320,
+          "scroll": 320,
+          "overflow": []
+        },
+        {
+          "width": 375,
+          "viewport": 375,
+          "scroll": 375,
+          "overflow": []
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "overflow": []
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "overflow": []
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "overflow": []
+        },
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "overflow": []
+        },
+        {
+          "width": 1920,
+          "viewport": 1920,
+          "scroll": 1920,
+          "overflow": []
+        }
+      ]
+    },
+    {
+      "path": "/mec-admin/previews",
+      "title": "Website previews",
+      "alerts": [],
+      "access": "authenticated-read-only",
+      "viewports": [
+        {
+          "width": 320,
+          "viewport": 320,
+          "scroll": 320,
+          "overflow": [
+            {
+              "tag": "TABLE",
+              "className": "w-full text-left text-sm"
+            },
+            {
+              "tag": "THEAD",
+              "className": ""
+            },
+            {
+              "tag": "TR",
+              "className": "border-b border-line bg-paper/50 text-xs text-muted"
+            },
+            {
+              "tag": "TH",
+              "className": "relative px-4 py-2.5 text-right font-medium"
+            },
+            {
+              "tag": "SPAN",
+              "className": "sr-only"
+            }
+          ]
+        },
+        {
+          "width": 375,
+          "viewport": 375,
+          "scroll": 375,
+          "overflow": [
+            {
+              "tag": "TABLE",
+              "className": "w-full text-left text-sm"
+            },
+            {
+              "tag": "THEAD",
+              "className": ""
+            },
+            {
+              "tag": "TR",
+              "className": "border-b border-line bg-paper/50 text-xs text-muted"
+            },
+            {
+              "tag": "TH",
+              "className": "relative px-4 py-2.5 text-right font-medium"
+            },
+            {
+              "tag": "SPAN",
+              "className": "sr-only"
+            }
+          ]
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "overflow": [
+            {
+              "tag": "TABLE",
+              "className": "w-full text-left text-sm"
+            },
+            {
+              "tag": "THEAD",
+              "className": ""
+            },
+            {
+              "tag": "TR",
+              "className": "border-b border-line bg-paper/50 text-xs text-muted"
+            },
+            {
+              "tag": "TH",
+              "className": "relative px-4 py-2.5 text-right font-medium"
+            },
+            {
+              "tag": "SPAN",
+              "className": "sr-only"
+            }
+          ]
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "overflow": [
+            {
+              "tag": "TABLE",
+              "className": "w-full text-left text-sm"
+            },
+            {
+              "tag": "THEAD",
+              "className": ""
+            },
+            {
+              "tag": "TR",
+              "className": "border-b border-line bg-paper/50 text-xs text-muted"
+            },
+            {
+              "tag": "TH",
+              "className": "relative px-4 py-2.5 text-right font-medium"
+            },
+            {
+              "tag": "TBODY",
+              "className": ""
+            }
+          ]
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "overflow": [
+            {
+              "tag": "TABLE",
+              "className": "w-full text-left text-sm"
+            },
+            {
+              "tag": "THEAD",
+              "className": ""
+            },
+            {
+              "tag": "TR",
+              "className": "border-b border-line bg-paper/50 text-xs text-muted"
+            },
+            {
+              "tag": "TH",
+              "className": "relative px-4 py-2.5 text-right font-medium"
+            },
+            {
+              "tag": "SPAN",
+              "className": "sr-only"
+            }
+          ]
+        },
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "overflow": []
+        },
+        {
+          "width": 1920,
+          "viewport": 1920,
+          "scroll": 1920,
+          "overflow": []
+        }
+      ]
+    },
+    {
+      "path": "/mec-admin/reviews",
+      "title": "Reviews",
+      "alerts": [],
+      "access": "authenticated-read-only",
+      "viewports": [
+        {
+          "width": 320,
+          "viewport": 320,
+          "scroll": 320,
+          "overflow": []
+        },
+        {
+          "width": 375,
+          "viewport": 375,
+          "scroll": 375,
+          "overflow": []
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "overflow": []
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "overflow": []
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "overflow": []
+        },
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "overflow": []
+        },
+        {
+          "width": 1920,
+          "viewport": 1920,
+          "scroll": 1920,
+          "overflow": []
+        }
+      ]
+    },
+    {
+      "path": "/mec-admin/reviews#new-form",
+      "viewports": [
+        {
+          "width": 320,
+          "viewport": 320,
+          "scroll": 320,
+          "overflow": []
+        },
+        {
+          "width": 375,
+          "viewport": 375,
+          "scroll": 375,
+          "overflow": []
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "overflow": []
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "overflow": []
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "overflow": []
+        },
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "overflow": []
+        },
+        {
+          "width": 1920,
+          "viewport": 1920,
+          "scroll": 1920,
+          "overflow": []
+        }
+      ]
+    },
+    {
+      "path": "/mec-admin/subscribers",
+      "title": "Subscribers",
+      "alerts": [],
+      "access": "authenticated-read-only",
+      "viewports": [
+        {
+          "width": 320,
+          "viewport": 320,
+          "scroll": 320,
+          "overflow": []
+        },
+        {
+          "width": 375,
+          "viewport": 375,
+          "scroll": 375,
+          "overflow": []
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "overflow": []
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "overflow": []
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "overflow": []
+        },
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "overflow": []
+        },
+        {
+          "width": 1920,
+          "viewport": 1920,
+          "scroll": 1920,
+          "overflow": []
+        }
+      ]
+    },
+    {
+      "path": "/mec-admin/banners",
+      "title": "Banners",
+      "alerts": [],
+      "access": "authenticated-read-only",
+      "viewports": [
+        {
+          "width": 320,
+          "viewport": 320,
+          "scroll": 320,
+          "overflow": []
+        },
+        {
+          "width": 375,
+          "viewport": 375,
+          "scroll": 375,
+          "overflow": []
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "overflow": []
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "overflow": []
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "overflow": []
+        },
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "overflow": []
+        },
+        {
+          "width": 1920,
+          "viewport": 1920,
+          "scroll": 1920,
+          "overflow": []
+        }
+      ]
+    },
+    {
+      "path": "/mec-admin/banners#new-form",
+      "viewports": [
+        {
+          "width": 320,
+          "viewport": 320,
+          "scroll": 320,
+          "overflow": []
+        },
+        {
+          "width": 375,
+          "viewport": 375,
+          "scroll": 375,
+          "overflow": []
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "overflow": []
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "overflow": []
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "overflow": []
+        },
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "overflow": []
+        },
+        {
+          "width": 1920,
+          "viewport": 1920,
+          "scroll": 1920,
+          "overflow": []
+        }
+      ]
+    },
+    {
+      "path": "/mec-admin/blogs",
+      "title": "Blogs",
+      "alerts": [],
+      "access": "authenticated-read-only",
+      "viewports": [
+        {
+          "width": 320,
+          "viewport": 320,
+          "scroll": 320,
+          "overflow": []
+        },
+        {
+          "width": 375,
+          "viewport": 375,
+          "scroll": 375,
+          "overflow": []
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "overflow": []
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "overflow": []
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "overflow": []
+        },
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "overflow": []
+        },
+        {
+          "width": 1920,
+          "viewport": 1920,
+          "scroll": 1920,
+          "overflow": []
+        }
+      ]
+    },
+    {
+      "path": "/mec-admin/blogs#new-form",
+      "viewports": [
+        {
+          "width": 320,
+          "viewport": 320,
+          "scroll": 320,
+          "overflow": []
+        },
+        {
+          "width": 375,
+          "viewport": 375,
+          "scroll": 375,
+          "overflow": []
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "overflow": []
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "overflow": []
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "overflow": []
+        },
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "overflow": []
+        },
+        {
+          "width": 1920,
+          "viewport": 1920,
+          "scroll": 1920,
+          "overflow": []
+        }
+      ]
+    },
+    {
+      "path": "/mec-admin/work",
+      "title": "Works",
+      "alerts": [],
+      "access": "authenticated-read-only",
+      "viewports": [
+        {
+          "width": 320,
+          "viewport": 320,
+          "scroll": 320,
+          "overflow": [
+            {
+              "tag": "TABLE",
+              "className": "w-full text-left text-sm"
+            },
+            {
+              "tag": "THEAD",
+              "className": ""
+            },
+            {
+              "tag": "TR",
+              "className": "border-b border-line bg-paper/50 text-xs text-muted"
+            },
+            {
+              "tag": "TH",
+              "className": "px-4 py-2.5 font-medium whitespace-nowrap"
+            },
+            {
+              "tag": "TH",
+              "className": "px-4 py-2.5 font-medium whitespace-nowrap"
+            }
+          ]
+        },
+        {
+          "width": 375,
+          "viewport": 375,
+          "scroll": 375,
+          "overflow": [
+            {
+              "tag": "TABLE",
+              "className": "w-full text-left text-sm"
+            },
+            {
+              "tag": "THEAD",
+              "className": ""
+            },
+            {
+              "tag": "TR",
+              "className": "border-b border-line bg-paper/50 text-xs text-muted"
+            },
+            {
+              "tag": "TH",
+              "className": "px-4 py-2.5 font-medium whitespace-nowrap"
+            },
+            {
+              "tag": "TH",
+              "className": "relative px-4 py-2.5 text-right font-medium"
+            }
+          ]
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "overflow": [
+            {
+              "tag": "TABLE",
+              "className": "w-full text-left text-sm"
+            },
+            {
+              "tag": "THEAD",
+              "className": ""
+            },
+            {
+              "tag": "TR",
+              "className": "border-b border-line bg-paper/50 text-xs text-muted"
+            },
+            {
+              "tag": "TH",
+              "className": "px-4 py-2.5 font-medium whitespace-nowrap"
+            },
+            {
+              "tag": "TH",
+              "className": "relative px-4 py-2.5 text-right font-medium"
+            }
+          ]
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "overflow": [
+            {
+              "tag": "TABLE",
+              "className": "w-full text-left text-sm"
+            },
+            {
+              "tag": "THEAD",
+              "className": ""
+            },
+            {
+              "tag": "TR",
+              "className": "border-b border-line bg-paper/50 text-xs text-muted"
+            },
+            {
+              "tag": "TH",
+              "className": "relative px-4 py-2.5 text-right font-medium"
+            },
+            {
+              "tag": "SPAN",
+              "className": "sr-only"
+            }
+          ]
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "overflow": [
+            {
+              "tag": "TABLE",
+              "className": "w-full text-left text-sm"
+            },
+            {
+              "tag": "THEAD",
+              "className": ""
+            },
+            {
+              "tag": "TR",
+              "className": "border-b border-line bg-paper/50 text-xs text-muted"
+            },
+            {
+              "tag": "TH",
+              "className": "relative px-4 py-2.5 text-right font-medium"
+            },
+            {
+              "tag": "SPAN",
+              "className": "sr-only"
+            }
+          ]
+        },
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "overflow": []
+        },
+        {
+          "width": 1920,
+          "viewport": 1920,
+          "scroll": 1920,
+          "overflow": []
+        }
+      ]
+    },
+    {
+      "path": "/mec-admin/work#new-form",
+      "viewports": [
+        {
+          "width": 320,
+          "viewport": 320,
+          "scroll": 320,
+          "overflow": [
+            {
+              "tag": "TABLE",
+              "className": "w-full text-left text-sm"
+            },
+            {
+              "tag": "THEAD",
+              "className": ""
+            },
+            {
+              "tag": "TR",
+              "className": "border-b border-line bg-paper/50 text-xs text-muted"
+            },
+            {
+              "tag": "TH",
+              "className": "px-4 py-2.5 font-medium whitespace-nowrap"
+            },
+            {
+              "tag": "TH",
+              "className": "px-4 py-2.5 font-medium whitespace-nowrap"
+            }
+          ]
+        },
+        {
+          "width": 375,
+          "viewport": 375,
+          "scroll": 375,
+          "overflow": [
+            {
+              "tag": "TABLE",
+              "className": "w-full text-left text-sm"
+            },
+            {
+              "tag": "THEAD",
+              "className": ""
+            },
+            {
+              "tag": "TR",
+              "className": "border-b border-line bg-paper/50 text-xs text-muted"
+            },
+            {
+              "tag": "TH",
+              "className": "px-4 py-2.5 font-medium whitespace-nowrap"
+            },
+            {
+              "tag": "TH",
+              "className": "relative px-4 py-2.5 text-right font-medium"
+            }
+          ]
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "overflow": [
+            {
+              "tag": "TABLE",
+              "className": "w-full text-left text-sm"
+            },
+            {
+              "tag": "THEAD",
+              "className": ""
+            },
+            {
+              "tag": "TR",
+              "className": "border-b border-line bg-paper/50 text-xs text-muted"
+            },
+            {
+              "tag": "TH",
+              "className": "px-4 py-2.5 font-medium whitespace-nowrap"
+            },
+            {
+              "tag": "TH",
+              "className": "relative px-4 py-2.5 text-right font-medium"
+            }
+          ]
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "overflow": [
+            {
+              "tag": "TABLE",
+              "className": "w-full text-left text-sm"
+            },
+            {
+              "tag": "THEAD",
+              "className": ""
+            },
+            {
+              "tag": "TR",
+              "className": "border-b border-line bg-paper/50 text-xs text-muted"
+            },
+            {
+              "tag": "TH",
+              "className": "relative px-4 py-2.5 text-right font-medium"
+            },
+            {
+              "tag": "SPAN",
+              "className": "sr-only"
+            }
+          ]
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "overflow": [
+            {
+              "tag": "TABLE",
+              "className": "w-full text-left text-sm"
+            },
+            {
+              "tag": "THEAD",
+              "className": ""
+            },
+            {
+              "tag": "TR",
+              "className": "border-b border-line bg-paper/50 text-xs text-muted"
+            },
+            {
+              "tag": "TH",
+              "className": "relative px-4 py-2.5 text-right font-medium"
+            },
+            {
+              "tag": "SPAN",
+              "className": "sr-only"
+            }
+          ]
+        },
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "overflow": []
+        },
+        {
+          "width": 1920,
+          "viewport": 1920,
+          "scroll": 1920,
+          "overflow": []
+        }
+      ]
+    },
+    {
+      "path": "/mec-admin/project",
+      "title": "Projects",
+      "alerts": [],
+      "access": "authenticated-read-only",
+      "viewports": [
+        {
+          "width": 320,
+          "viewport": 320,
+          "scroll": 320,
+          "overflow": []
+        },
+        {
+          "width": 375,
+          "viewport": 375,
+          "scroll": 375,
+          "overflow": []
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "overflow": []
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "overflow": []
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "overflow": []
+        },
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "overflow": []
+        },
+        {
+          "width": 1920,
+          "viewport": 1920,
+          "scroll": 1920,
+          "overflow": []
+        }
+      ]
+    },
+    {
+      "path": "/mec-admin/project#new-form",
+      "viewports": [
+        {
+          "width": 320,
+          "viewport": 320,
+          "scroll": 320,
+          "overflow": []
+        },
+        {
+          "width": 375,
+          "viewport": 375,
+          "scroll": 375,
+          "overflow": []
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "overflow": []
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "overflow": []
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "overflow": []
+        },
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "overflow": []
+        },
+        {
+          "width": 1920,
+          "viewport": 1920,
+          "scroll": 1920,
+          "overflow": []
+        }
+      ]
+    },
+    {
+      "path": "/mec-admin/project-media",
+      "title": "Work details & media",
+      "alerts": [],
+      "access": "authenticated-read-only",
+      "viewports": [
+        {
+          "width": 320,
+          "viewport": 320,
+          "scroll": 320,
+          "overflow": []
+        },
+        {
+          "width": 375,
+          "viewport": 375,
+          "scroll": 375,
+          "overflow": []
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "overflow": []
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "overflow": []
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "overflow": []
+        },
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "overflow": []
+        },
+        {
+          "width": 1920,
+          "viewport": 1920,
+          "scroll": 1920,
+          "overflow": []
+        }
+      ]
+    },
+    {
+      "path": "/mec-admin/meca-board",
+      "title": "MECA robot board",
+      "alerts": [],
+      "access": "authenticated-read-only",
+      "viewports": [
+        {
+          "width": 320,
+          "viewport": 320,
+          "scroll": 320,
+          "overflow": []
+        },
+        {
+          "width": 375,
+          "viewport": 375,
+          "scroll": 375,
+          "overflow": []
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "overflow": []
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "overflow": []
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "overflow": []
+        },
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "overflow": []
+        },
+        {
+          "width": 1920,
+          "viewport": 1920,
+          "scroll": 1920,
+          "overflow": []
+        }
+      ]
+    },
+    {
+      "path": "/mec-admin/tech",
+      "title": "Technology",
+      "alerts": [],
+      "access": "authenticated-read-only",
+      "viewports": [
+        {
+          "width": 320,
+          "viewport": 320,
+          "scroll": 320,
+          "overflow": []
+        },
+        {
+          "width": 375,
+          "viewport": 375,
+          "scroll": 375,
+          "overflow": []
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "overflow": []
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "overflow": []
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "overflow": []
+        },
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "overflow": []
+        },
+        {
+          "width": 1920,
+          "viewport": 1920,
+          "scroll": 1920,
+          "overflow": []
+        }
+      ]
+    },
+    {
+      "path": "/mec-admin/clients",
+      "title": "Clients",
+      "alerts": [],
+      "access": "authenticated-read-only",
+      "viewports": [
+        {
+          "width": 320,
+          "viewport": 320,
+          "scroll": 320,
+          "overflow": []
+        },
+        {
+          "width": 375,
+          "viewport": 375,
+          "scroll": 375,
+          "overflow": []
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "overflow": []
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "overflow": []
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "overflow": []
+        },
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "overflow": []
+        },
+        {
+          "width": 1920,
+          "viewport": 1920,
+          "scroll": 1920,
+          "overflow": []
+        }
+      ]
+    },
+    {
+      "path": "/mec-admin/clients#new-form",
+      "viewports": [
+        {
+          "width": 320,
+          "viewport": 320,
+          "scroll": 320,
+          "overflow": []
+        },
+        {
+          "width": 375,
+          "viewport": 375,
+          "scroll": 375,
+          "overflow": []
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "overflow": []
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "overflow": []
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "overflow": []
+        },
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "overflow": []
+        },
+        {
+          "width": 1920,
+          "viewport": 1920,
+          "scroll": 1920,
+          "overflow": []
+        }
+      ]
+    },
+    {
+      "path": "/mec-admin/team",
+      "title": "Team & founders",
+      "alerts": [],
+      "access": "authenticated-read-only",
+      "viewports": [
+        {
+          "width": 320,
+          "viewport": 320,
+          "scroll": 320,
+          "overflow": []
+        },
+        {
+          "width": 375,
+          "viewport": 375,
+          "scroll": 375,
+          "overflow": []
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "overflow": []
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "overflow": []
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "overflow": []
+        },
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "overflow": []
+        },
+        {
+          "width": 1920,
+          "viewport": 1920,
+          "scroll": 1920,
+          "overflow": []
+        }
+      ]
+    },
+    {
+      "path": "/mec-admin/team#new-form",
+      "viewports": [
+        {
+          "width": 320,
+          "viewport": 320,
+          "scroll": 320,
+          "overflow": []
+        },
+        {
+          "width": 375,
+          "viewport": 375,
+          "scroll": 375,
+          "overflow": []
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "overflow": []
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "overflow": []
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "overflow": []
+        },
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "overflow": []
+        },
+        {
+          "width": 1920,
+          "viewport": 1920,
+          "scroll": 1920,
+          "overflow": []
+        }
+      ]
+    },
+    {
+      "path": "/mec-admin/contact",
+      "title": "Contact details",
+      "alerts": [],
+      "access": "authenticated-read-only",
+      "viewports": [
+        {
+          "width": 320,
+          "viewport": 320,
+          "scroll": 320,
+          "overflow": []
+        },
+        {
+          "width": 375,
+          "viewport": 375,
+          "scroll": 375,
+          "overflow": []
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "overflow": []
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "overflow": []
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "overflow": []
+        },
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "overflow": []
+        },
+        {
+          "width": 1920,
+          "viewport": 1920,
+          "scroll": 1920,
+          "overflow": []
+        }
+      ]
+    },
+    {
+      "path": "/mec-admin/invoice",
+      "title": "Invoices",
+      "alerts": [],
+      "access": "authenticated-read-only",
+      "viewports": [
+        {
+          "width": 320,
+          "viewport": 320,
+          "scroll": 320,
+          "overflow": []
+        },
+        {
+          "width": 375,
+          "viewport": 375,
+          "scroll": 375,
+          "overflow": []
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "overflow": []
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "overflow": []
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "overflow": []
+        },
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "overflow": []
+        },
+        {
+          "width": 1920,
+          "viewport": 1920,
+          "scroll": 1920,
+          "overflow": []
+        }
+      ]
+    },
+    {
+      "path": "/mec-admin/invoice#new-form",
+      "viewports": [
+        {
+          "width": 320,
+          "viewport": 320,
+          "scroll": 320,
+          "overflow": []
+        },
+        {
+          "width": 375,
+          "viewport": 375,
+          "scroll": 375,
+          "overflow": []
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "overflow": []
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "overflow": []
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "overflow": []
+        },
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "overflow": []
+        },
+        {
+          "width": 1920,
+          "viewport": 1920,
+          "scroll": 1920,
+          "overflow": []
+        }
+      ]
+    },
+    {
+      "path": "/mec-admin/quotation",
+      "title": "Quotations",
+      "alerts": [],
+      "access": "authenticated-read-only",
+      "viewports": [
+        {
+          "width": 320,
+          "viewport": 320,
+          "scroll": 320,
+          "overflow": [
+            {
+              "tag": "DIV",
+              "className": "quotation-preview mx-auto flex w-[794px] flex-col gap-6"
+            },
+            {
+              "tag": "DIV",
+              "className": "quotation-a4 flex bg-white font-[Arial,Helvetica,sans-serif] text-[13px] text-neutral-950 shadow-lift print:shadow-none"
+            },
+            {
+              "tag": "MAIN",
+              "className": "flex flex-1 flex-col px-8 py-7"
+            },
+            {
+              "tag": "DIV",
+              "className": "mb-5 flex items-start justify-between gap-6 border-b-2 border-[#0b0d12] pb-5"
+            },
+            {
+              "tag": "DIV",
+              "className": ""
+            }
+          ]
+        },
+        {
+          "width": 375,
+          "viewport": 375,
+          "scroll": 375,
+          "overflow": [
+            {
+              "tag": "DIV",
+              "className": "quotation-preview mx-auto flex w-[794px] flex-col gap-6"
+            },
+            {
+              "tag": "DIV",
+              "className": "quotation-a4 flex bg-white font-[Arial,Helvetica,sans-serif] text-[13px] text-neutral-950 shadow-lift print:shadow-none"
+            },
+            {
+              "tag": "MAIN",
+              "className": "flex flex-1 flex-col px-8 py-7"
+            },
+            {
+              "tag": "DIV",
+              "className": "mb-5 flex items-start justify-between gap-6 border-b-2 border-[#0b0d12] pb-5"
+            },
+            {
+              "tag": "DIV",
+              "className": ""
+            }
+          ]
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "overflow": [
+            {
+              "tag": "DIV",
+              "className": "quotation-preview mx-auto flex w-[794px] flex-col gap-6"
+            },
+            {
+              "tag": "DIV",
+              "className": "quotation-a4 flex bg-white font-[Arial,Helvetica,sans-serif] text-[13px] text-neutral-950 shadow-lift print:shadow-none"
+            },
+            {
+              "tag": "MAIN",
+              "className": "flex flex-1 flex-col px-8 py-7"
+            },
+            {
+              "tag": "DIV",
+              "className": "mb-5 flex items-start justify-between gap-6 border-b-2 border-[#0b0d12] pb-5"
+            },
+            {
+              "tag": "DIV",
+              "className": ""
+            }
+          ]
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "overflow": [
+            {
+              "tag": "DIV",
+              "className": "quotation-preview mx-auto flex w-[794px] flex-col gap-6"
+            },
+            {
+              "tag": "DIV",
+              "className": "quotation-a4 flex bg-white font-[Arial,Helvetica,sans-serif] text-[13px] text-neutral-950 shadow-lift print:shadow-none"
+            },
+            {
+              "tag": "MAIN",
+              "className": "flex flex-1 flex-col px-8 py-7"
+            },
+            {
+              "tag": "DIV",
+              "className": "mb-5 flex items-start justify-between gap-6 border-b-2 border-[#0b0d12] pb-5"
+            },
+            {
+              "tag": "DIV",
+              "className": "w-[210px] border-r-4 border-[#e10600] bg-neutral-100 px-4 py-3 text-right"
+            }
+          ]
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "overflow": [
+            {
+              "tag": "DIV",
+              "className": "quotation-preview mx-auto flex w-[794px] flex-col gap-6"
+            },
+            {
+              "tag": "DIV",
+              "className": "quotation-a4 flex bg-white font-[Arial,Helvetica,sans-serif] text-[13px] text-neutral-950 shadow-lift print:shadow-none"
+            },
+            {
+              "tag": "MAIN",
+              "className": "flex flex-1 flex-col px-8 py-7"
+            },
+            {
+              "tag": "DIV",
+              "className": "mb-5 flex items-start justify-between gap-6 border-b-2 border-[#0b0d12] pb-5"
+            },
+            {
+              "tag": "DIV",
+              "className": "w-[210px] border-r-4 border-[#e10600] bg-neutral-100 px-4 py-3 text-right"
+            }
+          ]
+        },
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "overflow": []
+        },
+        {
+          "width": 1920,
+          "viewport": 1920,
+          "scroll": 1920,
+          "overflow": []
+        }
+      ]
+    },
+    {
+      "path": "/mec-admin/voucher",
+      "title": "Vouchers",
+      "alerts": [],
+      "access": "authenticated-read-only",
+      "viewports": [
+        {
+          "width": 320,
+          "viewport": 320,
+          "scroll": 320,
+          "overflow": []
+        },
+        {
+          "width": 375,
+          "viewport": 375,
+          "scroll": 375,
+          "overflow": []
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "overflow": []
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "overflow": []
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "overflow": []
+        },
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "overflow": []
+        },
+        {
+          "width": 1920,
+          "viewport": 1920,
+          "scroll": 1920,
+          "overflow": []
+        }
+      ]
+    },
+    {
+      "path": "/mec-admin/voucher#new-form",
+      "viewports": [
+        {
+          "width": 320,
+          "viewport": 320,
+          "scroll": 320,
+          "overflow": []
+        },
+        {
+          "width": 375,
+          "viewport": 375,
+          "scroll": 375,
+          "overflow": []
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "overflow": []
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "overflow": []
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "overflow": []
+        },
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "overflow": []
+        },
+        {
+          "width": 1920,
+          "viewport": 1920,
+          "scroll": 1920,
+          "overflow": []
+        }
+      ]
+    },
+    {
+      "path": "/mec-admin/admin",
+      "title": "Admins",
+      "alerts": [],
+      "access": "authenticated-read-only",
+      "viewports": [
+        {
+          "width": 320,
+          "viewport": 320,
+          "scroll": 320,
+          "overflow": []
+        },
+        {
+          "width": 375,
+          "viewport": 375,
+          "scroll": 375,
+          "overflow": []
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "overflow": []
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "overflow": []
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "overflow": []
+        },
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "overflow": []
+        },
+        {
+          "width": 1920,
+          "viewport": 1920,
+          "scroll": 1920,
+          "overflow": []
+        }
+      ]
+    },
+    {
+      "path": "/mec-admin/admin#new-form",
+      "viewports": [
+        {
+          "width": 320,
+          "viewport": 320,
+          "scroll": 320,
+          "overflow": []
+        },
+        {
+          "width": 375,
+          "viewport": 375,
+          "scroll": 375,
+          "overflow": []
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "overflow": []
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "overflow": []
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "overflow": []
+        },
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "overflow": []
+        },
+        {
+          "width": 1920,
+          "viewport": 1920,
+          "scroll": 1920,
+          "overflow": []
+        }
+      ]
+    },
+    {
+      "path": "/mec-admin/account",
+      "title": "My account",
+      "alerts": [],
+      "access": "authenticated-read-only",
+      "viewports": [
+        {
+          "width": 320,
+          "viewport": 320,
+          "scroll": 320,
+          "overflow": []
+        },
+        {
+          "width": 375,
+          "viewport": 375,
+          "scroll": 375,
+          "overflow": []
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "overflow": []
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "overflow": []
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "overflow": []
+        },
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "overflow": []
+        },
+        {
+          "width": 1920,
+          "viewport": 1920,
+          "scroll": 1920,
+          "overflow": []
+        }
+      ]
+    }
+  ],
+  "public": [],
+  "failures": [],
+  "diagnostics": [
+    {
+      "type": "request-failed",
+      "page": "http://localhost:4184/mec-admin",
+      "url": "http://localhost:4184/assets/SignupsChart-2lIiKlQx.js",
+      "method": "GET",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "type": "request-failed",
+      "page": "http://localhost:4184/mec-admin",
+      "url": "http://localhost:4184/assets/charts-Brb9LTV9.js",
+      "method": "GET",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "type": "request-failed",
+      "page": "http://localhost:4184/mec-admin/work",
+      "url": "https://pub-8f6b3e89d44e4c9fb68762bf64a93084.r2.dev/works/2026/11/5cfa68f1-3013-4ec0-a423-8501ec4fed39-screenshot-2026-11-28-130445.png",
+      "method": "GET",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "type": "request-failed",
+      "page": "http://localhost:4184/mec-admin/quotation",
+      "url": "http://localhost:4184/mec-api/settings/contact",
+      "method": "GET",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "type": "request-failed",
+      "page": "http://localhost:4184/mec-admin/quotation",
+      "url": "http://localhost:4184/mec-api/clients/get_all_clients",
+      "method": "GET",
+      "error": "net::ERR_ABORTED"
+    }
+  ]
+}

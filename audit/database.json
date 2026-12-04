@@ -1,0 +1,2535 @@
+{
+  "status": "verified-read-only",
+  "tlsVerified": false,
+  "tables": [
+    "admins",
+    "banners",
+    "blogs",
+    "clients",
+    "enquiries",
+    "invoices",
+    "migrations",
+    "newsletters",
+    "password_resets",
+    "project_media",
+    "projects",
+    "reviews",
+    "site_previews",
+    "site_settings",
+    "team_members",
+    "thirukkural_chapters",
+    "thirukkurals",
+    "vouchers",
+    "works"
+  ],
+  "columns": [
+    {
+      "table_name": "admins",
+      "column_name": "id",
+      "data_type": "uuid",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "admins",
+      "column_name": "img",
+      "data_type": "character varying",
+      "is_nullable": "YES",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "admins",
+      "column_name": "name",
+      "data_type": "character varying",
+      "is_nullable": "NO",
+      "character_maximum_length": 100
+    },
+    {
+      "table_name": "admins",
+      "column_name": "email",
+      "data_type": "character varying",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "admins",
+      "column_name": "phone",
+      "data_type": "character varying",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "admins",
+      "column_name": "password",
+      "data_type": "character varying",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "admins",
+      "column_name": "role",
+      "data_type": "character varying",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "admins",
+      "column_name": "createdAt",
+      "data_type": "timestamp with time zone",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "admins",
+      "column_name": "updatedAt",
+      "data_type": "timestamp with time zone",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "banners",
+      "column_name": "id",
+      "data_type": "uuid",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "banners",
+      "column_name": "name",
+      "data_type": "character varying",
+      "is_nullable": "NO",
+      "character_maximum_length": 100
+    },
+    {
+      "table_name": "banners",
+      "column_name": "description",
+      "data_type": "character varying",
+      "is_nullable": "NO",
+      "character_maximum_length": 500
+    },
+    {
+      "table_name": "banners",
+      "column_name": "img",
+      "data_type": "character varying",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "banners",
+      "column_name": "position",
+      "data_type": "integer",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "banners",
+      "column_name": "time",
+      "data_type": "timestamp with time zone",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "banners",
+      "column_name": "is_active",
+      "data_type": "boolean",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "banners",
+      "column_name": "createdAt",
+      "data_type": "timestamp with time zone",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "banners",
+      "column_name": "updatedAt",
+      "data_type": "timestamp with time zone",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "banners",
+      "column_name": "tag",
+      "data_type": "character varying",
+      "is_nullable": "YES",
+      "character_maximum_length": 40
+    },
+    {
+      "table_name": "banners",
+      "column_name": "highlights",
+      "data_type": "ARRAY",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "banners",
+      "column_name": "cta_label",
+      "data_type": "character varying",
+      "is_nullable": "YES",
+      "character_maximum_length": 40
+    },
+    {
+      "table_name": "banners",
+      "column_name": "cta_link",
+      "data_type": "character varying",
+      "is_nullable": "YES",
+      "character_maximum_length": 300
+    },
+    {
+      "table_name": "blogs",
+      "column_name": "id",
+      "data_type": "uuid",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "blogs",
+      "column_name": "blog_name",
+      "data_type": "character varying",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "blogs",
+      "column_name": "blog_images",
+      "data_type": "ARRAY",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "blogs",
+      "column_name": "short_description",
+      "data_type": "character varying",
+      "is_nullable": "NO",
+      "character_maximum_length": 250
+    },
+    {
+      "table_name": "blogs",
+      "column_name": "blog_descriptions",
+      "data_type": "jsonb",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "blogs",
+      "column_name": "is_active",
+      "data_type": "boolean",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "blogs",
+      "column_name": "createdAt",
+      "data_type": "timestamp with time zone",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "blogs",
+      "column_name": "updatedAt",
+      "data_type": "timestamp with time zone",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "clients",
+      "column_name": "id",
+      "data_type": "uuid",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "clients",
+      "column_name": "client_name",
+      "data_type": "character varying",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "clients",
+      "column_name": "companies",
+      "data_type": "jsonb",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "clients",
+      "column_name": "client_emails",
+      "data_type": "ARRAY",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "clients",
+      "column_name": "client_phones",
+      "data_type": "ARRAY",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "clients",
+      "column_name": "is_active",
+      "data_type": "boolean",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "clients",
+      "column_name": "createdAt",
+      "data_type": "timestamp with time zone",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "clients",
+      "column_name": "updatedAt",
+      "data_type": "timestamp with time zone",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "enquiries",
+      "column_name": "id",
+      "data_type": "uuid",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "enquiries",
+      "column_name": "name",
+      "data_type": "character varying",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "enquiries",
+      "column_name": "email",
+      "data_type": "character varying",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "enquiries",
+      "column_name": "phone",
+      "data_type": "character varying",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "enquiries",
+      "column_name": "company_name",
+      "data_type": "character varying",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "enquiries",
+      "column_name": "message",
+      "data_type": "character varying",
+      "is_nullable": "NO",
+      "character_maximum_length": 1000
+    },
+    {
+      "table_name": "enquiries",
+      "column_name": "is_opened",
+      "data_type": "boolean",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "enquiries",
+      "column_name": "opened_at",
+      "data_type": "timestamp with time zone",
+      "is_nullable": "YES",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "enquiries",
+      "column_name": "createdAt",
+      "data_type": "timestamp with time zone",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "enquiries",
+      "column_name": "updatedAt",
+      "data_type": "timestamp with time zone",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "invoices",
+      "column_name": "id",
+      "data_type": "uuid",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "invoices",
+      "column_name": "invoiceNo",
+      "data_type": "character varying",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "invoices",
+      "column_name": "invoiceDate",
+      "data_type": "date",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "invoices",
+      "column_name": "dueDate",
+      "data_type": "date",
+      "is_nullable": "YES",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "invoices",
+      "column_name": "clientName",
+      "data_type": "character varying",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "invoices",
+      "column_name": "clientEmail",
+      "data_type": "character varying",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "invoices",
+      "column_name": "clientPhone",
+      "data_type": "character varying",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "invoices",
+      "column_name": "items",
+      "data_type": "jsonb",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "invoices",
+      "column_name": "pageCount",
+      "data_type": "integer",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "invoices",
+      "column_name": "subtotal",
+      "data_type": "numeric",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "invoices",
+      "column_name": "total",
+      "data_type": "numeric",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "invoices",
+      "column_name": "status",
+      "data_type": "character varying",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "invoices",
+      "column_name": "billGeneratedAt",
+      "data_type": "timestamp with time zone",
+      "is_nullable": "YES",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "invoices",
+      "column_name": "sentAt",
+      "data_type": "timestamp with time zone",
+      "is_nullable": "YES",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "invoices",
+      "column_name": "sentBy",
+      "data_type": "jsonb",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "invoices",
+      "column_name": "notes",
+      "data_type": "text",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "invoices",
+      "column_name": "createdAt",
+      "data_type": "timestamp with time zone",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "invoices",
+      "column_name": "updatedAt",
+      "data_type": "timestamp with time zone",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "migrations",
+      "column_name": "id",
+      "data_type": "integer",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "migrations",
+      "column_name": "timestamp",
+      "data_type": "bigint",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "migrations",
+      "column_name": "name",
+      "data_type": "character varying",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "newsletters",
+      "column_name": "id",
+      "data_type": "uuid",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "newsletters",
+      "column_name": "email",
+      "data_type": "character varying",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "newsletters",
+      "column_name": "subscribedAt",
+      "data_type": "timestamp with time zone",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "password_resets",
+      "column_name": "id",
+      "data_type": "uuid",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "password_resets",
+      "column_name": "userId",
+      "data_type": "uuid",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "password_resets",
+      "column_name": "tokenHash",
+      "data_type": "character varying",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "password_resets",
+      "column_name": "expiresAt",
+      "data_type": "timestamp with time zone",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "password_resets",
+      "column_name": "createdAt",
+      "data_type": "timestamp with time zone",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "project_media",
+      "column_name": "slug",
+      "data_type": "character varying",
+      "is_nullable": "NO",
+      "character_maximum_length": 80
+    },
+    {
+      "table_name": "project_media",
+      "column_name": "images",
+      "data_type": "jsonb",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "project_media",
+      "column_name": "videos",
+      "data_type": "jsonb",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "project_media",
+      "column_name": "updatedAt",
+      "data_type": "timestamp with time zone",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "projects",
+      "column_name": "id",
+      "data_type": "uuid",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "projects",
+      "column_name": "project_name",
+      "data_type": "character varying",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "projects",
+      "column_name": "project_image",
+      "data_type": "character varying",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "projects",
+      "column_name": "short_description",
+      "data_type": "character varying",
+      "is_nullable": "NO",
+      "character_maximum_length": 250
+    },
+    {
+      "table_name": "projects",
+      "column_name": "project_url",
+      "data_type": "character varying",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "projects",
+      "column_name": "client_id",
+      "data_type": "uuid",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "projects",
+      "column_name": "work_id",
+      "data_type": "uuid",
+      "is_nullable": "YES",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "projects",
+      "column_name": "is_active",
+      "data_type": "boolean",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "projects",
+      "column_name": "createdAt",
+      "data_type": "timestamp with time zone",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "projects",
+      "column_name": "updatedAt",
+      "data_type": "timestamp with time zone",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "reviews",
+      "column_name": "id",
+      "data_type": "uuid",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "reviews",
+      "column_name": "user_name",
+      "data_type": "character varying",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "reviews",
+      "column_name": "user_email",
+      "data_type": "character varying",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "reviews",
+      "column_name": "company_name",
+      "data_type": "character varying",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "reviews",
+      "column_name": "rating",
+      "data_type": "smallint",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "reviews",
+      "column_name": "comment",
+      "data_type": "character varying",
+      "is_nullable": "NO",
+      "character_maximum_length": 500
+    },
+    {
+      "table_name": "reviews",
+      "column_name": "is_verified",
+      "data_type": "boolean",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "reviews",
+      "column_name": "createdAt",
+      "data_type": "timestamp with time zone",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "reviews",
+      "column_name": "updatedAt",
+      "data_type": "timestamp with time zone",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "site_previews",
+      "column_name": "id",
+      "data_type": "uuid",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "site_previews",
+      "column_name": "company_name",
+      "data_type": "character varying",
+      "is_nullable": "NO",
+      "character_maximum_length": 120
+    },
+    {
+      "table_name": "site_previews",
+      "column_name": "industry",
+      "data_type": "character varying",
+      "is_nullable": "NO",
+      "character_maximum_length": 40
+    },
+    {
+      "table_name": "site_previews",
+      "column_name": "tagline",
+      "data_type": "character varying",
+      "is_nullable": "NO",
+      "character_maximum_length": 160
+    },
+    {
+      "table_name": "site_previews",
+      "column_name": "description",
+      "data_type": "character varying",
+      "is_nullable": "NO",
+      "character_maximum_length": 600
+    },
+    {
+      "table_name": "site_previews",
+      "column_name": "logo_url",
+      "data_type": "character varying",
+      "is_nullable": "YES",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "site_previews",
+      "column_name": "brand_color",
+      "data_type": "character varying",
+      "is_nullable": "NO",
+      "character_maximum_length": 7
+    },
+    {
+      "table_name": "site_previews",
+      "column_name": "services",
+      "data_type": "ARRAY",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "site_previews",
+      "column_name": "contact_name",
+      "data_type": "character varying",
+      "is_nullable": "NO",
+      "character_maximum_length": 100
+    },
+    {
+      "table_name": "site_previews",
+      "column_name": "email",
+      "data_type": "character varying",
+      "is_nullable": "NO",
+      "character_maximum_length": 254
+    },
+    {
+      "table_name": "site_previews",
+      "column_name": "phone",
+      "data_type": "character varying",
+      "is_nullable": "NO",
+      "character_maximum_length": 30
+    },
+    {
+      "table_name": "site_previews",
+      "column_name": "city",
+      "data_type": "character varying",
+      "is_nullable": "NO",
+      "character_maximum_length": 100
+    },
+    {
+      "table_name": "site_previews",
+      "column_name": "view_count",
+      "data_type": "integer",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "site_previews",
+      "column_name": "last_viewed_at",
+      "data_type": "timestamp with time zone",
+      "is_nullable": "YES",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "site_previews",
+      "column_name": "is_contacted",
+      "data_type": "boolean",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "site_previews",
+      "column_name": "notes",
+      "data_type": "character varying",
+      "is_nullable": "NO",
+      "character_maximum_length": 1000
+    },
+    {
+      "table_name": "site_previews",
+      "column_name": "createdAt",
+      "data_type": "timestamp with time zone",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "site_previews",
+      "column_name": "updatedAt",
+      "data_type": "timestamp with time zone",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "site_settings",
+      "column_name": "key",
+      "data_type": "character varying",
+      "is_nullable": "NO",
+      "character_maximum_length": 60
+    },
+    {
+      "table_name": "site_settings",
+      "column_name": "value",
+      "data_type": "jsonb",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "site_settings",
+      "column_name": "updatedAt",
+      "data_type": "timestamp with time zone",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "team_members",
+      "column_name": "id",
+      "data_type": "uuid",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "team_members",
+      "column_name": "createdAt",
+      "data_type": "timestamp with time zone",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "team_members",
+      "column_name": "updatedAt",
+      "data_type": "timestamp with time zone",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "team_members",
+      "column_name": "name",
+      "data_type": "character varying",
+      "is_nullable": "NO",
+      "character_maximum_length": 100
+    },
+    {
+      "table_name": "team_members",
+      "column_name": "role",
+      "data_type": "character varying",
+      "is_nullable": "NO",
+      "character_maximum_length": 80
+    },
+    {
+      "table_name": "team_members",
+      "column_name": "bio",
+      "data_type": "character varying",
+      "is_nullable": "NO",
+      "character_maximum_length": 600
+    },
+    {
+      "table_name": "team_members",
+      "column_name": "photo",
+      "data_type": "character varying",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "team_members",
+      "column_name": "linkedin",
+      "data_type": "character varying",
+      "is_nullable": "YES",
+      "character_maximum_length": 300
+    },
+    {
+      "table_name": "team_members",
+      "column_name": "email",
+      "data_type": "character varying",
+      "is_nullable": "YES",
+      "character_maximum_length": 150
+    },
+    {
+      "table_name": "team_members",
+      "column_name": "position",
+      "data_type": "integer",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "team_members",
+      "column_name": "is_active",
+      "data_type": "boolean",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "thirukkural_chapters",
+      "column_name": "number",
+      "data_type": "smallint",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "thirukkural_chapters",
+      "column_name": "name",
+      "data_type": "character varying",
+      "is_nullable": "NO",
+      "character_maximum_length": 100
+    },
+    {
+      "table_name": "thirukkural_chapters",
+      "column_name": "transliteration",
+      "data_type": "character varying",
+      "is_nullable": "NO",
+      "character_maximum_length": 100
+    },
+    {
+      "table_name": "thirukkural_chapters",
+      "column_name": "translation",
+      "data_type": "character varying",
+      "is_nullable": "NO",
+      "character_maximum_length": 150
+    },
+    {
+      "table_name": "thirukkural_chapters",
+      "column_name": "paal_number",
+      "data_type": "smallint",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "thirukkural_chapters",
+      "column_name": "paal_name",
+      "data_type": "character varying",
+      "is_nullable": "NO",
+      "character_maximum_length": 50
+    },
+    {
+      "table_name": "thirukkural_chapters",
+      "column_name": "paal_transliteration",
+      "data_type": "character varying",
+      "is_nullable": "NO",
+      "character_maximum_length": 50
+    },
+    {
+      "table_name": "thirukkural_chapters",
+      "column_name": "paal_translation",
+      "data_type": "character varying",
+      "is_nullable": "NO",
+      "character_maximum_length": 50
+    },
+    {
+      "table_name": "thirukkural_chapters",
+      "column_name": "iyal_number",
+      "data_type": "smallint",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "thirukkural_chapters",
+      "column_name": "iyal_name",
+      "data_type": "character varying",
+      "is_nullable": "NO",
+      "character_maximum_length": 50
+    },
+    {
+      "table_name": "thirukkural_chapters",
+      "column_name": "iyal_transliteration",
+      "data_type": "character varying",
+      "is_nullable": "NO",
+      "character_maximum_length": 50
+    },
+    {
+      "table_name": "thirukkural_chapters",
+      "column_name": "iyal_translation",
+      "data_type": "character varying",
+      "is_nullable": "NO",
+      "character_maximum_length": 100
+    },
+    {
+      "table_name": "thirukkural_chapters",
+      "column_name": "start_kural",
+      "data_type": "smallint",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "thirukkural_chapters",
+      "column_name": "end_kural",
+      "data_type": "smallint",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "thirukkurals",
+      "column_name": "number",
+      "data_type": "smallint",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "thirukkurals",
+      "column_name": "chapter_number",
+      "data_type": "smallint",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "thirukkurals",
+      "column_name": "line1",
+      "data_type": "character varying",
+      "is_nullable": "NO",
+      "character_maximum_length": 100
+    },
+    {
+      "table_name": "thirukkurals",
+      "column_name": "line2",
+      "data_type": "character varying",
+      "is_nullable": "NO",
+      "character_maximum_length": 100
+    },
+    {
+      "table_name": "thirukkurals",
+      "column_name": "transliteration1",
+      "data_type": "character varying",
+      "is_nullable": "NO",
+      "character_maximum_length": 100
+    },
+    {
+      "table_name": "thirukkurals",
+      "column_name": "transliteration2",
+      "data_type": "character varying",
+      "is_nullable": "NO",
+      "character_maximum_length": 100
+    },
+    {
+      "table_name": "thirukkurals",
+      "column_name": "translation",
+      "data_type": "text",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "thirukkurals",
+      "column_name": "couplet",
+      "data_type": "text",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "thirukkurals",
+      "column_name": "explanation",
+      "data_type": "text",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "thirukkurals",
+      "column_name": "urai_mv",
+      "data_type": "text",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "thirukkurals",
+      "column_name": "urai_sp",
+      "data_type": "text",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "thirukkurals",
+      "column_name": "urai_mk",
+      "data_type": "text",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "thirukkurals",
+      "column_name": "is_highlighted",
+      "data_type": "boolean",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "vouchers",
+      "column_name": "id",
+      "data_type": "uuid",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "vouchers",
+      "column_name": "title",
+      "data_type": "character varying",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "vouchers",
+      "column_name": "img",
+      "data_type": "ARRAY",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "vouchers",
+      "column_name": "heading",
+      "data_type": "ARRAY",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "vouchers",
+      "column_name": "msg",
+      "data_type": "ARRAY",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "vouchers",
+      "column_name": "createdAt",
+      "data_type": "timestamp with time zone",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "vouchers",
+      "column_name": "updatedAt",
+      "data_type": "timestamp with time zone",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "works",
+      "column_name": "id",
+      "data_type": "uuid",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "works",
+      "column_name": "title",
+      "data_type": "character varying",
+      "is_nullable": "NO",
+      "character_maximum_length": 100
+    },
+    {
+      "table_name": "works",
+      "column_name": "info",
+      "data_type": "jsonb",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "works",
+      "column_name": "project_id",
+      "data_type": "uuid",
+      "is_nullable": "YES",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "works",
+      "column_name": "is_active",
+      "data_type": "boolean",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "works",
+      "column_name": "createdAt",
+      "data_type": "timestamp with time zone",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    },
+    {
+      "table_name": "works",
+      "column_name": "updatedAt",
+      "data_type": "timestamp with time zone",
+      "is_nullable": "NO",
+      "character_maximum_length": null
+    }
+  ],
+  "constraints": [
+    {
+      "table_name": "admins",
+      "constraint_name": "admins_email_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "admins",
+      "constraint_name": "admins_id_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "admins",
+      "constraint_name": "admins_name_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "admins",
+      "constraint_name": "admins_createdAt_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "admins",
+      "constraint_name": "admins_password_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "admins",
+      "constraint_name": "admins_role_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "admins",
+      "constraint_name": "admins_updatedAt_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "admins",
+      "constraint_name": "admins_phone_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "admins",
+      "constraint_name": "admins_pkey",
+      "constraint_type": "PRIMARY KEY"
+    },
+    {
+      "table_name": "admins",
+      "constraint_name": "admins_email_key",
+      "constraint_type": "UNIQUE"
+    },
+    {
+      "table_name": "banners",
+      "constraint_name": "banners_is_active_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "banners",
+      "constraint_name": "banners_createdAt_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "banners",
+      "constraint_name": "banners_description_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "banners",
+      "constraint_name": "banners_highlights_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "banners",
+      "constraint_name": "banners_id_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "banners",
+      "constraint_name": "banners_img_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "banners",
+      "constraint_name": "banners_name_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "banners",
+      "constraint_name": "banners_position_check",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "banners",
+      "constraint_name": "banners_position_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "banners",
+      "constraint_name": "banners_time_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "banners",
+      "constraint_name": "banners_updatedAt_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "banners",
+      "constraint_name": "banners_pkey",
+      "constraint_type": "PRIMARY KEY"
+    },
+    {
+      "table_name": "banners",
+      "constraint_name": "banners_position_key",
+      "constraint_type": "UNIQUE"
+    },
+    {
+      "table_name": "blogs",
+      "constraint_name": "blogs_blog_name_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "blogs",
+      "constraint_name": "blogs_createdAt_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "blogs",
+      "constraint_name": "blogs_id_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "blogs",
+      "constraint_name": "blogs_is_active_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "blogs",
+      "constraint_name": "blogs_updatedAt_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "blogs",
+      "constraint_name": "blogs_blog_images_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "blogs",
+      "constraint_name": "blogs_blog_descriptions_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "blogs",
+      "constraint_name": "blogs_short_description_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "blogs",
+      "constraint_name": "blogs_pkey",
+      "constraint_type": "PRIMARY KEY"
+    },
+    {
+      "table_name": "clients",
+      "constraint_name": "clients_is_active_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "clients",
+      "constraint_name": "clients_updatedAt_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "clients",
+      "constraint_name": "clients_client_emails_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "clients",
+      "constraint_name": "clients_client_name_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "clients",
+      "constraint_name": "clients_client_phones_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "clients",
+      "constraint_name": "clients_companies_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "clients",
+      "constraint_name": "clients_createdAt_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "clients",
+      "constraint_name": "clients_id_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "clients",
+      "constraint_name": "clients_pkey",
+      "constraint_type": "PRIMARY KEY"
+    },
+    {
+      "table_name": "enquiries",
+      "constraint_name": "enquiries_is_opened_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "enquiries",
+      "constraint_name": "enquiries_company_name_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "enquiries",
+      "constraint_name": "enquiries_createdAt_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "enquiries",
+      "constraint_name": "enquiries_email_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "enquiries",
+      "constraint_name": "enquiries_id_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "enquiries",
+      "constraint_name": "enquiries_message_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "enquiries",
+      "constraint_name": "enquiries_name_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "enquiries",
+      "constraint_name": "enquiries_phone_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "enquiries",
+      "constraint_name": "enquiries_updatedAt_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "enquiries",
+      "constraint_name": "enquiries_pkey",
+      "constraint_type": "PRIMARY KEY"
+    },
+    {
+      "table_name": "invoices",
+      "constraint_name": "invoices_clientEmail_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "invoices",
+      "constraint_name": "invoices_clientName_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "invoices",
+      "constraint_name": "invoices_clientPhone_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "invoices",
+      "constraint_name": "invoices_createdAt_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "invoices",
+      "constraint_name": "invoices_id_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "invoices",
+      "constraint_name": "invoices_invoiceDate_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "invoices",
+      "constraint_name": "invoices_invoiceNo_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "invoices",
+      "constraint_name": "invoices_items_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "invoices",
+      "constraint_name": "invoices_notes_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "invoices",
+      "constraint_name": "invoices_pageCount_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "invoices",
+      "constraint_name": "invoices_updatedAt_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "invoices",
+      "constraint_name": "invoices_subtotal_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "invoices",
+      "constraint_name": "invoices_total_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "invoices",
+      "constraint_name": "invoices_sentBy_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "invoices",
+      "constraint_name": "invoices_status_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "invoices",
+      "constraint_name": "invoices_pkey",
+      "constraint_type": "PRIMARY KEY"
+    },
+    {
+      "table_name": "invoices",
+      "constraint_name": "invoices_invoiceNo_key",
+      "constraint_type": "UNIQUE"
+    },
+    {
+      "table_name": "migrations",
+      "constraint_name": "migrations_name_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "migrations",
+      "constraint_name": "migrations_id_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "migrations",
+      "constraint_name": "migrations_timestamp_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "migrations",
+      "constraint_name": "PK_8c82d7f526340ab734260ea46be",
+      "constraint_type": "PRIMARY KEY"
+    },
+    {
+      "table_name": "newsletters",
+      "constraint_name": "newsletters_email_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "newsletters",
+      "constraint_name": "newsletters_id_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "newsletters",
+      "constraint_name": "newsletters_subscribedAt_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "newsletters",
+      "constraint_name": "newsletters_pkey",
+      "constraint_type": "PRIMARY KEY"
+    },
+    {
+      "table_name": "newsletters",
+      "constraint_name": "newsletters_email_key",
+      "constraint_type": "UNIQUE"
+    },
+    {
+      "table_name": "password_resets",
+      "constraint_name": "password_resets_tokenHash_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "password_resets",
+      "constraint_name": "password_resets_createdAt_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "password_resets",
+      "constraint_name": "password_resets_expiresAt_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "password_resets",
+      "constraint_name": "password_resets_id_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "password_resets",
+      "constraint_name": "password_resets_userId_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "password_resets",
+      "constraint_name": "password_resets_userId_fkey",
+      "constraint_type": "FOREIGN KEY"
+    },
+    {
+      "table_name": "password_resets",
+      "constraint_name": "password_resets_pkey",
+      "constraint_type": "PRIMARY KEY"
+    },
+    {
+      "table_name": "password_resets",
+      "constraint_name": "password_resets_tokenHash_key",
+      "constraint_type": "UNIQUE"
+    },
+    {
+      "table_name": "project_media",
+      "constraint_name": "project_media_images_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "project_media",
+      "constraint_name": "project_media_slug_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "project_media",
+      "constraint_name": "project_media_updatedAt_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "project_media",
+      "constraint_name": "project_media_videos_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "project_media",
+      "constraint_name": "project_media_pkey",
+      "constraint_type": "PRIMARY KEY"
+    },
+    {
+      "table_name": "projects",
+      "constraint_name": "projects_project_image_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "projects",
+      "constraint_name": "projects_client_id_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "projects",
+      "constraint_name": "projects_createdAt_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "projects",
+      "constraint_name": "projects_id_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "projects",
+      "constraint_name": "projects_is_active_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "projects",
+      "constraint_name": "projects_project_name_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "projects",
+      "constraint_name": "projects_project_url_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "projects",
+      "constraint_name": "projects_short_description_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "projects",
+      "constraint_name": "projects_updatedAt_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "projects",
+      "constraint_name": "projects_work_fk",
+      "constraint_type": "FOREIGN KEY"
+    },
+    {
+      "table_name": "projects",
+      "constraint_name": "projects_client_id_fkey",
+      "constraint_type": "FOREIGN KEY"
+    },
+    {
+      "table_name": "projects",
+      "constraint_name": "projects_pkey",
+      "constraint_type": "PRIMARY KEY"
+    },
+    {
+      "table_name": "reviews",
+      "constraint_name": "reviews_createdAt_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "reviews",
+      "constraint_name": "reviews_id_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "reviews",
+      "constraint_name": "reviews_is_verified_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "reviews",
+      "constraint_name": "reviews_rating_check",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "reviews",
+      "constraint_name": "reviews_rating_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "reviews",
+      "constraint_name": "reviews_updatedAt_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "reviews",
+      "constraint_name": "reviews_user_email_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "reviews",
+      "constraint_name": "reviews_user_name_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "reviews",
+      "constraint_name": "reviews_comment_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "reviews",
+      "constraint_name": "reviews_company_name_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "reviews",
+      "constraint_name": "reviews_pkey",
+      "constraint_type": "PRIMARY KEY"
+    },
+    {
+      "table_name": "site_previews",
+      "constraint_name": "site_previews_tagline_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "site_previews",
+      "constraint_name": "site_previews_brand_color_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "site_previews",
+      "constraint_name": "site_previews_city_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "site_previews",
+      "constraint_name": "site_previews_company_name_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "site_previews",
+      "constraint_name": "site_previews_contact_name_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "site_previews",
+      "constraint_name": "site_previews_createdAt_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "site_previews",
+      "constraint_name": "site_previews_description_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "site_previews",
+      "constraint_name": "site_previews_email_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "site_previews",
+      "constraint_name": "site_previews_id_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "site_previews",
+      "constraint_name": "site_previews_industry_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "site_previews",
+      "constraint_name": "site_previews_is_contacted_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "site_previews",
+      "constraint_name": "site_previews_notes_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "site_previews",
+      "constraint_name": "site_previews_phone_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "site_previews",
+      "constraint_name": "site_previews_services_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "site_previews",
+      "constraint_name": "site_previews_updatedAt_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "site_previews",
+      "constraint_name": "site_previews_view_count_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "site_previews",
+      "constraint_name": "site_previews_pkey",
+      "constraint_type": "PRIMARY KEY"
+    },
+    {
+      "table_name": "site_settings",
+      "constraint_name": "site_settings_key_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "site_settings",
+      "constraint_name": "site_settings_updatedAt_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "site_settings",
+      "constraint_name": "site_settings_value_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "site_settings",
+      "constraint_name": "site_settings_pkey",
+      "constraint_type": "PRIMARY KEY"
+    },
+    {
+      "table_name": "team_members",
+      "constraint_name": "team_members_name_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "team_members",
+      "constraint_name": "team_members_photo_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "team_members",
+      "constraint_name": "team_members_position_check",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "team_members",
+      "constraint_name": "team_members_position_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "team_members",
+      "constraint_name": "team_members_role_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "team_members",
+      "constraint_name": "team_members_bio_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "team_members",
+      "constraint_name": "team_members_createdAt_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "team_members",
+      "constraint_name": "team_members_id_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "team_members",
+      "constraint_name": "team_members_is_active_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "team_members",
+      "constraint_name": "team_members_updatedAt_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "team_members",
+      "constraint_name": "team_members_pkey",
+      "constraint_type": "PRIMARY KEY"
+    },
+    {
+      "table_name": "thirukkural_chapters",
+      "constraint_name": "thirukkural_chapters_iyal_name_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "thirukkural_chapters",
+      "constraint_name": "thirukkural_chapters_end_kural_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "thirukkural_chapters",
+      "constraint_name": "thirukkural_chapters_iyal_number_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "thirukkural_chapters",
+      "constraint_name": "thirukkural_chapters_iyal_translation_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "thirukkural_chapters",
+      "constraint_name": "thirukkural_chapters_iyal_transliteration_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "thirukkural_chapters",
+      "constraint_name": "thirukkural_chapters_name_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "thirukkural_chapters",
+      "constraint_name": "thirukkural_chapters_number_check",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "thirukkural_chapters",
+      "constraint_name": "thirukkural_chapters_number_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "thirukkural_chapters",
+      "constraint_name": "thirukkural_chapters_paal_name_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "thirukkural_chapters",
+      "constraint_name": "thirukkural_chapters_paal_number_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "thirukkural_chapters",
+      "constraint_name": "thirukkural_chapters_paal_translation_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "thirukkural_chapters",
+      "constraint_name": "thirukkural_chapters_paal_transliteration_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "thirukkural_chapters",
+      "constraint_name": "thirukkural_chapters_start_kural_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "thirukkural_chapters",
+      "constraint_name": "thirukkural_chapters_translation_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "thirukkural_chapters",
+      "constraint_name": "thirukkural_chapters_transliteration_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "thirukkural_chapters",
+      "constraint_name": "thirukkural_chapters_pkey",
+      "constraint_type": "PRIMARY KEY"
+    },
+    {
+      "table_name": "thirukkurals",
+      "constraint_name": "thirukkurals_chapter_number_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "thirukkurals",
+      "constraint_name": "thirukkurals_couplet_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "thirukkurals",
+      "constraint_name": "thirukkurals_explanation_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "thirukkurals",
+      "constraint_name": "thirukkurals_is_highlighted_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "thirukkurals",
+      "constraint_name": "thirukkurals_line1_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "thirukkurals",
+      "constraint_name": "thirukkurals_line2_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "thirukkurals",
+      "constraint_name": "thirukkurals_number_check",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "thirukkurals",
+      "constraint_name": "thirukkurals_number_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "thirukkurals",
+      "constraint_name": "thirukkurals_urai_mv_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "thirukkurals",
+      "constraint_name": "thirukkurals_translation_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "thirukkurals",
+      "constraint_name": "thirukkurals_transliteration1_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "thirukkurals",
+      "constraint_name": "thirukkurals_transliteration2_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "thirukkurals",
+      "constraint_name": "thirukkurals_urai_mk_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "thirukkurals",
+      "constraint_name": "thirukkurals_urai_sp_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "thirukkurals",
+      "constraint_name": "thirukkurals_chapter_fk",
+      "constraint_type": "FOREIGN KEY"
+    },
+    {
+      "table_name": "thirukkurals",
+      "constraint_name": "thirukkurals_pkey",
+      "constraint_type": "PRIMARY KEY"
+    },
+    {
+      "table_name": "vouchers",
+      "constraint_name": "vouchers_heading_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "vouchers",
+      "constraint_name": "vouchers_id_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "vouchers",
+      "constraint_name": "vouchers_img_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "vouchers",
+      "constraint_name": "vouchers_msg_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "vouchers",
+      "constraint_name": "vouchers_title_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "vouchers",
+      "constraint_name": "vouchers_updatedAt_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "vouchers",
+      "constraint_name": "vouchers_createdAt_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "vouchers",
+      "constraint_name": "vouchers_pkey",
+      "constraint_type": "PRIMARY KEY"
+    },
+    {
+      "table_name": "works",
+      "constraint_name": "works_title_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "works",
+      "constraint_name": "works_createdAt_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "works",
+      "constraint_name": "works_id_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "works",
+      "constraint_name": "works_info_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "works",
+      "constraint_name": "works_is_active_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "works",
+      "constraint_name": "works_updatedAt_not_null",
+      "constraint_type": "CHECK"
+    },
+    {
+      "table_name": "works",
+      "constraint_name": "works_project_id_fkey",
+      "constraint_type": "FOREIGN KEY"
+    },
+    {
+      "table_name": "works",
+      "constraint_name": "works_pkey",
+      "constraint_type": "PRIMARY KEY"
+    }
+  ],
+  "indexes": [
+    {
+      "tablename": "admins",
+      "indexname": "admins_email_key",
+      "indexdef": "CREATE UNIQUE INDEX admins_email_key ON public.admins USING btree (email)"
+    },
+    {
+      "tablename": "admins",
+      "indexname": "admins_pkey",
+      "indexdef": "CREATE UNIQUE INDEX admins_pkey ON public.admins USING btree (id)"
+    },
+    {
+      "tablename": "banners",
+      "indexname": "banners_active_idx",
+      "indexdef": "CREATE INDEX banners_active_idx ON public.banners USING btree (is_active)"
+    },
+    {
+      "tablename": "banners",
+      "indexname": "banners_pkey",
+      "indexdef": "CREATE UNIQUE INDEX banners_pkey ON public.banners USING btree (id)"
+    },
+    {
+      "tablename": "banners",
+      "indexname": "banners_position_key",
+      "indexdef": "CREATE UNIQUE INDEX banners_position_key ON public.banners USING btree (\"position\")"
+    },
+    {
+      "tablename": "blogs",
+      "indexname": "blogs_active_idx",
+      "indexdef": "CREATE INDEX blogs_active_idx ON public.blogs USING btree (is_active)"
+    },
+    {
+      "tablename": "blogs",
+      "indexname": "blogs_name_idx",
+      "indexdef": "CREATE INDEX blogs_name_idx ON public.blogs USING btree (blog_name)"
+    },
+    {
+      "tablename": "blogs",
+      "indexname": "blogs_pkey",
+      "indexdef": "CREATE UNIQUE INDEX blogs_pkey ON public.blogs USING btree (id)"
+    },
+    {
+      "tablename": "clients",
+      "indexname": "clients_active_idx",
+      "indexdef": "CREATE INDEX clients_active_idx ON public.clients USING btree (is_active)"
+    },
+    {
+      "tablename": "clients",
+      "indexname": "clients_companies_gin",
+      "indexdef": "CREATE INDEX clients_companies_gin ON public.clients USING gin (companies)"
+    },
+    {
+      "tablename": "clients",
+      "indexname": "clients_name_idx",
+      "indexdef": "CREATE INDEX clients_name_idx ON public.clients USING btree (client_name)"
+    },
+    {
+      "tablename": "clients",
+      "indexname": "clients_pkey",
+      "indexdef": "CREATE UNIQUE INDEX clients_pkey ON public.clients USING btree (id)"
+    },
+    {
+      "tablename": "enquiries",
+      "indexname": "enquiries_email_idx",
+      "indexdef": "CREATE INDEX enquiries_email_idx ON public.enquiries USING btree (email)"
+    },
+    {
+      "tablename": "enquiries",
+      "indexname": "enquiries_opened_idx",
+      "indexdef": "CREATE INDEX enquiries_opened_idx ON public.enquiries USING btree (is_opened)"
+    },
+    {
+      "tablename": "enquiries",
+      "indexname": "enquiries_pkey",
+      "indexdef": "CREATE UNIQUE INDEX enquiries_pkey ON public.enquiries USING btree (id)"
+    },
+    {
+      "tablename": "invoices",
+      "indexname": "invoices_client_email_idx",
+      "indexdef": "CREATE INDEX invoices_client_email_idx ON public.invoices USING btree (\"clientEmail\")"
+    },
+    {
+      "tablename": "invoices",
+      "indexname": "invoices_created_idx",
+      "indexdef": "CREATE INDEX invoices_created_idx ON public.invoices USING btree (\"createdAt\" DESC)"
+    },
+    {
+      "tablename": "invoices",
+      "indexname": "invoices_date_idx",
+      "indexdef": "CREATE INDEX invoices_date_idx ON public.invoices USING btree (\"invoiceDate\")"
+    },
+    {
+      "tablename": "invoices",
+      "indexname": "invoices_invoiceNo_key",
+      "indexdef": "CREATE UNIQUE INDEX \"invoices_invoiceNo_key\" ON public.invoices USING btree (\"invoiceNo\")"
+    },
+    {
+      "tablename": "invoices",
+      "indexname": "invoices_pkey",
+      "indexdef": "CREATE UNIQUE INDEX invoices_pkey ON public.invoices USING btree (id)"
+    },
+    {
+      "tablename": "invoices",
+      "indexname": "invoices_status_idx",
+      "indexdef": "CREATE INDEX invoices_status_idx ON public.invoices USING btree (status)"
+    },
+    {
+      "tablename": "migrations",
+      "indexname": "PK_8c82d7f526340ab734260ea46be",
+      "indexdef": "CREATE UNIQUE INDEX \"PK_8c82d7f526340ab734260ea46be\" ON public.migrations USING btree (id)"
+    },
+    {
+      "tablename": "newsletters",
+      "indexname": "newsletters_email_key",
+      "indexdef": "CREATE UNIQUE INDEX newsletters_email_key ON public.newsletters USING btree (email)"
+    },
+    {
+      "tablename": "newsletters",
+      "indexname": "newsletters_pkey",
+      "indexdef": "CREATE UNIQUE INDEX newsletters_pkey ON public.newsletters USING btree (id)"
+    },
+    {
+      "tablename": "password_resets",
+      "indexname": "password_resets_expiry_idx",
+      "indexdef": "CREATE INDEX password_resets_expiry_idx ON public.password_resets USING btree (\"expiresAt\")"
+    },
+    {
+      "tablename": "password_resets",
+      "indexname": "password_resets_pkey",
+      "indexdef": "CREATE UNIQUE INDEX password_resets_pkey ON public.password_resets USING btree (id)"
+    },
+    {
+      "tablename": "password_resets",
+      "indexname": "password_resets_tokenHash_key",
+      "indexdef": "CREATE UNIQUE INDEX \"password_resets_tokenHash_key\" ON public.password_resets USING btree (\"tokenHash\")"
+    },
+    {
+      "tablename": "password_resets",
+      "indexname": "password_resets_user_idx",
+      "indexdef": "CREATE INDEX password_resets_user_idx ON public.password_resets USING btree (\"userId\")"
+    },
+    {
+      "tablename": "project_media",
+      "indexname": "project_media_pkey",
+      "indexdef": "CREATE UNIQUE INDEX project_media_pkey ON public.project_media USING btree (slug)"
+    },
+    {
+      "tablename": "projects",
+      "indexname": "projects_active_idx",
+      "indexdef": "CREATE INDEX projects_active_idx ON public.projects USING btree (is_active)"
+    },
+    {
+      "tablename": "projects",
+      "indexname": "projects_client_idx",
+      "indexdef": "CREATE INDEX projects_client_idx ON public.projects USING btree (client_id)"
+    },
+    {
+      "tablename": "projects",
+      "indexname": "projects_name_idx",
+      "indexdef": "CREATE INDEX projects_name_idx ON public.projects USING btree (project_name)"
+    },
+    {
+      "tablename": "projects",
+      "indexname": "projects_pkey",
+      "indexdef": "CREATE UNIQUE INDEX projects_pkey ON public.projects USING btree (id)"
+    },
+    {
+      "tablename": "projects",
+      "indexname": "projects_work_idx",
+      "indexdef": "CREATE INDEX projects_work_idx ON public.projects USING btree (work_id)"
+    },
+    {
+      "tablename": "reviews",
+      "indexname": "reviews_email_idx",
+      "indexdef": "CREATE INDEX reviews_email_idx ON public.reviews USING btree (user_email)"
+    },
+    {
+      "tablename": "reviews",
+      "indexname": "reviews_pkey",
+      "indexdef": "CREATE UNIQUE INDEX reviews_pkey ON public.reviews USING btree (id)"
+    },
+    {
+      "tablename": "reviews",
+      "indexname": "reviews_verified_idx",
+      "indexdef": "CREATE INDEX reviews_verified_idx ON public.reviews USING btree (is_verified)"
+    },
+    {
+      "tablename": "site_previews",
+      "indexname": "site_previews_contacted_idx",
+      "indexdef": "CREATE INDEX site_previews_contacted_idx ON public.site_previews USING btree (is_contacted)"
+    },
+    {
+      "tablename": "site_previews",
+      "indexname": "site_previews_created_idx",
+      "indexdef": "CREATE INDEX site_previews_created_idx ON public.site_previews USING btree (\"createdAt\")"
+    },
+    {
+      "tablename": "site_previews",
+      "indexname": "site_previews_email_idx",
+      "indexdef": "CREATE INDEX site_previews_email_idx ON public.site_previews USING btree (email)"
+    },
+    {
+      "tablename": "site_previews",
+      "indexname": "site_previews_industry_idx",
+      "indexdef": "CREATE INDEX site_previews_industry_idx ON public.site_previews USING btree (industry)"
+    },
+    {
+      "tablename": "site_previews",
+      "indexname": "site_previews_pkey",
+      "indexdef": "CREATE UNIQUE INDEX site_previews_pkey ON public.site_previews USING btree (id)"
+    },
+    {
+      "tablename": "site_settings",
+      "indexname": "site_settings_pkey",
+      "indexdef": "CREATE UNIQUE INDEX site_settings_pkey ON public.site_settings USING btree (key)"
+    },
+    {
+      "tablename": "team_members",
+      "indexname": "team_members_order_idx",
+      "indexdef": "CREATE INDEX team_members_order_idx ON public.team_members USING btree (\"position\", \"createdAt\")"
+    },
+    {
+      "tablename": "team_members",
+      "indexname": "team_members_pkey",
+      "indexdef": "CREATE UNIQUE INDEX team_members_pkey ON public.team_members USING btree (id)"
+    },
+    {
+      "tablename": "thirukkural_chapters",
+      "indexname": "thirukkural_chapters_pkey",
+      "indexdef": "CREATE UNIQUE INDEX thirukkural_chapters_pkey ON public.thirukkural_chapters USING btree (number)"
+    },
+    {
+      "tablename": "thirukkurals",
+      "indexname": "thirukkurals_chapter_idx",
+      "indexdef": "CREATE INDEX thirukkurals_chapter_idx ON public.thirukkurals USING btree (chapter_number)"
+    },
+    {
+      "tablename": "thirukkurals",
+      "indexname": "thirukkurals_highlighted_idx",
+      "indexdef": "CREATE INDEX thirukkurals_highlighted_idx ON public.thirukkurals USING btree (number) WHERE is_highlighted"
+    },
+    {
+      "tablename": "thirukkurals",
+      "indexname": "thirukkurals_pkey",
+      "indexdef": "CREATE UNIQUE INDEX thirukkurals_pkey ON public.thirukkurals USING btree (number)"
+    },
+    {
+      "tablename": "vouchers",
+      "indexname": "vouchers_pkey",
+      "indexdef": "CREATE UNIQUE INDEX vouchers_pkey ON public.vouchers USING btree (id)"
+    },
+    {
+      "tablename": "vouchers",
+      "indexname": "vouchers_title_idx",
+      "indexdef": "CREATE INDEX vouchers_title_idx ON public.vouchers USING btree (title)"
+    },
+    {
+      "tablename": "works",
+      "indexname": "works_active_idx",
+      "indexdef": "CREATE INDEX works_active_idx ON public.works USING btree (is_active)"
+    },
+    {
+      "tablename": "works",
+      "indexname": "works_pkey",
+      "indexdef": "CREATE UNIQUE INDEX works_pkey ON public.works USING btree (id)"
+    },
+    {
+      "tablename": "works",
+      "indexname": "works_project_idx",
+      "indexdef": "CREATE INDEX works_project_idx ON public.works USING btree (project_id)"
+    },
+    {
+      "tablename": "works",
+      "indexname": "works_title_idx",
+      "indexdef": "CREATE INDEX works_title_idx ON public.works USING btree (title)"
+    }
+  ],
+  "migrations": [
+    {
+      "timestamp": "1700000000000",
+      "name": "InitialSchema1700000000000"
+    },
+    {
+      "timestamp": "1792900000000",
+      "name": "LookupIndexes1792900000000"
+    },
+    {
+      "timestamp": "1793000000000",
+      "name": "SitePreviews1793000000000"
+    },
+    {
+      "timestamp": "1793100000000",
+      "name": "SiteSettings1793100000000"
+    },
+    {
+      "timestamp": "1793200000000",
+      "name": "Thirukkural1793200000000"
+    },
+    {
+      "timestamp": "1793300000000",
+      "name": "BannerDetails1793300000000"
+    },
+    {
+      "timestamp": "1793400000000",
+      "name": "TeamMembers1793400000000"
+    },
+    {
+      "timestamp": "1793500000000",
+      "name": "ProjectMedia1793500000000"
+    }
+  ],
+  "counts": {
+    "admins": 1,
+    "clients": 0,
+    "projects": 0,
+    "works": 2,
+    "enquiries": 0,
+    "newsletters": 0,
+    "reviews": 0,
+    "invoices": 0,
+    "project_media": 4,
+    "site_previews": 1
+  },
+  "integrity": {
+    "orphanProjects": 0,
+    "orphanWorkLinks": 0,
+    "adminsDuplicateKeys": 0,
+    "newslettersDuplicateKeys": 0,
+    "invoicesDuplicateKeys": 0
+  }
+}

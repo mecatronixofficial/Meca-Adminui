@@ -1,0 +1,103 @@
+{
+  "checkedAt": "2026-11-30T07:13:44.300Z",
+  "rows": [
+    {
+      "path": "/health",
+      "authenticated": false,
+      "status": 200,
+      "success": true,
+      "platformError": null
+    },
+    {
+      "path": "/mec-api/auth/check_login",
+      "authenticated": false,
+      "status": 401,
+      "success": false,
+      "platformError": null
+    },
+    {
+      "path": "/mec-api/auth/check_login",
+      "authenticated": true,
+      "status": 200,
+      "success": true,
+      "platformError": null
+    },
+    {
+      "path": "/mec-api/dash/all",
+      "authenticated": false,
+      "status": 401,
+      "success": false,
+      "platformError": null
+    },
+    {
+      "path": "/mec-api/dash/all",
+      "authenticated": true,
+      "status": 200,
+      "success": true,
+      "platformError": null
+    },
+    {
+      "path": "/mec-api/project/all",
+      "authenticated": false,
+      "status": 200,
+      "success": true,
+      "platformError": null
+    },
+    {
+      "path": "/mec-api/project/publication",
+      "authenticated": false,
+      "status": 400,
+      "success": false,
+      "platformError": null
+    },
+    {
+      "path": "/mec-api/work/get",
+      "authenticated": false,
+      "status": 200,
+      "success": true,
+      "platformError": null
+    },
+    {
+      "path": "/mec-api/banner/get",
+      "authenticated": false,
+      "status": 200,
+      "success": true,
+      "platformError": null
+    },
+    {
+      "path": "/mec-api/blogs/published",
+      "authenticated": false,
+      "status": 200,
+      "success": true,
+      "platformError": null
+    },
+    {
+      "path": "/mec-api/settings/contact",
+      "authenticated": false,
+      "status": 200,
+      "success": true,
+      "platformError": null
+    },
+    {
+      "path": "/mec-api/settings/tech",
+      "authenticated": false,
+      "status": 200,
+      "success": true,
+      "platformError": null
+    },
+    {
+      "path": "/mec-api/settings/meca-board",
+      "authenticated": false,
+      "status": 200,
+      "success": true,
+      "platformError": null
+    },
+    {
+      "path": "/mec-api/team/get",
+      "authenticated": false,
+      "status": 200,
+      "success": true,
+      "platformError": null
+    }
+  ]
+}

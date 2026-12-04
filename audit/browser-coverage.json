@@ -1,0 +1,5517 @@
+{
+  "admin": [],
+  "public": [
+    {
+      "path": "/",
+      "status": 200,
+      "title": "Mecatronix | Software Development Company in Coimbatore",
+      "heading": "Software developmentin Coimbatore.",
+      "canonical": "https://www.mecatronix.one",
+      "viewports": [
+        {
+          "width": 320,
+          "viewport": 320,
+          "scroll": 320,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            }
+          ]
+        },
+        {
+          "width": 375,
+          "viewport": 375,
+          "scroll": 375,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "overflow": []
+        },
+        {
+          "width": 1920,
+          "viewport": 1920,
+          "scroll": 1920,
+          "overflow": []
+        }
+      ]
+    },
+    {
+      "path": "/services",
+      "status": 200,
+      "title": "Software Development Services in Coimbatore | Mecatronix",
+      "heading": "Software services, engineered around your business.",
+      "canonical": "https://www.mecatronix.one/services",
+      "viewports": [
+        {
+          "width": 320,
+          "viewport": 320,
+          "scroll": 320,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            }
+          ]
+        },
+        {
+          "width": 375,
+          "viewport": 375,
+          "scroll": 375,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "overflow": []
+        },
+        {
+          "width": 1920,
+          "viewport": 1920,
+          "scroll": 1920,
+          "overflow": []
+        }
+      ]
+    },
+    {
+      "path": "/software-development-tamil-nadu",
+      "status": 200,
+      "title": "Software Development Company in Tamil Nadu | Mecatronix",
+      "heading": "Software development company in Tamil Nadu",
+      "canonical": "https://www.mecatronix.one/software-development-tamil-nadu",
+      "viewports": [
+        {
+          "width": 320,
+          "viewport": 320,
+          "scroll": 320,
+          "overflow": [
+            {
+              "tag": "DIV",
+              "className": ""
+            },
+            {
+              "tag": "H2",
+              "className": "text-h2 text-surface"
+            },
+            {
+              "tag": "P",
+              "className": "mt-6 text-base leading-relaxed text-muted-ink"
+            },
+            {
+              "tag": "UL",
+              "className": "mt-6 list-disc space-y-3 pl-5 text-base text-muted-ink"
+            },
+            {
+              "tag": "LI",
+              "className": ""
+            }
+          ]
+        },
+        {
+          "width": 375,
+          "viewport": 375,
+          "scroll": 375,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "overflow": []
+        },
+        {
+          "width": 1920,
+          "viewport": 1920,
+          "scroll": 1920,
+          "overflow": []
+        }
+      ]
+    },
+    {
+      "path": "/work",
+      "status": 200,
+      "title": "Our Work — Websites, E-commerce & Business Systems | Mecatronix",
+      "heading": "Built with purpose.Designed tomake an impact.",
+      "canonical": "https://www.mecatronix.one/work",
+      "viewports": [
+        {
+          "width": 320,
+          "viewport": 320,
+          "scroll": 320,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            }
+          ]
+        },
+        {
+          "width": 375,
+          "viewport": 375,
+          "scroll": 375,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "overflow": []
+        },
+        {
+          "width": 1920,
+          "viewport": 1920,
+          "scroll": 1920,
+          "overflow": []
+        }
+      ]
+    },
+    {
+      "path": "/industries",
+      "status": 200,
+      "title": "Software for Manufacturing, Textiles, Retail & Education | Mecatronix",
+      "heading": "Technology built around your industry.",
+      "canonical": "https://www.mecatronix.one/industries",
+      "viewports": [
+        {
+          "width": 320,
+          "viewport": 320,
+          "scroll": 320,
+          "overflow": [
+            {
+              "tag": "BUTTON",
+              "className": ""
+            },
+            {
+              "tag": "BUTTON",
+              "className": ""
+            },
+            {
+              "tag": "BUTTON",
+              "className": ""
+            },
+            {
+              "tag": "BUTTON",
+              "className": ""
+            },
+            {
+              "tag": "BUTTON",
+              "className": ""
+            }
+          ]
+        },
+        {
+          "width": 375,
+          "viewport": 375,
+          "scroll": 375,
+          "overflow": [
+            {
+              "tag": "BUTTON",
+              "className": ""
+            },
+            {
+              "tag": "BUTTON",
+              "className": ""
+            },
+            {
+              "tag": "BUTTON",
+              "className": ""
+            },
+            {
+              "tag": "BUTTON",
+              "className": ""
+            },
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            }
+          ]
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "overflow": [
+            {
+              "tag": "BUTTON",
+              "className": ""
+            },
+            {
+              "tag": "BUTTON",
+              "className": ""
+            },
+            {
+              "tag": "BUTTON",
+              "className": ""
+            },
+            {
+              "tag": "BUTTON",
+              "className": ""
+            },
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            }
+          ]
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "overflow": [
+            {
+              "tag": "BUTTON",
+              "className": ""
+            },
+            {
+              "tag": "IMG",
+              "className": "_0PwhvG_photoImg"
+            },
+            {
+              "tag": "IMG",
+              "className": "_0PwhvG_photoImg"
+            },
+            {
+              "tag": "IMG",
+              "className": "_0PwhvG_photoImg"
+            },
+            {
+              "tag": "IMG",
+              "className": "_0PwhvG_photoImg"
+            }
+          ]
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "overflow": []
+        },
+        {
+          "width": 1920,
+          "viewport": 1920,
+          "scroll": 1920,
+          "overflow": []
+        }
+      ]
+    },
+    {
+      "path": "/about",
+      "status": 200,
+      "title": "About Mecatronix — Software Engineering Studio in Coimbatore | Mecatronix",
+      "heading": "Big on ideas.Serious aboutbuilding them.",
+      "canonical": "https://www.mecatronix.one/about",
+      "viewports": [
+        {
+          "width": 320,
+          "viewport": 320,
+          "scroll": 320,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            }
+          ]
+        },
+        {
+          "width": 375,
+          "viewport": 375,
+          "scroll": 375,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "overflow": []
+        },
+        {
+          "width": 1920,
+          "viewport": 1920,
+          "scroll": 1920,
+          "overflow": []
+        }
+      ]
+    },
+    {
+      "path": "/process",
+      "status": 200,
+      "title": "Our Software Development Process | Mecatronix",
+      "heading": "From concept to confident launch.",
+      "canonical": "https://www.mecatronix.one/process",
+      "viewports": [
+        {
+          "width": 320,
+          "viewport": 320,
+          "scroll": 320,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            }
+          ]
+        },
+        {
+          "width": 375,
+          "viewport": 375,
+          "scroll": 375,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "overflow": []
+        },
+        {
+          "width": 1920,
+          "viewport": 1920,
+          "scroll": 1920,
+          "overflow": []
+        }
+      ]
+    },
+    {
+      "path": "/blogs",
+      "status": 200,
+      "title": "Blogs — Software, ERP & Web Development Articles | Mecatronix",
+      "heading": "Ideas, engineering and insights.",
+      "canonical": "https://www.mecatronix.one/blogs",
+      "viewports": [
+        {
+          "width": 320,
+          "viewport": 320,
+          "scroll": 320,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            }
+          ]
+        },
+        {
+          "width": 375,
+          "viewport": 375,
+          "scroll": 375,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "overflow": []
+        },
+        {
+          "width": 1920,
+          "viewport": 1920,
+          "scroll": 1920,
+          "overflow": []
+        }
+      ]
+    },
+    {
+      "path": "/preview",
+      "status": 200,
+      "title": "Preview Your Own Website — Free, in 60 Seconds | Mecatronix",
+      "heading": "See your website before we build it.",
+      "canonical": "https://www.mecatronix.one/preview",
+      "viewports": [
+        {
+          "width": 320,
+          "viewport": 320,
+          "scroll": 320,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            }
+          ]
+        },
+        {
+          "width": 375,
+          "viewport": 375,
+          "scroll": 375,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "overflow": []
+        },
+        {
+          "width": 1920,
+          "viewport": 1920,
+          "scroll": 1920,
+          "overflow": []
+        }
+      ]
+    },
+    {
+      "path": "/careers",
+      "status": 200,
+      "title": "Careers at Mecatronix — Jobs in Coimbatore | Mecatronix",
+      "heading": "Build what's next with us.",
+      "canonical": "https://www.mecatronix.one/careers",
+      "viewports": [
+        {
+          "width": 320,
+          "viewport": 320,
+          "scroll": 320,
+          "overflow": []
+        },
+        {
+          "width": 375,
+          "viewport": 375,
+          "scroll": 375,
+          "overflow": []
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "overflow": []
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "overflow": []
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "overflow": []
+        },
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "overflow": []
+        },
+        {
+          "width": 1920,
+          "viewport": 1920,
+          "scroll": 1920,
+          "overflow": []
+        }
+      ]
+    },
+    {
+      "path": "/contact",
+      "status": 200,
+      "title": "Contact Mecatronix — Start Your Software Project | Mecatronix",
+      "heading": "Let’s makesomethingthat matters.",
+      "canonical": "https://www.mecatronix.one/contact",
+      "viewports": [
+        {
+          "width": 320,
+          "viewport": 320,
+          "scroll": 320,
+          "overflow": [
+            {
+              "tag": "rect",
+              "className": ""
+            },
+            {
+              "tag": "rect",
+              "className": ""
+            },
+            {
+              "tag": "g",
+              "className": ""
+            },
+            {
+              "tag": "g",
+              "className": ""
+            },
+            {
+              "tag": "path",
+              "className": ""
+            }
+          ]
+        },
+        {
+          "width": 375,
+          "viewport": 375,
+          "scroll": 375,
+          "overflow": [
+            {
+              "tag": "rect",
+              "className": ""
+            },
+            {
+              "tag": "rect",
+              "className": ""
+            },
+            {
+              "tag": "g",
+              "className": ""
+            },
+            {
+              "tag": "g",
+              "className": ""
+            },
+            {
+              "tag": "path",
+              "className": ""
+            }
+          ]
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "overflow": [
+            {
+              "tag": "rect",
+              "className": ""
+            },
+            {
+              "tag": "rect",
+              "className": ""
+            },
+            {
+              "tag": "g",
+              "className": ""
+            },
+            {
+              "tag": "g",
+              "className": ""
+            },
+            {
+              "tag": "path",
+              "className": ""
+            }
+          ]
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "overflow": []
+        },
+        {
+          "width": 1920,
+          "viewport": 1920,
+          "scroll": 1920,
+          "overflow": []
+        }
+      ]
+    },
+    {
+      "path": "/privacy",
+      "status": 200,
+      "title": "Privacy Policy | Mecatronix",
+      "heading": "Privacy Policy",
+      "canonical": "https://www.mecatronix.one/privacy",
+      "viewports": [
+        {
+          "width": 320,
+          "viewport": 320,
+          "scroll": 320,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            }
+          ]
+        },
+        {
+          "width": 375,
+          "viewport": 375,
+          "scroll": 375,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "overflow": []
+        },
+        {
+          "width": 1920,
+          "viewport": 1920,
+          "scroll": 1920,
+          "overflow": []
+        }
+      ]
+    },
+    {
+      "path": "/industries/textiles",
+      "status": 200,
+      "title": "Textile Manufacturing & Export Software Solutions | Mecatronix",
+      "heading": "Textile Manufacturing & Export software solutions.",
+      "canonical": "https://www.mecatronix.one/industries/textiles",
+      "viewports": [
+        {
+          "width": 320,
+          "viewport": 320,
+          "scroll": 320,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            }
+          ]
+        },
+        {
+          "width": 375,
+          "viewport": 375,
+          "scroll": 375,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "overflow": []
+        },
+        {
+          "width": 1920,
+          "viewport": 1920,
+          "scroll": 1920,
+          "overflow": []
+        }
+      ]
+    },
+    {
+      "path": "/industries/manufacturing",
+      "status": 200,
+      "title": "Manufacturing & Engineering Software Solutions | Mecatronix",
+      "heading": "Manufacturing & Engineering software solutions.",
+      "canonical": "https://www.mecatronix.one/industries/manufacturing",
+      "viewports": [
+        {
+          "width": 320,
+          "viewport": 320,
+          "scroll": 320,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            }
+          ]
+        },
+        {
+          "width": 375,
+          "viewport": 375,
+          "scroll": 375,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "overflow": []
+        },
+        {
+          "width": 1920,
+          "viewport": 1920,
+          "scroll": 1920,
+          "overflow": []
+        }
+      ]
+    },
+    {
+      "path": "/industries/retail",
+      "status": 200,
+      "title": "Retail Software Solutions | Mecatronix",
+      "heading": "Retail software solutions.",
+      "canonical": "https://www.mecatronix.one/industries/retail",
+      "viewports": [
+        {
+          "width": 320,
+          "viewport": 320,
+          "scroll": 320,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            }
+          ]
+        },
+        {
+          "width": 375,
+          "viewport": 375,
+          "scroll": 375,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "overflow": []
+        },
+        {
+          "width": 1920,
+          "viewport": 1920,
+          "scroll": 1920,
+          "overflow": []
+        }
+      ]
+    },
+    {
+      "path": "/industries/ecommerce",
+      "status": 200,
+      "title": "E-commerce & D2C Brands Software Solutions | Mecatronix",
+      "heading": "E-commerce & D2C Brands software solutions.",
+      "canonical": "https://www.mecatronix.one/industries/ecommerce",
+      "viewports": [
+        {
+          "width": 320,
+          "viewport": 320,
+          "scroll": 320,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            }
+          ]
+        },
+        {
+          "width": 375,
+          "viewport": 375,
+          "scroll": 375,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "overflow": []
+        },
+        {
+          "width": 1920,
+          "viewport": 1920,
+          "scroll": 1920,
+          "overflow": []
+        }
+      ]
+    },
+    {
+      "path": "/industries/education",
+      "status": 200,
+      "title": "Education Software Solutions | Mecatronix",
+      "heading": "Education software solutions.",
+      "canonical": "https://www.mecatronix.one/industries/education",
+      "viewports": [
+        {
+          "width": 320,
+          "viewport": 320,
+          "scroll": 320,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            }
+          ]
+        },
+        {
+          "width": 375,
+          "viewport": 375,
+          "scroll": 375,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "overflow": []
+        },
+        {
+          "width": 1920,
+          "viewport": 1920,
+          "scroll": 1920,
+          "overflow": []
+        }
+      ]
+    },
+    {
+      "path": "/industries/logistics",
+      "status": 200,
+      "title": "Logistics & Distribution Software Solutions | Mecatronix",
+      "heading": "Logistics & Distribution software solutions.",
+      "canonical": "https://www.mecatronix.one/industries/logistics",
+      "viewports": [
+        {
+          "width": 320,
+          "viewport": 320,
+          "scroll": 320,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            }
+          ]
+        },
+        {
+          "width": 375,
+          "viewport": 375,
+          "scroll": 375,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "overflow": []
+        },
+        {
+          "width": 1920,
+          "viewport": 1920,
+          "scroll": 1920,
+          "overflow": []
+        }
+      ]
+    },
+    {
+      "path": "/industries/professional-services",
+      "status": 200,
+      "title": "Professional Services Software Solutions | Mecatronix",
+      "heading": "Professional Services software solutions.",
+      "canonical": "https://www.mecatronix.one/industries/professional-services",
+      "viewports": [
+        {
+          "width": 320,
+          "viewport": 320,
+          "scroll": 320,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            }
+          ]
+        },
+        {
+          "width": 375,
+          "viewport": 375,
+          "scroll": 375,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "overflow": []
+        },
+        {
+          "width": 1920,
+          "viewport": 1920,
+          "scroll": 1920,
+          "overflow": []
+        }
+      ]
+    },
+    {
+      "path": "/industries/startups",
+      "status": 200,
+      "title": "Startups & Growing Businesses Software Solutions | Mecatronix",
+      "heading": "Startups & Growing Businesses software solutions.",
+      "canonical": "https://www.mecatronix.one/industries/startups",
+      "viewports": [
+        {
+          "width": 320,
+          "viewport": 320,
+          "scroll": 320,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            }
+          ]
+        },
+        {
+          "width": 375,
+          "viewport": 375,
+          "scroll": 375,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "overflow": []
+        },
+        {
+          "width": 1920,
+          "viewport": 1920,
+          "scroll": 1920,
+          "overflow": []
+        }
+      ]
+    },
+    {
+      "path": "/services/web-development",
+      "status": 200,
+      "title": "Website Development Company in Coimbatore | Mecatronix",
+      "heading": "Website development company in Coimbatore",
+      "canonical": "https://www.mecatronix.one/services/web-development",
+      "viewports": [
+        {
+          "width": 320,
+          "viewport": 320,
+          "scroll": 320,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            }
+          ]
+        },
+        {
+          "width": 375,
+          "viewport": 375,
+          "scroll": 375,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "overflow": []
+        },
+        {
+          "width": 1920,
+          "viewport": 1920,
+          "scroll": 1920,
+          "overflow": []
+        }
+      ]
+    },
+    {
+      "path": "/services/custom-software",
+      "status": 200,
+      "title": "Custom Software Development in Coimbatore | Mecatronix",
+      "heading": "Custom software development in Coimbatore",
+      "canonical": "https://www.mecatronix.one/services/custom-software",
+      "viewports": [
+        {
+          "width": 320,
+          "viewport": 320,
+          "scroll": 320,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            }
+          ]
+        },
+        {
+          "width": 375,
+          "viewport": 375,
+          "scroll": 375,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "overflow": []
+        },
+        {
+          "width": 1920,
+          "viewport": 1920,
+          "scroll": 1920,
+          "overflow": []
+        }
+      ]
+    },
+    {
+      "path": "/services/mobile-app-development",
+      "status": 200,
+      "title": "Mobile App Development Company in Coimbatore | Mecatronix",
+      "heading": "Mobile app development company in Coimbatore",
+      "canonical": "https://www.mecatronix.one/services/mobile-app-development",
+      "viewports": [
+        {
+          "width": 320,
+          "viewport": 320,
+          "scroll": 320,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            }
+          ]
+        },
+        {
+          "width": 375,
+          "viewport": 375,
+          "scroll": 375,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "overflow": []
+        },
+        {
+          "width": 1920,
+          "viewport": 1920,
+          "scroll": 1920,
+          "overflow": []
+        }
+      ]
+    },
+    {
+      "path": "/services/ecommerce-development",
+      "status": 200,
+      "title": "Ecommerce Website Development in Coimbatore | Mecatronix",
+      "heading": "Ecommerce website development in Coimbatore",
+      "canonical": "https://www.mecatronix.one/services/ecommerce-development",
+      "viewports": [
+        {
+          "width": 320,
+          "viewport": 320,
+          "scroll": 320,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            }
+          ]
+        },
+        {
+          "width": 375,
+          "viewport": 375,
+          "scroll": 375,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "overflow": []
+        },
+        {
+          "width": 1920,
+          "viewport": 1920,
+          "scroll": 1920,
+          "overflow": []
+        }
+      ]
+    },
+    {
+      "path": "/services/erp-development",
+      "status": 200,
+      "title": "ERP Software Development in Coimbatore | Mecatronix",
+      "heading": "ERP software development in Coimbatore",
+      "canonical": "https://www.mecatronix.one/services/erp-development",
+      "viewports": [
+        {
+          "width": 320,
+          "viewport": 320,
+          "scroll": 320,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            }
+          ]
+        },
+        {
+          "width": 375,
+          "viewport": 375,
+          "scroll": 375,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "overflow": []
+        },
+        {
+          "width": 1920,
+          "viewport": 1920,
+          "scroll": 1920,
+          "overflow": []
+        }
+      ]
+    },
+    {
+      "path": "/services/ai-automation",
+      "status": 200,
+      "title": "AI Integration & Business Automation in Coimbatore | Mecatronix",
+      "heading": "AI integration and business automation in Coimbatore",
+      "canonical": "https://www.mecatronix.one/services/ai-automation",
+      "viewports": [
+        {
+          "width": 320,
+          "viewport": 320,
+          "scroll": 320,
+          "overflow": [
+            {
+              "tag": "DIV",
+              "className": "lg:col-span-7"
+            },
+            {
+              "tag": "H1",
+              "className": "text-h1 mt-6 max-w-5xl text-ink motion-safe:animate-lift"
+            },
+            {
+              "tag": "P",
+              "className": "text-lead mt-7 max-w-2xl text-muted-ink motion-safe:animate-lift"
+            },
+            {
+              "tag": "DIV",
+              "className": "motion-safe:animate-rise lg:col-span-5"
+            },
+            {
+              "tag": "DIV",
+              "className": "mx-auto max-w-md overflow-hidden rounded-[14px] border border-line shadow-window"
+            }
+          ]
+        },
+        {
+          "width": 375,
+          "viewport": 375,
+          "scroll": 375,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "overflow": []
+        },
+        {
+          "width": 1920,
+          "viewport": 1920,
+          "scroll": 1920,
+          "overflow": []
+        }
+      ]
+    },
+    {
+      "path": "/blogs/custom-erp-software-business-operations",
+      "status": 200,
+      "title": "How custom ERP software improves business operations | Mecatronix",
+      "heading": "How custom ERP software improves business operations",
+      "canonical": "https://www.mecatronix.one/blogs/custom-erp-software-business-operations",
+      "viewports": [
+        {
+          "width": 320,
+          "viewport": 320,
+          "scroll": 320,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            }
+          ]
+        },
+        {
+          "width": 375,
+          "viewport": 375,
+          "scroll": 375,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "overflow": []
+        },
+        {
+          "width": 1920,
+          "viewport": 1920,
+          "scroll": 1920,
+          "overflow": []
+        }
+      ]
+    },
+    {
+      "path": "/blogs/nextjs-for-business-websites",
+      "status": 200,
+      "title": "Why Next.js is a strong choice for modern business websites | Mecatronix",
+      "heading": "Why Next.js is a strong choice for modern business websites",
+      "canonical": "https://www.mecatronix.one/blogs/nextjs-for-business-websites",
+      "viewports": [
+        {
+          "width": 320,
+          "viewport": 320,
+          "scroll": 320,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            }
+          ]
+        },
+        {
+          "width": 375,
+          "viewport": 375,
+          "scroll": 375,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "overflow": []
+        },
+        {
+          "width": 1920,
+          "viewport": 1920,
+          "scroll": 1920,
+          "overflow": []
+        }
+      ]
+    },
+    {
+      "path": "/blogs/choosing-technology-stack-business-application",
+      "status": 200,
+      "title": "How to choose the right technology stack for a business application | Mecatronix",
+      "heading": "How to choose the right technology stack for a business application",
+      "canonical": "https://www.mecatronix.one/blogs/choosing-technology-stack-business-application",
+      "viewports": [
+        {
+          "width": 320,
+          "viewport": 320,
+          "scroll": 320,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            }
+          ]
+        },
+        {
+          "width": 375,
+          "viewport": 375,
+          "scroll": 375,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "overflow": []
+        },
+        {
+          "width": 1920,
+          "viewport": 1920,
+          "scroll": 1920,
+          "overflow": []
+        }
+      ]
+    },
+    {
+      "path": "/work/premium-animated-wedding-invitation-website",
+      "status": 200,
+      "title": "Premium Animated Wedding Invitation Website — Client project Case Study | Mecatronix",
+      "heading": "Premium Animated Wedding Invitation Website",
+      "canonical": "https://www.mecatronix.one/work/premium-animated-wedding-invitation-website",
+      "viewports": [
+        {
+          "width": 320,
+          "viewport": 320,
+          "scroll": 320,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            }
+          ]
+        },
+        {
+          "width": 375,
+          "viewport": 375,
+          "scroll": 375,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "overflow": []
+        },
+        {
+          "width": 1920,
+          "viewport": 1920,
+          "scroll": 1920,
+          "overflow": []
+        }
+      ]
+    },
+    {
+      "path": "/work/wedding-marriage-website",
+      "status": 200,
+      "title": "Wedding Marriage Website — Client project Case Study | Mecatronix",
+      "heading": "Wedding Marriage Website",
+      "canonical": "https://www.mecatronix.one/work/wedding-marriage-website",
+      "viewports": [
+        {
+          "width": 320,
+          "viewport": 320,
+          "scroll": 320,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            }
+          ]
+        },
+        {
+          "width": 375,
+          "viewport": 375,
+          "scroll": 375,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "overflow": []
+        },
+        {
+          "width": 1920,
+          "viewport": 1920,
+          "scroll": 1920,
+          "overflow": []
+        }
+      ]
+    },
+    {
+      "path": "/work/thangavel-textile",
+      "status": 200,
+      "title": "Thangavel Textile — Textiles Case Study | Mecatronix",
+      "heading": "Thangavel Textile",
+      "canonical": "https://www.mecatronix.one/work/thangavel-textile",
+      "viewports": [
+        {
+          "width": 320,
+          "viewport": 320,
+          "scroll": 320,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            }
+          ]
+        },
+        {
+          "width": 375,
+          "viewport": 375,
+          "scroll": 375,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "overflow": []
+        },
+        {
+          "width": 1920,
+          "viewport": 1920,
+          "scroll": 1920,
+          "overflow": []
+        }
+      ]
+    },
+    {
+      "path": "/work/svn-enterprises",
+      "status": 200,
+      "title": "SVN Enterprises — Industrial machinery Case Study | Mecatronix",
+      "heading": "SVN Enterprises",
+      "canonical": "https://www.mecatronix.one/work/svn-enterprises",
+      "viewports": [
+        {
+          "width": 320,
+          "viewport": 320,
+          "scroll": 320,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            }
+          ]
+        },
+        {
+          "width": 375,
+          "viewport": 375,
+          "scroll": 375,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "overflow": []
+        },
+        {
+          "width": 1920,
+          "viewport": 1920,
+          "scroll": 1920,
+          "overflow": []
+        }
+      ]
+    },
+    {
+      "path": "/work/jai-export-enterprises",
+      "status": 200,
+      "title": "Jai Export Enterprises — Home textile exports Case Study | Mecatronix",
+      "heading": "Jai Export Enterprises",
+      "canonical": "https://www.mecatronix.one/work/jai-export-enterprises",
+      "viewports": [
+        {
+          "width": 320,
+          "viewport": 320,
+          "scroll": 320,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            }
+          ]
+        },
+        {
+          "width": 375,
+          "viewport": 375,
+          "scroll": 375,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "overflow": []
+        },
+        {
+          "width": 1920,
+          "viewport": 1920,
+          "scroll": 1920,
+          "overflow": []
+        }
+      ]
+    },
+    {
+      "path": "/work/little-mahilam-preschool",
+      "status": 200,
+      "title": "Little Mahilam Preschool — Education Case Study | Mecatronix",
+      "heading": "Little Mahilam Preschool",
+      "canonical": "https://www.mecatronix.one/work/little-mahilam-preschool",
+      "viewports": [
+        {
+          "width": 320,
+          "viewport": 320,
+          "scroll": 320,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            }
+          ]
+        },
+        {
+          "width": 375,
+          "viewport": 375,
+          "scroll": 375,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "overflow": []
+        },
+        {
+          "width": 1920,
+          "viewport": 1920,
+          "scroll": 1920,
+          "overflow": []
+        }
+      ]
+    },
+    {
+      "path": "/work/rms-textile-mills",
+      "status": 200,
+      "title": "RMS Textile Mills — Textile manufacturing Case Study | Mecatronix",
+      "heading": "RMS Textile Mills",
+      "canonical": "https://www.mecatronix.one/work/rms-textile-mills",
+      "viewports": [
+        {
+          "width": 320,
+          "viewport": 320,
+          "scroll": 320,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            }
+          ]
+        },
+        {
+          "width": 375,
+          "viewport": 375,
+          "scroll": 375,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "overflow": [
+            {
+              "tag": "UL",
+              "className": "flex shrink-0 items-center gap-5 pr-5 motion-safe:animate-marquee group-hover/marquee:[animation-play-state:paused] sm:gap-7 sm:pr-7 lg:gap-9 lg:pr-9"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            },
+            {
+              "tag": "A",
+              "className": "whitespace-nowrap font-display text-[clamp(0.95rem,0.8rem+0.75vw,1.4rem)] font-semibold leading-none tracking-[-0.035em] transition-[color,-webkit-tex"
+            },
+            {
+              "tag": "IMG",
+              "className": "h-3.5 w-auto opacity-90 sm:h-4 lg:h-5"
+            },
+            {
+              "tag": "LI",
+              "className": "flex items-center gap-5 sm:gap-7 lg:gap-9"
+            }
+          ]
+        },
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "overflow": []
+        },
+        {
+          "width": 1920,
+          "viewport": 1920,
+          "scroll": 1920,
+          "overflow": []
+        }
+      ]
+    }
+  ],
+  "failures": []
+}

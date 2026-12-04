@@ -1,0 +1,6460 @@
+{
+  "generatedAt": "2026-11-30T07:17:38.606Z",
+  "repositories": [
+    {
+      "root": "D:\\Mecatronix Projects\\Meca AdminUi\\Meca-Adminui",
+      "files": [
+        {
+          "file": "eslint.config.js",
+          "bytes": 1003,
+          "lines": 33
+        },
+        {
+          "file": "playwright.config.mjs",
+          "bytes": 724,
+          "lines": 17
+        },
+        {
+          "file": "scripts/audit-inventory.mjs",
+          "bytes": 4748,
+          "lines": 68
+        },
+        {
+          "file": "scripts/generate-icons.mjs",
+          "bytes": 3586,
+          "lines": 80
+        },
+        {
+          "file": "src/api/api.ts",
+          "bytes": 6293,
+          "lines": 128
+        },
+        {
+          "file": "src/api/useCompany.ts",
+          "bytes": 1061,
+          "lines": 26
+        },
+        {
+          "file": "src/components/auth/Auth.tsx",
+          "bytes": 6638,
+          "lines": 172
+        },
+        {
+          "file": "src/components/auth/AuthShell.tsx",
+          "bytes": 8609,
+          "lines": 195
+        },
+        {
+          "file": "src/components/auth/AuthUi.tsx",
+          "bytes": 6984,
+          "lines": 190
+        },
+        {
+          "file": "src/components/auth/ForgotPassword.tsx",
+          "bytes": 5320,
+          "lines": 167
+        },
+        {
+          "file": "src/components/auth/ResetPassword.tsx",
+          "bytes": 8999,
+          "lines": 236
+        },
+        {
+          "file": "src/components/feedback/ErrorPage.tsx",
+          "bytes": 9180,
+          "lines": 228
+        },
+        {
+          "file": "src/components/feedback/NetworkStatus.tsx",
+          "bytes": 1816,
+          "lines": 51
+        },
+        {
+          "file": "src/components/layout/AdminShell.tsx",
+          "bytes": 13866,
+          "lines": 333
+        },
+        {
+          "file": "src/components/layout/session.ts",
+          "bytes": 609,
+          "lines": 19
+        },
+        {
+          "file": "src/components/ui/button-class.ts",
+          "bytes": 1073,
+          "lines": 21
+        },
+        {
+          "file": "src/components/ui/feedback-context.ts",
+          "bytes": 735,
+          "lines": 23
+        },
+        {
+          "file": "src/components/ui/Feedback.tsx",
+          "bytes": 3356,
+          "lines": 89
+        },
+        {
+          "file": "src/components/ui/fields.ts",
+          "bytes": 7151,
+          "lines": 165
+        },
+        {
+          "file": "src/components/ui/FormFields.tsx",
+          "bytes": 14948,
+          "lines": 392
+        },
+        {
+          "file": "src/components/ui/Modal.tsx",
+          "bytes": 4490,
+          "lines": 121
+        },
+        {
+          "file": "src/components/ui/ResourcePage.tsx",
+          "bytes": 14368,
+          "lines": 336
+        },
+        {
+          "file": "src/components/ui/ui.tsx",
+          "bytes": 16788,
+          "lines": 401
+        },
+        {
+          "file": "src/env.d.ts",
+          "bytes": 670,
+          "lines": 18
+        },
+        {
+          "file": "src/index.css",
+          "bytes": 6118,
+          "lines": 186
+        },
+        {
+          "file": "src/lib/auth.ts",
+          "bytes": 1929,
+          "lines": 48
+        },
+        {
+          "file": "src/lib/cn.ts",
+          "bytes": 174,
+          "lines": 5
+        },
+        {
+          "file": "src/lib/company.ts",
+          "bytes": 462,
+          "lines": 12
+        },
+        {
+          "file": "src/lib/csv.ts",
+          "bytes": 268,
+          "lines": 6
+        },
+        {
+          "file": "src/lib/errors.ts",
+          "bytes": 2671,
+          "lines": 60
+        },
+        {
+          "file": "src/lib/format.ts",
+          "bytes": 2935,
+          "lines": 70
+        },
+        {
+          "file": "src/lib/portfolio.ts",
+          "bytes": 4345,
+          "lines": 88
+        },
+        {
+          "file": "src/lib/types.ts",
+          "bytes": 5918,
+          "lines": 226
+        },
+        {
+          "file": "src/lib/useUnsavedChanges.ts",
+          "bytes": 612,
+          "lines": 18
+        },
+        {
+          "file": "src/main.tsx",
+          "bytes": 1155,
+          "lines": 33
+        },
+        {
+          "file": "src/pages/account/Account.tsx",
+          "bytes": 6912,
+          "lines": 139
+        },
+        {
+          "file": "src/pages/admins/Admins.tsx",
+          "bytes": 3161,
+          "lines": 80
+        },
+        {
+          "file": "src/pages/banners/Banners.tsx",
+          "bytes": 7319,
+          "lines": 132
+        },
+        {
+          "file": "src/pages/blogs/Blogs.tsx",
+          "bytes": 2399,
+          "lines": 56
+        },
+        {
+          "file": "src/pages/clients/Clients.tsx",
+          "bytes": 2978,
+          "lines": 71
+        },
+        {
+          "file": "src/pages/contact/ContactSettings.tsx",
+          "bytes": 16278,
+          "lines": 391
+        },
+        {
+          "file": "src/pages/dash/Dash.tsx",
+          "bytes": 13152,
+          "lines": 272
+        },
+        {
+          "file": "src/pages/dash/SignupsChart.tsx",
+          "bytes": 2574,
+          "lines": 65
+        },
+        {
+          "file": "src/pages/enquiries/Enquiries.tsx",
+          "bytes": 7547,
+          "lines": 192
+        },
+        {
+          "file": "src/pages/invoice/invoice-status.ts",
+          "bytes": 862,
+          "lines": 21
+        },
+        {
+          "file": "src/pages/invoice/Invoice.tsx",
+          "bytes": 6363,
+          "lines": 134
+        },
+        {
+          "file": "src/pages/invoice/InvoiceView.tsx",
+          "bytes": 7739,
+          "lines": 158
+        },
+        {
+          "file": "src/pages/invoice/StatusBadge.tsx",
+          "bytes": 362,
+          "lines": 12
+        },
+        {
+          "file": "src/pages/invoice/useInvoiceActions.ts",
+          "bytes": 2510,
+          "lines": 53
+        },
+        {
+          "file": "src/pages/meca-board/MecaBoard.tsx",
+          "bytes": 5739,
+          "lines": 86
+        },
+        {
+          "file": "src/pages/previews/Previews.tsx",
+          "bytes": 15339,
+          "lines": 353
+        },
+        {
+          "file": "src/pages/previews/site/color.ts",
+          "bytes": 874,
+          "lines": 19
+        },
+        {
+          "file": "src/pages/previews/site/ScaledFrame.tsx",
+          "bytes": 2236,
+          "lines": 51
+        },
+        {
+          "file": "src/pages/previews/site/SiteTemplate.tsx",
+          "bytes": 35878,
+          "lines": 663
+        },
+        {
+          "file": "src/pages/previews/site/templates.ts",
+          "bytes": 59218,
+          "lines": 1103
+        },
+        {
+          "file": "src/pages/project-media/ProjectMedia.tsx",
+          "bytes": 13210,
+          "lines": 172
+        },
+        {
+          "file": "src/pages/project-media/WorkDetails.tsx",
+          "bytes": 4769,
+          "lines": 76
+        },
+        {
+          "file": "src/pages/projects/Projects.tsx",
+          "bytes": 3915,
+          "lines": 81
+        },
+        {
+          "file": "src/pages/quotation/Quotation.tsx",
+          "bytes": 29544,
+          "lines": 603
+        },
+        {
+          "file": "src/pages/reviews/Reviews.tsx",
+          "bytes": 4502,
+          "lines": 107
+        },
+        {
+          "file": "src/pages/subscribers/Subscribers.tsx",
+          "bytes": 7504,
+          "lines": 182
+        },
+        {
+          "file": "src/pages/team/Team.tsx",
+          "bytes": 5779,
+          "lines": 108
+        },
+        {
+          "file": "src/pages/tech/TechStack.tsx",
+          "bytes": 8712,
+          "lines": 204
+        },
+        {
+          "file": "src/pages/voucher/Voucher.tsx",
+          "bytes": 3868,
+          "lines": 88
+        },
+        {
+          "file": "src/pages/work/Work.tsx",
+          "bytes": 3196,
+          "lines": 72
+        },
+        {
+          "file": "src/router/Router.tsx",
+          "bytes": 4845,
+          "lines": 96
+        },
+        {
+          "file": "tests/browser/audit.spec.mjs",
+          "bytes": 7944,
+          "lines": 107
+        },
+        {
+          "file": "tests/browser/interactions.spec.mjs",
+          "bytes": 3705,
+          "lines": 19
+        },
+        {
+          "file": "tests/browser/outage.spec.mjs",
+          "bytes": 1134,
+          "lines": 15
+        },
+        {
+          "file": "tests/unit/export-and-password.test.mjs",
+          "bytes": 997,
+          "lines": 12
+        },
+        {
+          "file": "tests/unit/regressions.test.mjs",
+          "bytes": 5164,
+          "lines": 66
+        },
+        {
+          "file": "vite.config.ts",
+          "bytes": 2289,
+          "lines": 66
+        }
+      ],
+      "unresolvedRelativeImports": [],
+      "syntaxErrors": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca-UI\\Meca-UI",
+      "files": [
+        {
+          "file": "eslint.config.js",
+          "bytes": 1104,
+          "lines": 34
+        },
+        {
+          "file": "next-env.d.ts",
+          "bytes": 295,
+          "lines": 8
+        },
+        {
+          "file": "next.config.ts",
+          "bytes": 2687,
+          "lines": 68
+        },
+        {
+          "file": "postcss.config.mjs",
+          "bytes": 101,
+          "lines": 8
+        },
+        {
+          "file": "scripts/seo-audit.ts",
+          "bytes": 3410,
+          "lines": 49
+        },
+        {
+          "file": "src/app/about/about.module.css",
+          "bytes": 17223,
+          "lines": 208
+        },
+        {
+          "file": "src/app/about/AboutVisual.tsx",
+          "bytes": 2887,
+          "lines": 35
+        },
+        {
+          "file": "src/app/about/Founders.tsx",
+          "bytes": 4828,
+          "lines": 97
+        },
+        {
+          "file": "src/app/about/page.tsx",
+          "bytes": 11090,
+          "lines": 167
+        },
+        {
+          "file": "src/app/api/contact/route.ts",
+          "bytes": 4804,
+          "lines": 126
+        },
+        {
+          "file": "src/app/api/meca/route.ts",
+          "bytes": 5150,
+          "lines": 143
+        },
+        {
+          "file": "src/app/api/newsletter/route.ts",
+          "bytes": 2198,
+          "lines": 51
+        },
+        {
+          "file": "src/app/api/portfolio/route.ts",
+          "bytes": 383,
+          "lines": 10
+        },
+        {
+          "file": "src/app/api/preview/route.ts",
+          "bytes": 5147,
+          "lines": 102
+        },
+        {
+          "file": "src/app/api/revalidate/route.ts",
+          "bytes": 1745,
+          "lines": 36
+        },
+        {
+          "file": "src/app/api/review/route.ts",
+          "bytes": 3478,
+          "lines": 66
+        },
+        {
+          "file": "src/app/blogs/page.tsx",
+          "bytes": 3290,
+          "lines": 78
+        },
+        {
+          "file": "src/app/blogs/[slug]/page.tsx",
+          "bytes": 7546,
+          "lines": 159
+        },
+        {
+          "file": "src/app/careers/careers.module.css",
+          "bytes": 15791,
+          "lines": 767
+        },
+        {
+          "file": "src/app/careers/page.tsx",
+          "bytes": 12529,
+          "lines": 274
+        },
+        {
+          "file": "src/app/contact/contact.module.css",
+          "bytes": 18234,
+          "lines": 163
+        },
+        {
+          "file": "src/app/contact/page.tsx",
+          "bytes": 7488,
+          "lines": 103
+        },
+        {
+          "file": "src/app/error.tsx",
+          "bytes": 2029,
+          "lines": 46
+        },
+        {
+          "file": "src/app/global-error.tsx",
+          "bytes": 2115,
+          "lines": 49
+        },
+        {
+          "file": "src/app/globals.css",
+          "bytes": 12344,
+          "lines": 400
+        },
+        {
+          "file": "src/app/industries/industries.module.css",
+          "bytes": 69530,
+          "lines": 3119
+        },
+        {
+          "file": "src/app/industries/IndustriesExperience.tsx",
+          "bytes": 19167,
+          "lines": 588
+        },
+        {
+          "file": "src/app/industries/industry-presentation.ts",
+          "bytes": 1677,
+          "lines": 56
+        },
+        {
+          "file": "src/app/industries/IndustryArt.tsx",
+          "bytes": 6398,
+          "lines": 195
+        },
+        {
+          "file": "src/app/industries/page.tsx",
+          "bytes": 14729,
+          "lines": 414
+        },
+        {
+          "file": "src/app/industries/solutions.module.css",
+          "bytes": 5787,
+          "lines": 273
+        },
+        {
+          "file": "src/app/industries/SolutionsShowcase.tsx",
+          "bytes": 3967,
+          "lines": 105
+        },
+        {
+          "file": "src/app/industries/[slug]/page.tsx",
+          "bytes": 5676,
+          "lines": 127
+        },
+        {
+          "file": "src/app/layout.tsx",
+          "bytes": 4576,
+          "lines": 149
+        },
+        {
+          "file": "src/app/loading.tsx",
+          "bytes": 134,
+          "lines": 6
+        },
+        {
+          "file": "src/app/manifest.ts",
+          "bytes": 690,
+          "lines": 25
+        },
+        {
+          "file": "src/app/not-found.tsx",
+          "bytes": 2529,
+          "lines": 52
+        },
+        {
+          "file": "src/app/og/route.tsx",
+          "bytes": 2465,
+          "lines": 68
+        },
+        {
+          "file": "src/app/page.tsx",
+          "bytes": 2627,
+          "lines": 64
+        },
+        {
+          "file": "src/app/preview/page.tsx",
+          "bytes": 3457,
+          "lines": 64
+        },
+        {
+          "file": "src/app/preview/PreviewBuilder.tsx",
+          "bytes": 21862,
+          "lines": 412
+        },
+        {
+          "file": "src/app/preview/[id]/page.tsx",
+          "bytes": 1143,
+          "lines": 31
+        },
+        {
+          "file": "src/app/preview/[id]/PreviewViewer.tsx",
+          "bytes": 8193,
+          "lines": 165
+        },
+        {
+          "file": "src/app/privacy/page.tsx",
+          "bytes": 4640,
+          "lines": 108
+        },
+        {
+          "file": "src/app/process/page.tsx",
+          "bytes": 7555,
+          "lines": 122
+        },
+        {
+          "file": "src/app/robots.ts",
+          "bytes": 541,
+          "lines": 19
+        },
+        {
+          "file": "src/app/services/page.tsx",
+          "bytes": 7114,
+          "lines": 129
+        },
+        {
+          "file": "src/app/services/[slug]/page.tsx",
+          "bytes": 14636,
+          "lines": 293
+        },
+        {
+          "file": "src/app/sitemap.ts",
+          "bytes": 1669,
+          "lines": 45
+        },
+        {
+          "file": "src/app/software-development-tamil-nadu/page.tsx",
+          "bytes": 7642,
+          "lines": 105
+        },
+        {
+          "file": "src/app/work/page.tsx",
+          "bytes": 10522,
+          "lines": 258
+        },
+        {
+          "file": "src/app/work/[slug]/page.tsx",
+          "bytes": 10105,
+          "lines": 231
+        },
+        {
+          "file": "src/components/animations/BrandLoader.tsx",
+          "bytes": 1021,
+          "lines": 26
+        },
+        {
+          "file": "src/components/animations/page-loader.module.css",
+          "bytes": 2567,
+          "lines": 98
+        },
+        {
+          "file": "src/components/animations/PageLoader.tsx",
+          "bytes": 1734,
+          "lines": 49
+        },
+        {
+          "file": "src/components/animations/PauseOffscreen.tsx",
+          "bytes": 806,
+          "lines": 26
+        },
+        {
+          "file": "src/components/animations/PointerEffects.tsx",
+          "bytes": 892,
+          "lines": 25
+        },
+        {
+          "file": "src/components/animations/reveal-observer.ts",
+          "bytes": 2515,
+          "lines": 82
+        },
+        {
+          "file": "src/components/animations/Reveal.tsx",
+          "bytes": 1198,
+          "lines": 45
+        },
+        {
+          "file": "src/components/assistant/meca-robot.module.css",
+          "bytes": 15931,
+          "lines": 521
+        },
+        {
+          "file": "src/components/assistant/MecaAssistant.tsx",
+          "bytes": 24557,
+          "lines": 701
+        },
+        {
+          "file": "src/components/assistant/MecaPanel.tsx",
+          "bytes": 7037,
+          "lines": 181
+        },
+        {
+          "file": "src/components/assistant/MecaRobot.tsx",
+          "bytes": 9689,
+          "lines": 218
+        },
+        {
+          "file": "src/components/assistant/robot3d.ts",
+          "bytes": 36400,
+          "lines": 900
+        },
+        {
+          "file": "src/components/contact/ContactForm.tsx",
+          "bytes": 12766,
+          "lines": 274
+        },
+        {
+          "file": "src/components/contact/CopyEmail.tsx",
+          "bytes": 1331,
+          "lines": 33
+        },
+        {
+          "file": "src/components/contact/studio-directions.module.css",
+          "bytes": 12780,
+          "lines": 240
+        },
+        {
+          "file": "src/components/contact/StudioDirections.tsx",
+          "bytes": 15248,
+          "lines": 290
+        },
+        {
+          "file": "src/components/home/banner.module.css",
+          "bytes": 1034,
+          "lines": 52
+        },
+        {
+          "file": "src/components/home/BannerCarousel.tsx",
+          "bytes": 8827,
+          "lines": 190
+        },
+        {
+          "file": "src/components/home/BannerShowcase.tsx",
+          "bytes": 1259,
+          "lines": 30
+        },
+        {
+          "file": "src/components/home/ClientLogos.tsx",
+          "bytes": 2363,
+          "lines": 56
+        },
+        {
+          "file": "src/components/home/google-reviews.module.css",
+          "bytes": 8402,
+          "lines": 412
+        },
+        {
+          "file": "src/components/home/GoogleReviews.tsx",
+          "bytes": 9016,
+          "lines": 182
+        },
+        {
+          "file": "src/components/home/hero.module.css",
+          "bytes": 14845,
+          "lines": 601
+        },
+        {
+          "file": "src/components/home/Hero.tsx",
+          "bytes": 10220,
+          "lines": 197
+        },
+        {
+          "file": "src/components/home/HeroProcess.tsx",
+          "bytes": 1345,
+          "lines": 31
+        },
+        {
+          "file": "src/components/home/HeroStatus.tsx",
+          "bytes": 2994,
+          "lines": 73
+        },
+        {
+          "file": "src/components/home/HeroWall.tsx",
+          "bytes": 2627,
+          "lines": 58
+        },
+        {
+          "file": "src/components/home/IndustriesSection.tsx",
+          "bytes": 6341,
+          "lines": 116
+        },
+        {
+          "file": "src/components/home/InsightsSection.tsx",
+          "bytes": 1373,
+          "lines": 37
+        },
+        {
+          "file": "src/components/home/intro.module.css",
+          "bytes": 5548,
+          "lines": 232
+        },
+        {
+          "file": "src/components/home/Intro.tsx",
+          "bytes": 4368,
+          "lines": 87
+        },
+        {
+          "file": "src/components/home/kural.module.css",
+          "bytes": 4185,
+          "lines": 177
+        },
+        {
+          "file": "src/components/home/KuralCard.tsx",
+          "bytes": 4646,
+          "lines": 109
+        },
+        {
+          "file": "src/components/home/KuralOfTheDay.tsx",
+          "bytes": 3468,
+          "lines": 88
+        },
+        {
+          "file": "src/components/home/LocalExpertise.tsx",
+          "bytes": 2965,
+          "lines": 45
+        },
+        {
+          "file": "src/components/home/PreviewSection.tsx",
+          "bytes": 951,
+          "lines": 28
+        },
+        {
+          "file": "src/components/home/PreviewSwitcher.tsx",
+          "bytes": 4663,
+          "lines": 99
+        },
+        {
+          "file": "src/components/home/process.module.css",
+          "bytes": 4597,
+          "lines": 188
+        },
+        {
+          "file": "src/components/home/ProcessSection.tsx",
+          "bytes": 2782,
+          "lines": 61
+        },
+        {
+          "file": "src/components/home/SelectedWork.tsx",
+          "bytes": 2100,
+          "lines": 56
+        },
+        {
+          "file": "src/components/home/services.module.css",
+          "bytes": 4648,
+          "lines": 203
+        },
+        {
+          "file": "src/components/home/ServicesExplorer.tsx",
+          "bytes": 5234,
+          "lines": 107
+        },
+        {
+          "file": "src/components/home/ServicesSection.tsx",
+          "bytes": 4260,
+          "lines": 85
+        },
+        {
+          "file": "src/components/home/tech.module.css",
+          "bytes": 1771,
+          "lines": 80
+        },
+        {
+          "file": "src/components/home/TechSection.tsx",
+          "bytes": 6064,
+          "lines": 111
+        },
+        {
+          "file": "src/components/home/Testimonials.tsx",
+          "bytes": 2539,
+          "lines": 58
+        },
+        {
+          "file": "src/components/home/why.module.css",
+          "bytes": 3713,
+          "lines": 169
+        },
+        {
+          "file": "src/components/home/WhyMecatronix.tsx",
+          "bytes": 4088,
+          "lines": 84
+        },
+        {
+          "file": "src/components/home/work-screens.module.css",
+          "bytes": 2645,
+          "lines": 134
+        },
+        {
+          "file": "src/components/home/WorkScreens.tsx",
+          "bytes": 3035,
+          "lines": 68
+        },
+        {
+          "file": "src/components/insights/ArticleCard.tsx",
+          "bytes": 3376,
+          "lines": 66
+        },
+        {
+          "file": "src/components/layout/footer-contact.module.css",
+          "bytes": 3981,
+          "lines": 182
+        },
+        {
+          "file": "src/components/layout/Footer.tsx",
+          "bytes": 13738,
+          "lines": 278
+        },
+        {
+          "file": "src/components/layout/Header.tsx",
+          "bytes": 29612,
+          "lines": 562
+        },
+        {
+          "file": "src/components/layout/HideOn.tsx",
+          "bytes": 332,
+          "lines": 10
+        },
+        {
+          "file": "src/components/layout/NewsletterForm.tsx",
+          "bytes": 3472,
+          "lines": 72
+        },
+        {
+          "file": "src/components/layout/page-watermark.module.css",
+          "bytes": 986,
+          "lines": 46
+        },
+        {
+          "file": "src/components/layout/PageWatermark.tsx",
+          "bytes": 1115,
+          "lines": 25
+        },
+        {
+          "file": "src/components/layout/PublicOnly.tsx",
+          "bytes": 423,
+          "lines": 13
+        },
+        {
+          "file": "src/components/layout/service-marquee.module.css",
+          "bytes": 4244,
+          "lines": 45
+        },
+        {
+          "file": "src/components/layout/SiteContactProvider.tsx",
+          "bytes": 715,
+          "lines": 17
+        },
+        {
+          "file": "src/components/layout/StudioClock.tsx",
+          "bytes": 6512,
+          "lines": 157
+        },
+        {
+          "file": "src/components/portfolio/ProjectCard.tsx",
+          "bytes": 3845,
+          "lines": 88
+        },
+        {
+          "file": "src/components/portfolio/ProjectCover.tsx",
+          "bytes": 5131,
+          "lines": 124
+        },
+        {
+          "file": "src/components/portfolio/work/expertise.module.css",
+          "bytes": 3160,
+          "lines": 144
+        },
+        {
+          "file": "src/components/portfolio/work/next.module.css",
+          "bytes": 6277,
+          "lines": 285
+        },
+        {
+          "file": "src/components/portfolio/work/ProjectSpotlight.tsx",
+          "bytes": 2798,
+          "lines": 76
+        },
+        {
+          "file": "src/components/portfolio/work/ProjectVisual.tsx",
+          "bytes": 2505,
+          "lines": 84
+        },
+        {
+          "file": "src/components/portfolio/work/work.module.css",
+          "bytes": 46150,
+          "lines": 2177
+        },
+        {
+          "file": "src/components/portfolio/work/WorkHeroPreview.tsx",
+          "bytes": 4200,
+          "lines": 139
+        },
+        {
+          "file": "src/components/portfolio/work/WorkProjectCard.tsx",
+          "bytes": 3000,
+          "lines": 95
+        },
+        {
+          "file": "src/components/portfolio/WorkGrid.tsx",
+          "bytes": 1932,
+          "lines": 49
+        },
+        {
+          "file": "src/components/preview/color.ts",
+          "bytes": 874,
+          "lines": 19
+        },
+        {
+          "file": "src/components/preview/laptop.module.css",
+          "bytes": 5819,
+          "lines": 300
+        },
+        {
+          "file": "src/components/preview/PreviewPrompt.tsx",
+          "bytes": 10025,
+          "lines": 248
+        },
+        {
+          "file": "src/components/preview/ScaledFrame.tsx",
+          "bytes": 4800,
+          "lines": 109
+        },
+        {
+          "file": "src/components/preview/site.module.css",
+          "bytes": 2700,
+          "lines": 137
+        },
+        {
+          "file": "src/components/preview/SiteTemplate.tsx",
+          "bytes": 80438,
+          "lines": 1434
+        },
+        {
+          "file": "src/components/reviews/ReviewButton.tsx",
+          "bytes": 1098,
+          "lines": 24
+        },
+        {
+          "file": "src/components/reviews/ReviewModal.tsx",
+          "bytes": 11167,
+          "lines": 243
+        },
+        {
+          "file": "src/components/sections/ContactCTA.tsx",
+          "bytes": 6298,
+          "lines": 126
+        },
+        {
+          "file": "src/components/sections/cta.module.css",
+          "bytes": 3732,
+          "lines": 156
+        },
+        {
+          "file": "src/components/sections/Faq.tsx",
+          "bytes": 1991,
+          "lines": 41
+        },
+        {
+          "file": "src/components/sections/PageHero.tsx",
+          "bytes": 2271,
+          "lines": 62
+        },
+        {
+          "file": "src/components/seo/JsonLd.tsx",
+          "bytes": 375,
+          "lines": 11
+        },
+        {
+          "file": "src/components/seo/LeadAnalytics.tsx",
+          "bytes": 5672,
+          "lines": 119
+        },
+        {
+          "file": "src/components/ui/brand-logos.ts",
+          "bytes": 45443,
+          "lines": 78
+        },
+        {
+          "file": "src/components/ui/Breadcrumbs.tsx",
+          "bytes": 1244,
+          "lines": 34
+        },
+        {
+          "file": "src/components/ui/Button.tsx",
+          "bytes": 3244,
+          "lines": 94
+        },
+        {
+          "file": "src/components/ui/Container.tsx",
+          "bytes": 1439,
+          "lines": 58
+        },
+        {
+          "file": "src/components/ui/Heading.tsx",
+          "bytes": 2367,
+          "lines": 83
+        },
+        {
+          "file": "src/components/ui/icons.ts",
+          "bytes": 1186,
+          "lines": 55
+        },
+        {
+          "file": "src/components/ui/Logo.tsx",
+          "bytes": 1785,
+          "lines": 65
+        },
+        {
+          "file": "src/components/ui/SocialIcon.tsx",
+          "bytes": 3367,
+          "lines": 26
+        },
+        {
+          "file": "src/components/ui/TechLogo.tsx",
+          "bytes": 1051,
+          "lines": 21
+        },
+        {
+          "file": "src/components/visuals/AssemblyScene.module.css",
+          "bytes": 5926,
+          "lines": 200
+        },
+        {
+          "file": "src/components/visuals/AssemblyScene.tsx",
+          "bytes": 11303,
+          "lines": 262
+        },
+        {
+          "file": "src/components/visuals/Backdrop.module.css",
+          "bytes": 7033,
+          "lines": 276
+        },
+        {
+          "file": "src/components/visuals/Backdrop.tsx",
+          "bytes": 4436,
+          "lines": 123
+        },
+        {
+          "file": "src/components/visuals/BrowserFrame.tsx",
+          "bytes": 1018,
+          "lines": 30
+        },
+        {
+          "file": "src/components/visuals/DashboardMock.tsx",
+          "bytes": 8764,
+          "lines": 184
+        },
+        {
+          "file": "src/components/visuals/Mocks.tsx",
+          "bytes": 10875,
+          "lines": 208
+        },
+        {
+          "file": "src/components/visuals/ServiceVisual.tsx",
+          "bytes": 1348,
+          "lines": 47
+        },
+        {
+          "file": "src/components/visuals/VisionScene.module.css",
+          "bytes": 5434,
+          "lines": 201
+        },
+        {
+          "file": "src/components/visuals/VisionScene.tsx",
+          "bytes": 7497,
+          "lines": 178
+        },
+        {
+          "file": "src/config/envConfig.ts",
+          "bytes": 5595,
+          "lines": 139
+        },
+        {
+          "file": "src/data/careers.ts",
+          "bytes": 5296,
+          "lines": 116
+        },
+        {
+          "file": "src/data/company.ts",
+          "bytes": 2877,
+          "lines": 63
+        },
+        {
+          "file": "src/data/industries.ts",
+          "bytes": 7537,
+          "lines": 124
+        },
+        {
+          "file": "src/data/insights.ts",
+          "bytes": 15844,
+          "lines": 202
+        },
+        {
+          "file": "src/data/local-seo.ts",
+          "bytes": 6305,
+          "lines": 54
+        },
+        {
+          "file": "src/data/navigation.ts",
+          "bytes": 1109,
+          "lines": 27
+        },
+        {
+          "file": "src/data/process.ts",
+          "bytes": 3403,
+          "lines": 68
+        },
+        {
+          "file": "src/data/projects.ts",
+          "bytes": 5966,
+          "lines": 148
+        },
+        {
+          "file": "src/data/service-list.ts",
+          "bytes": 2549,
+          "lines": 62
+        },
+        {
+          "file": "src/data/services.ts",
+          "bytes": 33078,
+          "lines": 446
+        },
+        {
+          "file": "src/data/templates.ts",
+          "bytes": 59095,
+          "lines": 1102
+        },
+        {
+          "file": "src/lib/analytics.ts",
+          "bytes": 734,
+          "lines": 21
+        },
+        {
+          "file": "src/lib/backend.ts",
+          "bytes": 3966,
+          "lines": 102
+        },
+        {
+          "file": "src/lib/brand.ts",
+          "bytes": 212,
+          "lines": 8
+        },
+        {
+          "file": "src/lib/cn.ts",
+          "bytes": 174,
+          "lines": 5
+        },
+        {
+          "file": "src/lib/contact.ts",
+          "bytes": 2971,
+          "lines": 67
+        },
+        {
+          "file": "src/lib/content.ts",
+          "bytes": 12430,
+          "lines": 357
+        },
+        {
+          "file": "src/lib/google-reviews.ts",
+          "bytes": 3696,
+          "lines": 105
+        },
+        {
+          "file": "src/lib/meca-board.server.ts",
+          "bytes": 1270,
+          "lines": 34
+        },
+        {
+          "file": "src/lib/meca-board.ts",
+          "bytes": 1082,
+          "lines": 28
+        },
+        {
+          "file": "src/lib/previews.ts",
+          "bytes": 1173,
+          "lines": 36
+        },
+        {
+          "file": "src/lib/project-content.ts",
+          "bytes": 7439,
+          "lines": 153
+        },
+        {
+          "file": "src/lib/rate-limit.ts",
+          "bytes": 1967,
+          "lines": 41
+        },
+        {
+          "file": "src/lib/seo.ts",
+          "bytes": 10038,
+          "lines": 293
+        },
+        {
+          "file": "src/lib/site-contact.server.ts",
+          "bytes": 571,
+          "lines": 14
+        },
+        {
+          "file": "src/lib/site-contact.ts",
+          "bytes": 9444,
+          "lines": 217
+        },
+        {
+          "file": "src/lib/site.ts",
+          "bytes": 621,
+          "lines": 20
+        },
+        {
+          "file": "src/lib/tech-stack.server.ts",
+          "bytes": 1081,
+          "lines": 21
+        },
+        {
+          "file": "tests/lead-analytics.test.mjs",
+          "bytes": 1534,
+          "lines": 29
+        },
+        {
+          "file": "tests/project-content.test.mjs",
+          "bytes": 5765,
+          "lines": 117
+        },
+        {
+          "file": "tests/rate-limit.test.mjs",
+          "bytes": 1503,
+          "lines": 25
+        },
+        {
+          "file": "_legacy/src/api/api.ts",
+          "bytes": 7884,
+          "lines": 241
+        },
+        {
+          "file": "_legacy/src/app/openline/page.tsx",
+          "bytes": 919,
+          "lines": 30
+        },
+        {
+          "file": "_legacy/src/app/ourworld/page.tsx",
+          "bytes": 898,
+          "lines": 30
+        },
+        {
+          "file": "_legacy/src/app/portfolio/page.tsx",
+          "bytes": 864,
+          "lines": 30
+        },
+        {
+          "file": "_legacy/src/app/services/page.tsx",
+          "bytes": 1020,
+          "lines": 31
+        },
+        {
+          "file": "_legacy/src/components/common/ToastProvider.tsx",
+          "bytes": 1843,
+          "lines": 74
+        },
+        {
+          "file": "_legacy/src/components/eyes/Eyes.tsx",
+          "bytes": 4369,
+          "lines": 105
+        },
+        {
+          "file": "_legacy/src/components/foot/Foot.tsx",
+          "bytes": 33872,
+          "lines": 1264
+        },
+        {
+          "file": "_legacy/src/components/layout/Userlayout.tsx",
+          "bytes": 15898,
+          "lines": 328
+        },
+        {
+          "file": "_legacy/src/components/nav/Nav.tsx",
+          "bytes": 38233,
+          "lines": 1162
+        },
+        {
+          "file": "_legacy/src/components/Popupbox/StartupPopup.tsx",
+          "bytes": 10908,
+          "lines": 209
+        },
+        {
+          "file": "_legacy/src/components/star/SpaceBackground.tsx",
+          "bytes": 8079,
+          "lines": 249
+        },
+        {
+          "file": "_legacy/src/components/top/ScrollToTop.tsx",
+          "bytes": 329,
+          "lines": 17
+        },
+        {
+          "file": "_legacy/src/config/toastConfig.ts",
+          "bytes": 2069,
+          "lines": 97
+        },
+        {
+          "file": "_legacy/src/helper/accent_help.ts",
+          "bytes": 2423,
+          "lines": 39
+        },
+        {
+          "file": "_legacy/src/helper/data_help.tsx",
+          "bytes": 20645,
+          "lines": 396
+        },
+        {
+          "file": "_legacy/src/helper/icon_help.ts",
+          "bytes": 2394,
+          "lines": 91
+        },
+        {
+          "file": "_legacy/src/helper/img_help.ts",
+          "bytes": 452,
+          "lines": 16
+        },
+        {
+          "file": "_legacy/src/helper/res_help.ts",
+          "bytes": 337,
+          "lines": 11
+        },
+        {
+          "file": "_legacy/src/hooks/useToast.ts",
+          "bytes": 1564,
+          "lines": 68
+        },
+        {
+          "file": "_legacy/src/types/space.ts",
+          "bytes": 398,
+          "lines": 26
+        },
+        {
+          "file": "_legacy/src/views/clients/Clients.tsx",
+          "bytes": 13055,
+          "lines": 232
+        },
+        {
+          "file": "_legacy/src/views/openline/Openline.tsx",
+          "bytes": 30507,
+          "lines": 530
+        },
+        {
+          "file": "_legacy/src/views/ourworld/Ourworld.tsx",
+          "bytes": 24405,
+          "lines": 401
+        },
+        {
+          "file": "_legacy/src/views/portal/Hero.tsx",
+          "bytes": 52475,
+          "lines": 1870
+        },
+        {
+          "file": "_legacy/src/views/portal/Newsletter.tsx",
+          "bytes": 14071,
+          "lines": 283
+        },
+        {
+          "file": "_legacy/src/views/portal/Portal.tsx",
+          "bytes": 474,
+          "lines": 21
+        },
+        {
+          "file": "_legacy/src/views/portal/Services.tsx",
+          "bytes": 13342,
+          "lines": 244
+        },
+        {
+          "file": "_legacy/src/views/portal/Technologies.tsx",
+          "bytes": 10542,
+          "lines": 189
+        },
+        {
+          "file": "_legacy/src/views/portal/Testimonials.tsx",
+          "bytes": 22357,
+          "lines": 421
+        },
+        {
+          "file": "_legacy/src/views/portfolio/Portfolio.tsx",
+          "bytes": 16086,
+          "lines": 282
+        },
+        {
+          "file": "_legacy/src/views/services/Services.tsx",
+          "bytes": 26013,
+          "lines": 431
+        },
+        {
+          "file": "_legacy/src/views/thirukural/Thirukural.tsx",
+          "bytes": 15297,
+          "lines": 285
+        }
+      ],
+      "unresolvedRelativeImports": [
+        {
+          "file": "_legacy/src/api/api.ts",
+          "specifier": "../config/envConfig"
+        },
+        {
+          "file": "_legacy/src/app/openline/page.tsx",
+          "specifier": "../../components/seo/JsonLd"
+        },
+        {
+          "file": "_legacy/src/app/openline/page.tsx",
+          "specifier": "../../lib/seo"
+        },
+        {
+          "file": "_legacy/src/app/ourworld/page.tsx",
+          "specifier": "../../components/seo/JsonLd"
+        },
+        {
+          "file": "_legacy/src/app/ourworld/page.tsx",
+          "specifier": "../../lib/seo"
+        },
+        {
+          "file": "_legacy/src/app/portfolio/page.tsx",
+          "specifier": "../../components/seo/JsonLd"
+        },
+        {
+          "file": "_legacy/src/app/portfolio/page.tsx",
+          "specifier": "../../lib/seo"
+        },
+        {
+          "file": "_legacy/src/app/services/page.tsx",
+          "specifier": "../../components/seo/JsonLd"
+        },
+        {
+          "file": "_legacy/src/app/services/page.tsx",
+          "specifier": "../../lib/seo"
+        },
+        {
+          "file": "_legacy/src/components/foot/Foot.tsx",
+          "specifier": "../../config/envConfig"
+        },
+        {
+          "file": "_legacy/src/components/layout/Userlayout.tsx",
+          "specifier": "../../config/envConfig"
+        },
+        {
+          "file": "_legacy/src/components/nav/Nav.tsx",
+          "specifier": "../../config/envConfig"
+        },
+        {
+          "file": "_legacy/src/views/openline/Openline.tsx",
+          "specifier": "../../config/envConfig"
+        }
+      ],
+      "syntaxErrors": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "files": [
+        {
+          "file": "eslint.config.mjs",
+          "bytes": 1321,
+          "lines": 34
+        },
+        {
+          "file": "Meca-Server/eslint.config.mjs",
+          "bytes": 1336,
+          "lines": 34
+        },
+        {
+          "file": "Meca-Server/src/admins/admins.controller.ts",
+          "bytes": 1963,
+          "lines": 49
+        },
+        {
+          "file": "Meca-Server/src/admins/admins.module.ts",
+          "bytes": 457,
+          "lines": 14
+        },
+        {
+          "file": "Meca-Server/src/admins/admins.service.ts",
+          "bytes": 5364,
+          "lines": 125
+        },
+        {
+          "file": "Meca-Server/src/admins/dto/admin.dto.ts",
+          "bytes": 1028,
+          "lines": 37
+        },
+        {
+          "file": "Meca-Server/src/admins/entities/admin.entity.ts",
+          "bytes": 685,
+          "lines": 31
+        },
+        {
+          "file": "Meca-Server/src/app.module.ts",
+          "bytes": 4253,
+          "lines": 96
+        },
+        {
+          "file": "Meca-Server/src/app.setup.ts",
+          "bytes": 5318,
+          "lines": 108
+        },
+        {
+          "file": "Meca-Server/src/auth/auth.controller.ts",
+          "bytes": 3072,
+          "lines": 88
+        },
+        {
+          "file": "Meca-Server/src/auth/auth.module.ts",
+          "bytes": 1080,
+          "lines": 27
+        },
+        {
+          "file": "Meca-Server/src/auth/auth.service.ts",
+          "bytes": 4821,
+          "lines": 108
+        },
+        {
+          "file": "Meca-Server/src/auth/dto/auth.dto.ts",
+          "bytes": 1196,
+          "lines": 42
+        },
+        {
+          "file": "Meca-Server/src/auth/entities/password-reset.entity.ts",
+          "bytes": 973,
+          "lines": 30
+        },
+        {
+          "file": "Meca-Server/src/auth/reset-password-page.controller.ts",
+          "bytes": 2964,
+          "lines": 77
+        },
+        {
+          "file": "Meca-Server/src/banners/banners.controller.ts",
+          "bytes": 1429,
+          "lines": 41
+        },
+        {
+          "file": "Meca-Server/src/banners/banners.module.ts",
+          "bytes": 423,
+          "lines": 13
+        },
+        {
+          "file": "Meca-Server/src/banners/banners.service.ts",
+          "bytes": 2287,
+          "lines": 50
+        },
+        {
+          "file": "Meca-Server/src/banners/dto/banner.dto.spec.ts",
+          "bytes": 1958,
+          "lines": 45
+        },
+        {
+          "file": "Meca-Server/src/banners/dto/banner.dto.ts",
+          "bytes": 1945,
+          "lines": 78
+        },
+        {
+          "file": "Meca-Server/src/banners/entities/banner.entity.ts",
+          "bytes": 1235,
+          "lines": 42
+        },
+        {
+          "file": "Meca-Server/src/blogs/blogs.controller.ts",
+          "bytes": 1461,
+          "lines": 42
+        },
+        {
+          "file": "Meca-Server/src/blogs/blogs.module.ts",
+          "bytes": 403,
+          "lines": 13
+        },
+        {
+          "file": "Meca-Server/src/blogs/blogs.service.ts",
+          "bytes": 1722,
+          "lines": 47
+        },
+        {
+          "file": "Meca-Server/src/blogs/dto/blog.dto.ts",
+          "bytes": 1153,
+          "lines": 41
+        },
+        {
+          "file": "Meca-Server/src/blogs/entities/blog.entity.ts",
+          "bytes": 667,
+          "lines": 29
+        },
+        {
+          "file": "Meca-Server/src/clients/clients.controller.ts",
+          "bytes": 1636,
+          "lines": 46
+        },
+        {
+          "file": "Meca-Server/src/clients/clients.module.ts",
+          "bytes": 453,
+          "lines": 14
+        },
+        {
+          "file": "Meca-Server/src/clients/clients.service.ts",
+          "bytes": 2363,
+          "lines": 52
+        },
+        {
+          "file": "Meca-Server/src/clients/dto/client.dto.ts",
+          "bytes": 1717,
+          "lines": 77
+        },
+        {
+          "file": "Meca-Server/src/clients/entities/client.entity.ts",
+          "bytes": 842,
+          "lines": 33
+        },
+        {
+          "file": "Meca-Server/src/common/api-response.ts",
+          "bytes": 346,
+          "lines": 10
+        },
+        {
+          "file": "Meca-Server/src/common/app-urls.ts",
+          "bytes": 1354,
+          "lines": 38
+        },
+        {
+          "file": "Meca-Server/src/common/base.entity.ts",
+          "bytes": 321,
+          "lines": 13
+        },
+        {
+          "file": "Meca-Server/src/common/common.module.ts",
+          "bytes": 257,
+          "lines": 8
+        },
+        {
+          "file": "Meca-Server/src/common/decorators/auth.decorators.ts",
+          "bytes": 810,
+          "lines": 18
+        },
+        {
+          "file": "Meca-Server/src/common/dto/delete-many.dto.ts",
+          "bytes": 229,
+          "lines": 9
+        },
+        {
+          "file": "Meca-Server/src/common/filters/api-exception.filter.ts",
+          "bytes": 2937,
+          "lines": 65
+        },
+        {
+          "file": "Meca-Server/src/common/guards/jwt-auth.guard.ts",
+          "bytes": 2742,
+          "lines": 69
+        },
+        {
+          "file": "Meca-Server/src/common/guards/roles.guard.spec.ts",
+          "bytes": 1327,
+          "lines": 32
+        },
+        {
+          "file": "Meca-Server/src/common/guards/roles.guard.ts",
+          "bytes": 1014,
+          "lines": 21
+        },
+        {
+          "file": "Meca-Server/src/common/guards/site-throttler.guard.spec.ts",
+          "bytes": 1487,
+          "lines": 34
+        },
+        {
+          "file": "Meca-Server/src/common/guards/site-throttler.guard.ts",
+          "bytes": 1498,
+          "lines": 33
+        },
+        {
+          "file": "Meca-Server/src/common/interceptors/response.interceptor.ts",
+          "bytes": 626,
+          "lines": 14
+        },
+        {
+          "file": "Meca-Server/src/common/interceptors/site-revalidate.interceptor.spec.ts",
+          "bytes": 2614,
+          "lines": 66
+        },
+        {
+          "file": "Meca-Server/src/common/interceptors/site-revalidate.interceptor.ts",
+          "bytes": 3006,
+          "lines": 69
+        },
+        {
+          "file": "Meca-Server/src/common/pagination.spec.ts",
+          "bytes": 1339,
+          "lines": 33
+        },
+        {
+          "file": "Meca-Server/src/common/pagination.ts",
+          "bytes": 2378,
+          "lines": 74
+        },
+        {
+          "file": "Meca-Server/src/common/passwords.ts",
+          "bytes": 354,
+          "lines": 9
+        },
+        {
+          "file": "Meca-Server/src/common/transforms.ts",
+          "bytes": 863,
+          "lines": 17
+        },
+        {
+          "file": "Meca-Server/src/config/environment.spec.ts",
+          "bytes": 1269,
+          "lines": 26
+        },
+        {
+          "file": "Meca-Server/src/config/environment.ts",
+          "bytes": 1956,
+          "lines": 55
+        },
+        {
+          "file": "Meca-Server/src/dashboard/dashboard.controller.ts",
+          "bytes": 473,
+          "lines": 16
+        },
+        {
+          "file": "Meca-Server/src/dashboard/dashboard.module.ts",
+          "bytes": 277,
+          "lines": 7
+        },
+        {
+          "file": "Meca-Server/src/dashboard/dashboard.service.ts",
+          "bytes": 2217,
+          "lines": 45
+        },
+        {
+          "file": "Meca-Server/src/database/create-database.ts",
+          "bytes": 1771,
+          "lines": 48
+        },
+        {
+          "file": "Meca-Server/src/database/data-source.ts",
+          "bytes": 723,
+          "lines": 20
+        },
+        {
+          "file": "Meca-Server/src/database/entities.spec.ts",
+          "bytes": 845,
+          "lines": 32
+        },
+        {
+          "file": "Meca-Server/src/database/entities.ts",
+          "bytes": 1491,
+          "lines": 39
+        },
+        {
+          "file": "Meca-Server/src/database/migrations/1700000000000-InitialSchema.ts",
+          "bytes": 6231,
+          "lines": 67
+        },
+        {
+          "file": "Meca-Server/src/database/migrations/1792900000000-LookupIndexes.ts",
+          "bytes": 1358,
+          "lines": 31
+        },
+        {
+          "file": "Meca-Server/src/database/migrations/1793000000000-SitePreviews.ts",
+          "bytes": 1790,
+          "lines": 40
+        },
+        {
+          "file": "Meca-Server/src/database/migrations/1793100000000-SiteSettings.ts",
+          "bytes": 656,
+          "lines": 21
+        },
+        {
+          "file": "Meca-Server/src/database/migrations/1793200000000-Thirukkural.ts",
+          "bytes": 3741,
+          "lines": 99
+        },
+        {
+          "file": "Meca-Server/src/database/migrations/1793300000000-BannerDetails.ts",
+          "bytes": 1054,
+          "lines": 21
+        },
+        {
+          "file": "Meca-Server/src/database/migrations/1793400000000-TeamMembers.ts",
+          "bytes": 1098,
+          "lines": 30
+        },
+        {
+          "file": "Meca-Server/src/database/postgres-connection.ts",
+          "bytes": 1330,
+          "lines": 28
+        },
+        {
+          "file": "Meca-Server/src/database/seeds/run-seed.ts",
+          "bytes": 1032,
+          "lines": 28
+        },
+        {
+          "file": "Meca-Server/src/database/seeds/superadmin.seed.spec.ts",
+          "bytes": 2738,
+          "lines": 59
+        },
+        {
+          "file": "Meca-Server/src/database/seeds/superadmin.seed.ts",
+          "bytes": 2593,
+          "lines": 65
+        },
+        {
+          "file": "Meca-Server/src/enquiries/dto/enquiry.dto.ts",
+          "bytes": 1310,
+          "lines": 55
+        },
+        {
+          "file": "Meca-Server/src/enquiries/enquiries.controller.ts",
+          "bytes": 1646,
+          "lines": 43
+        },
+        {
+          "file": "Meca-Server/src/enquiries/enquiries.module.ts",
+          "bytes": 472,
+          "lines": 14
+        },
+        {
+          "file": "Meca-Server/src/enquiries/enquiries.service.ts",
+          "bytes": 3623,
+          "lines": 91
+        },
+        {
+          "file": "Meca-Server/src/enquiries/entities/enquiry.entity.ts",
+          "bytes": 614,
+          "lines": 29
+        },
+        {
+          "file": "Meca-Server/src/health/health.controller.ts",
+          "bytes": 1934,
+          "lines": 56
+        },
+        {
+          "file": "Meca-Server/src/invoices/dto/invoice.dto.ts",
+          "bytes": 2054,
+          "lines": 94
+        },
+        {
+          "file": "Meca-Server/src/invoices/entities/invoice.entity.ts",
+          "bytes": 2150,
+          "lines": 80
+        },
+        {
+          "file": "Meca-Server/src/invoices/invoice-totals.spec.ts",
+          "bytes": 626,
+          "lines": 18
+        },
+        {
+          "file": "Meca-Server/src/invoices/invoice-totals.ts",
+          "bytes": 805,
+          "lines": 18
+        },
+        {
+          "file": "Meca-Server/src/invoices/invoices.controller.ts",
+          "bytes": 1894,
+          "lines": 53
+        },
+        {
+          "file": "Meca-Server/src/invoices/invoices.module.ts",
+          "bytes": 433,
+          "lines": 13
+        },
+        {
+          "file": "Meca-Server/src/invoices/invoices.service.ts",
+          "bytes": 4052,
+          "lines": 105
+        },
+        {
+          "file": "Meca-Server/src/mail/mail-preview.controller.ts",
+          "bytes": 1803,
+          "lines": 43
+        },
+        {
+          "file": "Meca-Server/src/mail/mail-samples.ts",
+          "bytes": 2782,
+          "lines": 63
+        },
+        {
+          "file": "Meca-Server/src/mail/mail.module.ts",
+          "bytes": 307,
+          "lines": 8
+        },
+        {
+          "file": "Meca-Server/src/mail/mail.service.spec.ts",
+          "bytes": 2216,
+          "lines": 49
+        },
+        {
+          "file": "Meca-Server/src/mail/mail.service.ts",
+          "bytes": 4808,
+          "lines": 137
+        },
+        {
+          "file": "Meca-Server/src/main.ts",
+          "bytes": 947,
+          "lines": 23
+        },
+        {
+          "file": "Meca-Server/src/newsletters/dto/newsletter.dto.ts",
+          "bytes": 235,
+          "lines": 9
+        },
+        {
+          "file": "Meca-Server/src/newsletters/entities/newsletter.entity.ts",
+          "bytes": 348,
+          "lines": 15
+        },
+        {
+          "file": "Meca-Server/src/newsletters/newsletters.controller.ts",
+          "bytes": 1377,
+          "lines": 35
+        },
+        {
+          "file": "Meca-Server/src/newsletters/newsletters.module.ts",
+          "bytes": 587,
+          "lines": 15
+        },
+        {
+          "file": "Meca-Server/src/newsletters/newsletters.service.ts",
+          "bytes": 4304,
+          "lines": 107
+        },
+        {
+          "file": "Meca-Server/src/newsletters/unsubscribe-token.spec.ts",
+          "bytes": 863,
+          "lines": 19
+        },
+        {
+          "file": "Meca-Server/src/newsletters/unsubscribe-token.ts",
+          "bytes": 755,
+          "lines": 17
+        },
+        {
+          "file": "Meca-Server/src/newsletters/unsubscribe.controller.ts",
+          "bytes": 2130,
+          "lines": 50
+        },
+        {
+          "file": "Meca-Server/src/previews/dto/site-preview.dto.ts",
+          "bytes": 2807,
+          "lines": 121
+        },
+        {
+          "file": "Meca-Server/src/previews/entities/site-preview.entity.ts",
+          "bytes": 1760,
+          "lines": 61
+        },
+        {
+          "file": "Meca-Server/src/previews/previews.controller.ts",
+          "bytes": 3026,
+          "lines": 73
+        },
+        {
+          "file": "Meca-Server/src/previews/previews.module.ts",
+          "bytes": 477,
+          "lines": 14
+        },
+        {
+          "file": "Meca-Server/src/previews/previews.service.ts",
+          "bytes": 5203,
+          "lines": 117
+        },
+        {
+          "file": "Meca-Server/src/projects/dto/project.dto.ts",
+          "bytes": 1013,
+          "lines": 38
+        },
+        {
+          "file": "Meca-Server/src/projects/entities/project.entity.ts",
+          "bytes": 1196,
+          "lines": 41
+        },
+        {
+          "file": "Meca-Server/src/projects/projects.controller.ts",
+          "bytes": 1535,
+          "lines": 43
+        },
+        {
+          "file": "Meca-Server/src/projects/projects.module.ts",
+          "bytes": 563,
+          "lines": 15
+        },
+        {
+          "file": "Meca-Server/src/projects/projects.service.ts",
+          "bytes": 2754,
+          "lines": 64
+        },
+        {
+          "file": "Meca-Server/src/reviews/dto/review.dto.ts",
+          "bytes": 1469,
+          "lines": 51
+        },
+        {
+          "file": "Meca-Server/src/reviews/entities/review.entity.ts",
+          "bytes": 646,
+          "lines": 27
+        },
+        {
+          "file": "Meca-Server/src/reviews/reviews.controller.spec.ts",
+          "bytes": 1593,
+          "lines": 32
+        },
+        {
+          "file": "Meca-Server/src/reviews/reviews.controller.ts",
+          "bytes": 2147,
+          "lines": 49
+        },
+        {
+          "file": "Meca-Server/src/reviews/reviews.module.ts",
+          "bytes": 528,
+          "lines": 15
+        },
+        {
+          "file": "Meca-Server/src/reviews/reviews.service.ts",
+          "bytes": 1980,
+          "lines": 48
+        },
+        {
+          "file": "Meca-Server/src/settings/dto/contact-settings.dto.ts",
+          "bytes": 4068,
+          "lines": 153
+        },
+        {
+          "file": "Meca-Server/src/settings/entities/site-setting.entity.ts",
+          "bytes": 416,
+          "lines": 15
+        },
+        {
+          "file": "Meca-Server/src/settings/settings.controller.ts",
+          "bytes": 1127,
+          "lines": 28
+        },
+        {
+          "file": "Meca-Server/src/settings/settings.module.ts",
+          "bytes": 477,
+          "lines": 14
+        },
+        {
+          "file": "Meca-Server/src/settings/settings.service.spec.ts",
+          "bytes": 3589,
+          "lines": 89
+        },
+        {
+          "file": "Meca-Server/src/settings/settings.service.ts",
+          "bytes": 2574,
+          "lines": 58
+        },
+        {
+          "file": "Meca-Server/src/storage/file-type.spec.ts",
+          "bytes": 958,
+          "lines": 18
+        },
+        {
+          "file": "Meca-Server/src/storage/file-type.ts",
+          "bytes": 1072,
+          "lines": 16
+        },
+        {
+          "file": "Meca-Server/src/storage/storage.controller.ts",
+          "bytes": 2317,
+          "lines": 55
+        },
+        {
+          "file": "Meca-Server/src/storage/storage.module.ts",
+          "bytes": 1098,
+          "lines": 30
+        },
+        {
+          "file": "Meca-Server/src/storage/storage.service.ts",
+          "bytes": 4977,
+          "lines": 126
+        },
+        {
+          "file": "Meca-Server/src/team/dto/team-member.dto.spec.ts",
+          "bytes": 1790,
+          "lines": 40
+        },
+        {
+          "file": "Meca-Server/src/team/dto/team-member.dto.ts",
+          "bytes": 1410,
+          "lines": 55
+        },
+        {
+          "file": "Meca-Server/src/team/entities/team-member.entity.ts",
+          "bytes": 953,
+          "lines": 35
+        },
+        {
+          "file": "Meca-Server/src/team/team.controller.ts",
+          "bytes": 2042,
+          "lines": 50
+        },
+        {
+          "file": "Meca-Server/src/team/team.module.ts",
+          "bytes": 415,
+          "lines": 13
+        },
+        {
+          "file": "Meca-Server/src/team/team.service.ts",
+          "bytes": 1476,
+          "lines": 37
+        },
+        {
+          "file": "Meca-Server/src/thirukkural/daily-kural.spec.ts",
+          "bytes": 2442,
+          "lines": 57
+        },
+        {
+          "file": "Meca-Server/src/thirukkural/daily-kural.ts",
+          "bytes": 1012,
+          "lines": 25
+        },
+        {
+          "file": "Meca-Server/src/thirukkural/dto/thirukkural.dto.ts",
+          "bytes": 1349,
+          "lines": 45
+        },
+        {
+          "file": "Meca-Server/src/thirukkural/entities/thirukkural-chapter.entity.ts",
+          "bytes": 1688,
+          "lines": 60
+        },
+        {
+          "file": "Meca-Server/src/thirukkural/entities/thirukkural.entity.ts",
+          "bytes": 1994,
+          "lines": 65
+        },
+        {
+          "file": "Meca-Server/src/thirukkural/thirukkural.controller.ts",
+          "bytes": 2447,
+          "lines": 57
+        },
+        {
+          "file": "Meca-Server/src/thirukkural/thirukkural.data.ts",
+          "bytes": 812,
+          "lines": 20
+        },
+        {
+          "file": "Meca-Server/src/thirukkural/thirukkural.module.ts",
+          "bytes": 563,
+          "lines": 14
+        },
+        {
+          "file": "Meca-Server/src/thirukkural/thirukkural.service.ts",
+          "bytes": 5782,
+          "lines": 137
+        },
+        {
+          "file": "Meca-Server/src/vouchers/dto/voucher.dto.ts",
+          "bytes": 579,
+          "lines": 27
+        },
+        {
+          "file": "Meca-Server/src/vouchers/entities/voucher.entity.ts",
+          "bytes": 469,
+          "lines": 19
+        },
+        {
+          "file": "Meca-Server/src/vouchers/vouchers.controller.ts",
+          "bytes": 1444,
+          "lines": 39
+        },
+        {
+          "file": "Meca-Server/src/vouchers/vouchers.module.ts",
+          "bytes": 524,
+          "lines": 14
+        },
+        {
+          "file": "Meca-Server/src/vouchers/vouchers.service.ts",
+          "bytes": 2499,
+          "lines": 63
+        },
+        {
+          "file": "Meca-Server/src/works/dto/work.dto.ts",
+          "bytes": 1148,
+          "lines": 37
+        },
+        {
+          "file": "Meca-Server/src/works/entities/work.entity.ts",
+          "bytes": 910,
+          "lines": 32
+        },
+        {
+          "file": "Meca-Server/src/works/works.controller.ts",
+          "bytes": 1400,
+          "lines": 41
+        },
+        {
+          "file": "Meca-Server/src/works/works.module.ts",
+          "bytes": 476,
+          "lines": 14
+        },
+        {
+          "file": "Meca-Server/src/works/works.service.ts",
+          "bytes": 2184,
+          "lines": 58
+        },
+        {
+          "file": "Meca-Server/test/app.e2e-spec.ts",
+          "bytes": 9046,
+          "lines": 200
+        },
+        {
+          "file": "Meca-Server/views/emails/adminDeleted.ejs",
+          "bytes": 1082,
+          "lines": 12
+        },
+        {
+          "file": "Meca-Server/views/emails/enquiry.ejs",
+          "bytes": 1276,
+          "lines": 17
+        },
+        {
+          "file": "Meca-Server/views/emails/enquiryUser.ejs",
+          "bytes": 1279,
+          "lines": 10
+        },
+        {
+          "file": "Meca-Server/views/emails/invoice.ejs",
+          "bytes": 3235,
+          "lines": 43
+        },
+        {
+          "file": "Meca-Server/views/emails/newAdmin.ejs",
+          "bytes": 1199,
+          "lines": 13
+        },
+        {
+          "file": "Meca-Server/views/emails/newsletter.ejs",
+          "bytes": 1551,
+          "lines": 23
+        },
+        {
+          "file": "Meca-Server/views/emails/partials/button.ejs",
+          "bytes": 898,
+          "lines": 11
+        },
+        {
+          "file": "Meca-Server/views/emails/partials/details.ejs",
+          "bytes": 785,
+          "lines": 10
+        },
+        {
+          "file": "Meca-Server/views/emails/partials/footer.ejs",
+          "bytes": 1267,
+          "lines": 23
+        },
+        {
+          "file": "Meca-Server/views/emails/partials/header.ejs",
+          "bytes": 2022,
+          "lines": 32
+        },
+        {
+          "file": "Meca-Server/views/emails/partials/notice.ejs",
+          "bytes": 699,
+          "lines": 11
+        },
+        {
+          "file": "Meca-Server/views/emails/passwordChanged.ejs",
+          "bytes": 1060,
+          "lines": 9
+        },
+        {
+          "file": "Meca-Server/views/emails/passwordReset.ejs",
+          "bytes": 1064,
+          "lines": 9
+        },
+        {
+          "file": "Meca-Server/views/emails/passwordSuccess.ejs",
+          "bytes": 917,
+          "lines": 8
+        },
+        {
+          "file": "Meca-Server/views/emails/passwordUpdated.ejs",
+          "bytes": 1056,
+          "lines": 12
+        },
+        {
+          "file": "Meca-Server/views/emails/voucher.ejs",
+          "bytes": 934,
+          "lines": 11
+        },
+        {
+          "file": "Meca-Server/views/pages/home.ejs",
+          "bytes": 941,
+          "lines": 16
+        },
+        {
+          "file": "Meca-Server/views/pages/message.ejs",
+          "bytes": 510,
+          "lines": 9
+        },
+        {
+          "file": "Meca-Server/views/pages/partials/bottom.ejs",
+          "bytes": 183,
+          "lines": 6
+        },
+        {
+          "file": "Meca-Server/views/pages/partials/top.ejs",
+          "bytes": 4803,
+          "lines": 72
+        },
+        {
+          "file": "Meca-Server/views/pages/reset-password.ejs",
+          "bytes": 960,
+          "lines": 15
+        },
+        {
+          "file": "Meca-Server/views/pages/unsubscribe.ejs",
+          "bytes": 617,
+          "lines": 11
+        },
+        {
+          "file": "src/admins/admins.controller.ts",
+          "bytes": 1963,
+          "lines": 49
+        },
+        {
+          "file": "src/admins/admins.module.ts",
+          "bytes": 457,
+          "lines": 14
+        },
+        {
+          "file": "src/admins/admins.service.ts",
+          "bytes": 5308,
+          "lines": 125
+        },
+        {
+          "file": "src/admins/credential-notifications.spec.ts",
+          "bytes": 2496,
+          "lines": 35
+        },
+        {
+          "file": "src/admins/dto/admin.dto.ts",
+          "bytes": 1094,
+          "lines": 38
+        },
+        {
+          "file": "src/admins/entities/admin.entity.ts",
+          "bytes": 685,
+          "lines": 31
+        },
+        {
+          "file": "src/app.module.ts",
+          "bytes": 4245,
+          "lines": 121
+        },
+        {
+          "file": "src/app.setup.ts",
+          "bytes": 5365,
+          "lines": 108
+        },
+        {
+          "file": "src/auth/auth-security.spec.ts",
+          "bytes": 4935,
+          "lines": 76
+        },
+        {
+          "file": "src/auth/auth.controller.ts",
+          "bytes": 3311,
+          "lines": 92
+        },
+        {
+          "file": "src/auth/auth.module.ts",
+          "bytes": 1080,
+          "lines": 27
+        },
+        {
+          "file": "src/auth/auth.service.ts",
+          "bytes": 5548,
+          "lines": 116
+        },
+        {
+          "file": "src/auth/dto/auth.dto.ts",
+          "bytes": 1345,
+          "lines": 44
+        },
+        {
+          "file": "src/auth/entities/password-reset.entity.ts",
+          "bytes": 973,
+          "lines": 30
+        },
+        {
+          "file": "src/auth/reset-password-page.controller.ts",
+          "bytes": 2964,
+          "lines": 77
+        },
+        {
+          "file": "src/banners/banners.controller.ts",
+          "bytes": 1516,
+          "lines": 42
+        },
+        {
+          "file": "src/banners/banners.module.ts",
+          "bytes": 423,
+          "lines": 13
+        },
+        {
+          "file": "src/banners/banners.service.ts",
+          "bytes": 2346,
+          "lines": 51
+        },
+        {
+          "file": "src/banners/dto/banner.dto.spec.ts",
+          "bytes": 1958,
+          "lines": 45
+        },
+        {
+          "file": "src/banners/dto/banner.dto.ts",
+          "bytes": 1945,
+          "lines": 78
+        },
+        {
+          "file": "src/banners/entities/banner.entity.ts",
+          "bytes": 1235,
+          "lines": 42
+        },
+        {
+          "file": "src/blogs/blogs.controller.ts",
+          "bytes": 1461,
+          "lines": 42
+        },
+        {
+          "file": "src/blogs/blogs.module.ts",
+          "bytes": 403,
+          "lines": 13
+        },
+        {
+          "file": "src/blogs/blogs.service.ts",
+          "bytes": 1722,
+          "lines": 47
+        },
+        {
+          "file": "src/blogs/dto/blog.dto.ts",
+          "bytes": 1153,
+          "lines": 41
+        },
+        {
+          "file": "src/blogs/entities/blog.entity.ts",
+          "bytes": 667,
+          "lines": 29
+        },
+        {
+          "file": "src/clients/clients.controller.ts",
+          "bytes": 1636,
+          "lines": 46
+        },
+        {
+          "file": "src/clients/clients.module.ts",
+          "bytes": 453,
+          "lines": 14
+        },
+        {
+          "file": "src/clients/clients.service.ts",
+          "bytes": 2363,
+          "lines": 52
+        },
+        {
+          "file": "src/clients/dto/client.dto.ts",
+          "bytes": 1717,
+          "lines": 77
+        },
+        {
+          "file": "src/clients/entities/client.entity.ts",
+          "bytes": 842,
+          "lines": 33
+        },
+        {
+          "file": "src/common/api-response.ts",
+          "bytes": 346,
+          "lines": 10
+        },
+        {
+          "file": "src/common/app-urls.ts",
+          "bytes": 1354,
+          "lines": 38
+        },
+        {
+          "file": "src/common/base.entity.ts",
+          "bytes": 321,
+          "lines": 13
+        },
+        {
+          "file": "src/common/common.module.ts",
+          "bytes": 257,
+          "lines": 8
+        },
+        {
+          "file": "src/common/content-slug.ts",
+          "bytes": 294,
+          "lines": 5
+        },
+        {
+          "file": "src/common/decorators/auth.decorators.ts",
+          "bytes": 810,
+          "lines": 18
+        },
+        {
+          "file": "src/common/dto/delete-many.dto.ts",
+          "bytes": 229,
+          "lines": 9
+        },
+        {
+          "file": "src/common/filters/api-exception.filter.spec.ts",
+          "bytes": 4967,
+          "lines": 113
+        },
+        {
+          "file": "src/common/filters/api-exception.filter.ts",
+          "bytes": 4908,
+          "lines": 98
+        },
+        {
+          "file": "src/common/guards/jwt-auth.guard.ts",
+          "bytes": 3075,
+          "lines": 76
+        },
+        {
+          "file": "src/common/guards/roles.guard.spec.ts",
+          "bytes": 1327,
+          "lines": 32
+        },
+        {
+          "file": "src/common/guards/roles.guard.ts",
+          "bytes": 1014,
+          "lines": 21
+        },
+        {
+          "file": "src/common/guards/site-throttler.guard.spec.ts",
+          "bytes": 1487,
+          "lines": 34
+        },
+        {
+          "file": "src/common/guards/site-throttler.guard.ts",
+          "bytes": 1498,
+          "lines": 33
+        },
+        {
+          "file": "src/common/interceptors/response.interceptor.ts",
+          "bytes": 626,
+          "lines": 14
+        },
+        {
+          "file": "src/common/interceptors/site-revalidate.interceptor.spec.ts",
+          "bytes": 2614,
+          "lines": 66
+        },
+        {
+          "file": "src/common/interceptors/site-revalidate.interceptor.ts",
+          "bytes": 3111,
+          "lines": 70
+        },
+        {
+          "file": "src/common/pagination.spec.ts",
+          "bytes": 1339,
+          "lines": 33
+        },
+        {
+          "file": "src/common/pagination.ts",
+          "bytes": 2378,
+          "lines": 74
+        },
+        {
+          "file": "src/common/passwords.ts",
+          "bytes": 635,
+          "lines": 13
+        },
+        {
+          "file": "src/common/transforms.ts",
+          "bytes": 898,
+          "lines": 21
+        },
+        {
+          "file": "src/config/environment.spec.ts",
+          "bytes": 1269,
+          "lines": 26
+        },
+        {
+          "file": "src/config/environment.ts",
+          "bytes": 1956,
+          "lines": 55
+        },
+        {
+          "file": "src/dashboard/dashboard.controller.ts",
+          "bytes": 473,
+          "lines": 16
+        },
+        {
+          "file": "src/dashboard/dashboard.module.ts",
+          "bytes": 277,
+          "lines": 7
+        },
+        {
+          "file": "src/dashboard/dashboard.service.spec.ts",
+          "bytes": 1536,
+          "lines": 34
+        },
+        {
+          "file": "src/dashboard/dashboard.service.ts",
+          "bytes": 4181,
+          "lines": 106
+        },
+        {
+          "file": "src/database/create-database.ts",
+          "bytes": 1771,
+          "lines": 48
+        },
+        {
+          "file": "src/database/data-source.ts",
+          "bytes": 723,
+          "lines": 20
+        },
+        {
+          "file": "src/database/entities.spec.ts",
+          "bytes": 871,
+          "lines": 33
+        },
+        {
+          "file": "src/database/entities.ts",
+          "bytes": 1583,
+          "lines": 41
+        },
+        {
+          "file": "src/database/migrations/1700000000000-InitialSchema.ts",
+          "bytes": 6231,
+          "lines": 67
+        },
+        {
+          "file": "src/database/migrations/1792900000000-LookupIndexes.ts",
+          "bytes": 1358,
+          "lines": 31
+        },
+        {
+          "file": "src/database/migrations/1793000000000-SitePreviews.ts",
+          "bytes": 1790,
+          "lines": 40
+        },
+        {
+          "file": "src/database/migrations/1793100000000-SiteSettings.ts",
+          "bytes": 656,
+          "lines": 21
+        },
+        {
+          "file": "src/database/migrations/1793200000000-Thirukkural.ts",
+          "bytes": 3741,
+          "lines": 99
+        },
+        {
+          "file": "src/database/migrations/1793300000000-BannerDetails.ts",
+          "bytes": 1054,
+          "lines": 21
+        },
+        {
+          "file": "src/database/migrations/1793400000000-TeamMembers.ts",
+          "bytes": 1098,
+          "lines": 30
+        },
+        {
+          "file": "src/database/migrations/1793500000000-ProjectMedia.ts",
+          "bytes": 591,
+          "lines": 20
+        },
+        {
+          "file": "src/database/migrations/1795840000000-EnquiryMessageLength.ts",
+          "bytes": 797,
+          "lines": 14
+        },
+        {
+          "file": "src/database/postgres-connection.spec.ts",
+          "bytes": 954,
+          "lines": 9
+        },
+        {
+          "file": "src/database/postgres-connection.ts",
+          "bytes": 1911,
+          "lines": 39
+        },
+        {
+          "file": "src/database/seeds/run-seed.ts",
+          "bytes": 1032,
+          "lines": 28
+        },
+        {
+          "file": "src/database/seeds/superadmin.seed.spec.ts",
+          "bytes": 2738,
+          "lines": 59
+        },
+        {
+          "file": "src/database/seeds/superadmin.seed.ts",
+          "bytes": 2593,
+          "lines": 65
+        },
+        {
+          "file": "src/enquiries/dto/enquiry.dto.ts",
+          "bytes": 1256,
+          "lines": 55
+        },
+        {
+          "file": "src/enquiries/enquiries.controller.ts",
+          "bytes": 1646,
+          "lines": 43
+        },
+        {
+          "file": "src/enquiries/enquiries.module.ts",
+          "bytes": 472,
+          "lines": 14
+        },
+        {
+          "file": "src/enquiries/enquiries.service.ts",
+          "bytes": 3623,
+          "lines": 91
+        },
+        {
+          "file": "src/enquiries/entities/enquiry.entity.ts",
+          "bytes": 614,
+          "lines": 29
+        },
+        {
+          "file": "src/health/health.controller.ts",
+          "bytes": 1934,
+          "lines": 56
+        },
+        {
+          "file": "src/invoices/dto/invoice.dto.ts",
+          "bytes": 2054,
+          "lines": 94
+        },
+        {
+          "file": "src/invoices/entities/invoice.entity.ts",
+          "bytes": 2150,
+          "lines": 80
+        },
+        {
+          "file": "src/invoices/invoice-totals.spec.ts",
+          "bytes": 626,
+          "lines": 18
+        },
+        {
+          "file": "src/invoices/invoice-totals.ts",
+          "bytes": 805,
+          "lines": 18
+        },
+        {
+          "file": "src/invoices/invoices.controller.ts",
+          "bytes": 1894,
+          "lines": 53
+        },
+        {
+          "file": "src/invoices/invoices.module.ts",
+          "bytes": 433,
+          "lines": 13
+        },
+        {
+          "file": "src/invoices/invoices.service.ts",
+          "bytes": 4052,
+          "lines": 105
+        },
+        {
+          "file": "src/mail/mail-preview.controller.ts",
+          "bytes": 1803,
+          "lines": 43
+        },
+        {
+          "file": "src/mail/mail-samples.ts",
+          "bytes": 2782,
+          "lines": 63
+        },
+        {
+          "file": "src/mail/mail.module.ts",
+          "bytes": 307,
+          "lines": 8
+        },
+        {
+          "file": "src/mail/mail.service.spec.ts",
+          "bytes": 2216,
+          "lines": 49
+        },
+        {
+          "file": "src/mail/mail.service.ts",
+          "bytes": 4808,
+          "lines": 137
+        },
+        {
+          "file": "src/main.ts",
+          "bytes": 947,
+          "lines": 23
+        },
+        {
+          "file": "src/newsletters/dto/newsletter.dto.ts",
+          "bytes": 235,
+          "lines": 9
+        },
+        {
+          "file": "src/newsletters/entities/newsletter.entity.ts",
+          "bytes": 348,
+          "lines": 15
+        },
+        {
+          "file": "src/newsletters/newsletters.controller.ts",
+          "bytes": 1377,
+          "lines": 35
+        },
+        {
+          "file": "src/newsletters/newsletters.module.ts",
+          "bytes": 587,
+          "lines": 15
+        },
+        {
+          "file": "src/newsletters/newsletters.service.ts",
+          "bytes": 4304,
+          "lines": 107
+        },
+        {
+          "file": "src/newsletters/unsubscribe-token.spec.ts",
+          "bytes": 863,
+          "lines": 19
+        },
+        {
+          "file": "src/newsletters/unsubscribe-token.ts",
+          "bytes": 755,
+          "lines": 17
+        },
+        {
+          "file": "src/newsletters/unsubscribe.controller.ts",
+          "bytes": 2130,
+          "lines": 50
+        },
+        {
+          "file": "src/previews/dto/site-preview.dto.ts",
+          "bytes": 2807,
+          "lines": 121
+        },
+        {
+          "file": "src/previews/entities/site-preview.entity.ts",
+          "bytes": 1760,
+          "lines": 61
+        },
+        {
+          "file": "src/previews/previews.controller.ts",
+          "bytes": 3026,
+          "lines": 73
+        },
+        {
+          "file": "src/previews/previews.module.ts",
+          "bytes": 477,
+          "lines": 14
+        },
+        {
+          "file": "src/previews/previews.routes.spec.ts",
+          "bytes": 3787,
+          "lines": 81
+        },
+        {
+          "file": "src/previews/previews.service.ts",
+          "bytes": 5203,
+          "lines": 117
+        },
+        {
+          "file": "src/projects/dto/project-media.dto.ts",
+          "bytes": 905,
+          "lines": 40
+        },
+        {
+          "file": "src/projects/dto/project.dto.ts",
+          "bytes": 1013,
+          "lines": 38
+        },
+        {
+          "file": "src/projects/entities/project-media.entity.ts",
+          "bytes": 573,
+          "lines": 21
+        },
+        {
+          "file": "src/projects/entities/project.entity.ts",
+          "bytes": 1196,
+          "lines": 41
+        },
+        {
+          "file": "src/projects/project-media.controller.ts",
+          "bytes": 3458,
+          "lines": 69
+        },
+        {
+          "file": "src/projects/project-upload.guard.ts",
+          "bytes": 2013,
+          "lines": 35
+        },
+        {
+          "file": "src/projects/projects.controller.ts",
+          "bytes": 1817,
+          "lines": 50
+        },
+        {
+          "file": "src/projects/projects.module.ts",
+          "bytes": 821,
+          "lines": 18
+        },
+        {
+          "file": "src/projects/projects.service.ts",
+          "bytes": 3804,
+          "lines": 79
+        },
+        {
+          "file": "src/projects/publication-query.spec.ts",
+          "bytes": 1356,
+          "lines": 25
+        },
+        {
+          "file": "src/projects/publication.spec.ts",
+          "bytes": 2287,
+          "lines": 32
+        },
+        {
+          "file": "src/reviews/dto/review.dto.ts",
+          "bytes": 1469,
+          "lines": 51
+        },
+        {
+          "file": "src/reviews/entities/review.entity.ts",
+          "bytes": 646,
+          "lines": 27
+        },
+        {
+          "file": "src/reviews/review-moderation.spec.ts",
+          "bytes": 1454,
+          "lines": 21
+        },
+        {
+          "file": "src/reviews/reviews.controller.spec.ts",
+          "bytes": 1593,
+          "lines": 32
+        },
+        {
+          "file": "src/reviews/reviews.controller.ts",
+          "bytes": 2141,
+          "lines": 49
+        },
+        {
+          "file": "src/reviews/reviews.module.ts",
+          "bytes": 528,
+          "lines": 15
+        },
+        {
+          "file": "src/reviews/reviews.service.ts",
+          "bytes": 1975,
+          "lines": 48
+        },
+        {
+          "file": "src/settings/dto/contact-settings.dto.ts",
+          "bytes": 5854,
+          "lines": 194
+        },
+        {
+          "file": "src/settings/dto/meca-board.dto.ts",
+          "bytes": 1595,
+          "lines": 43
+        },
+        {
+          "file": "src/settings/dto/tech-stack.dto.ts",
+          "bytes": 1211,
+          "lines": 36
+        },
+        {
+          "file": "src/settings/entities/site-setting.entity.ts",
+          "bytes": 416,
+          "lines": 15
+        },
+        {
+          "file": "src/settings/settings.controller.ts",
+          "bytes": 2273,
+          "lines": 62
+        },
+        {
+          "file": "src/settings/settings.module.ts",
+          "bytes": 477,
+          "lines": 14
+        },
+        {
+          "file": "src/settings/settings.service.spec.ts",
+          "bytes": 11396,
+          "lines": 268
+        },
+        {
+          "file": "src/settings/settings.service.ts",
+          "bytes": 6410,
+          "lines": 160
+        },
+        {
+          "file": "src/storage/file-type.spec.ts",
+          "bytes": 958,
+          "lines": 18
+        },
+        {
+          "file": "src/storage/file-type.ts",
+          "bytes": 1072,
+          "lines": 16
+        },
+        {
+          "file": "src/storage/project-file-type.spec.ts",
+          "bytes": 864,
+          "lines": 16
+        },
+        {
+          "file": "src/storage/project-file-type.ts",
+          "bytes": 1131,
+          "lines": 18
+        },
+        {
+          "file": "src/storage/storage-integrity.spec.ts",
+          "bytes": 1564,
+          "lines": 23
+        },
+        {
+          "file": "src/storage/storage.controller.ts",
+          "bytes": 2317,
+          "lines": 55
+        },
+        {
+          "file": "src/storage/storage.module.ts",
+          "bytes": 1098,
+          "lines": 30
+        },
+        {
+          "file": "src/storage/storage.service.ts",
+          "bytes": 5329,
+          "lines": 131
+        },
+        {
+          "file": "src/team/dto/team-member.dto.spec.ts",
+          "bytes": 1790,
+          "lines": 40
+        },
+        {
+          "file": "src/team/dto/team-member.dto.ts",
+          "bytes": 1410,
+          "lines": 55
+        },
+        {
+          "file": "src/team/entities/team-member.entity.ts",
+          "bytes": 953,
+          "lines": 35
+        },
+        {
+          "file": "src/team/team.controller.ts",
+          "bytes": 2304,
+          "lines": 56
+        },
+        {
+          "file": "src/team/team.module.ts",
+          "bytes": 415,
+          "lines": 13
+        },
+        {
+          "file": "src/team/team.routes.spec.ts",
+          "bytes": 7950,
+          "lines": 135
+        },
+        {
+          "file": "src/team/team.service.ts",
+          "bytes": 1476,
+          "lines": 37
+        },
+        {
+          "file": "src/thirukkural/daily-kural.spec.ts",
+          "bytes": 2442,
+          "lines": 57
+        },
+        {
+          "file": "src/thirukkural/daily-kural.ts",
+          "bytes": 1012,
+          "lines": 25
+        },
+        {
+          "file": "src/thirukkural/dto/thirukkural.dto.ts",
+          "bytes": 1349,
+          "lines": 45
+        },
+        {
+          "file": "src/thirukkural/entities/thirukkural-chapter.entity.ts",
+          "bytes": 1688,
+          "lines": 60
+        },
+        {
+          "file": "src/thirukkural/entities/thirukkural.entity.ts",
+          "bytes": 1994,
+          "lines": 65
+        },
+        {
+          "file": "src/thirukkural/thirukkural.controller.ts",
+          "bytes": 2447,
+          "lines": 57
+        },
+        {
+          "file": "src/thirukkural/thirukkural.data.ts",
+          "bytes": 812,
+          "lines": 20
+        },
+        {
+          "file": "src/thirukkural/thirukkural.module.ts",
+          "bytes": 563,
+          "lines": 14
+        },
+        {
+          "file": "src/thirukkural/thirukkural.service.ts",
+          "bytes": 5782,
+          "lines": 137
+        },
+        {
+          "file": "src/vouchers/dto/voucher.dto.ts",
+          "bytes": 579,
+          "lines": 27
+        },
+        {
+          "file": "src/vouchers/entities/voucher.entity.ts",
+          "bytes": 469,
+          "lines": 19
+        },
+        {
+          "file": "src/vouchers/vouchers.controller.ts",
+          "bytes": 1444,
+          "lines": 39
+        },
+        {
+          "file": "src/vouchers/vouchers.module.ts",
+          "bytes": 524,
+          "lines": 14
+        },
+        {
+          "file": "src/vouchers/vouchers.service.ts",
+          "bytes": 2499,
+          "lines": 63
+        },
+        {
+          "file": "src/works/dto/work.dto.ts",
+          "bytes": 1148,
+          "lines": 37
+        },
+        {
+          "file": "src/works/entities/work.entity.ts",
+          "bytes": 910,
+          "lines": 32
+        },
+        {
+          "file": "src/works/works.controller.ts",
+          "bytes": 1487,
+          "lines": 42
+        },
+        {
+          "file": "src/works/works.module.ts",
+          "bytes": 476,
+          "lines": 14
+        },
+        {
+          "file": "src/works/works.service.ts",
+          "bytes": 2449,
+          "lines": 61
+        },
+        {
+          "file": "test/app.e2e-spec.ts",
+          "bytes": 9046,
+          "lines": 200
+        },
+        {
+          "file": "views/emails/adminDeleted.ejs",
+          "bytes": 1082,
+          "lines": 12
+        },
+        {
+          "file": "views/emails/enquiry.ejs",
+          "bytes": 1276,
+          "lines": 17
+        },
+        {
+          "file": "views/emails/enquiryUser.ejs",
+          "bytes": 1279,
+          "lines": 10
+        },
+        {
+          "file": "views/emails/invoice.ejs",
+          "bytes": 3235,
+          "lines": 43
+        },
+        {
+          "file": "views/emails/newAdmin.ejs",
+          "bytes": 1093,
+          "lines": 9
+        },
+        {
+          "file": "views/emails/newsletter.ejs",
+          "bytes": 1551,
+          "lines": 23
+        },
+        {
+          "file": "views/emails/partials/button.ejs",
+          "bytes": 898,
+          "lines": 11
+        },
+        {
+          "file": "views/emails/partials/details.ejs",
+          "bytes": 785,
+          "lines": 10
+        },
+        {
+          "file": "views/emails/partials/footer.ejs",
+          "bytes": 1267,
+          "lines": 23
+        },
+        {
+          "file": "views/emails/partials/header.ejs",
+          "bytes": 2022,
+          "lines": 32
+        },
+        {
+          "file": "views/emails/partials/notice.ejs",
+          "bytes": 699,
+          "lines": 11
+        },
+        {
+          "file": "views/emails/passwordChanged.ejs",
+          "bytes": 1060,
+          "lines": 9
+        },
+        {
+          "file": "views/emails/passwordReset.ejs",
+          "bytes": 1064,
+          "lines": 9
+        },
+        {
+          "file": "views/emails/passwordSuccess.ejs",
+          "bytes": 917,
+          "lines": 8
+        },
+        {
+          "file": "views/emails/passwordUpdated.ejs",
+          "bytes": 942,
+          "lines": 8
+        },
+        {
+          "file": "views/emails/voucher.ejs",
+          "bytes": 934,
+          "lines": 11
+        },
+        {
+          "file": "views/pages/home.ejs",
+          "bytes": 941,
+          "lines": 16
+        },
+        {
+          "file": "views/pages/message.ejs",
+          "bytes": 510,
+          "lines": 9
+        },
+        {
+          "file": "views/pages/partials/bottom.ejs",
+          "bytes": 183,
+          "lines": 6
+        },
+        {
+          "file": "views/pages/partials/top.ejs",
+          "bytes": 4803,
+          "lines": 72
+        },
+        {
+          "file": "views/pages/reset-password.ejs",
+          "bytes": 960,
+          "lines": 15
+        },
+        {
+          "file": "views/pages/unsubscribe.ejs",
+          "bytes": 617,
+          "lines": 11
+        }
+      ],
+      "unresolvedRelativeImports": [],
+      "syntaxErrors": []
+    }
+  ],
+  "endpoints": [
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/admins/admins.controller.ts",
+      "line": 20,
+      "method": "POST",
+      "path": "/admin/add_admin",
+      "public": false,
+      "roles": [
+        "AdminRole.SUPERADMIN"
+      ]
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/admins/admins.controller.ts",
+      "line": 26,
+      "method": "GET",
+      "path": "/admin/get_all_admins",
+      "public": false,
+      "roles": [
+        "AdminRole.SUPERADMIN"
+      ]
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/admins/admins.controller.ts",
+      "line": 32,
+      "method": "GET",
+      "path": "/admin/get_admin/:id",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/admins/admins.controller.ts",
+      "line": 37,
+      "method": "PUT",
+      "path": "/admin/update_admin/:id",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/admins/admins.controller.ts",
+      "line": 42,
+      "method": "DELETE",
+      "path": "/admin/delete_admin/:id",
+      "public": false,
+      "roles": [
+        "AdminRole.SUPERADMIN"
+      ]
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/auth/auth.controller.ts",
+      "line": 23,
+      "method": "POST",
+      "path": "/auth/login",
+      "public": true,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/auth/auth.controller.ts",
+      "line": 33,
+      "method": "GET",
+      "path": "/auth/check_login",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/auth/auth.controller.ts",
+      "line": 38,
+      "method": "POST",
+      "path": "/auth/change_password",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/auth/auth.controller.ts",
+      "line": 45,
+      "method": "POST",
+      "path": "/auth/logout",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/auth/auth.controller.ts",
+      "line": 52,
+      "method": "POST",
+      "path": "/auth/forgot_password",
+      "public": true,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/auth/auth.controller.ts",
+      "line": 61,
+      "method": "POST",
+      "path": "/auth/verifyresettoken",
+      "public": true,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/auth/auth.controller.ts",
+      "line": 69,
+      "method": "POST",
+      "path": "/auth/reset_password",
+      "public": true,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/auth/reset-password-page.controller.ts",
+      "line": 23,
+      "method": "GET",
+      "path": "/auth/reset-password/:token",
+      "public": true,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/auth/reset-password-page.controller.ts",
+      "line": 29,
+      "method": "POST",
+      "path": "/auth/reset-password/:token",
+      "public": true,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/banners/banners.controller.ts",
+      "line": 14,
+      "method": "POST",
+      "path": "/banner/add",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/banners/banners.controller.ts",
+      "line": 19,
+      "method": "GET",
+      "path": "/banner/get",
+      "public": true,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/banners/banners.controller.ts",
+      "line": 25,
+      "method": "GET",
+      "path": "/banner/get/:id",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/banners/banners.controller.ts",
+      "line": 30,
+      "method": "PUT",
+      "path": "/banner/edit/:id",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/banners/banners.controller.ts",
+      "line": 35,
+      "method": "DELETE",
+      "path": "/banner/delete/:id",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/blogs/blogs.controller.ts",
+      "line": 14,
+      "method": "POST",
+      "path": "/blogs/add",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/blogs/blogs.controller.ts",
+      "line": 19,
+      "method": "GET",
+      "path": "/blogs/all",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/blogs/blogs.controller.ts",
+      "line": 25,
+      "method": "GET",
+      "path": "/blogs/published",
+      "public": true,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/blogs/blogs.controller.ts",
+      "line": 31,
+      "method": "PUT",
+      "path": "/blogs/edit/:id",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/blogs/blogs.controller.ts",
+      "line": 36,
+      "method": "DELETE",
+      "path": "/blogs/delete/:id",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/clients/clients.controller.ts",
+      "line": 14,
+      "method": "POST",
+      "path": "/clients/add_client",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/clients/clients.controller.ts",
+      "line": 19,
+      "method": "GET",
+      "path": "/clients/get_all_clients",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/clients/clients.controller.ts",
+      "line": 24,
+      "method": "GET",
+      "path": "/clients/get_all_clients_company",
+      "public": true,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/clients/clients.controller.ts",
+      "line": 30,
+      "method": "GET",
+      "path": "/clients/get_client/:id",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/clients/clients.controller.ts",
+      "line": 35,
+      "method": "PUT",
+      "path": "/clients/edit_client/:id",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/clients/clients.controller.ts",
+      "line": 40,
+      "method": "DELETE",
+      "path": "/clients/delete_client/:id",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/dashboard/dashboard.controller.ts",
+      "line": 11,
+      "method": "GET",
+      "path": "/dash/all",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/enquiries/enquiries.controller.ts",
+      "line": 15,
+      "method": "POST",
+      "path": "/enquiry/add",
+      "public": true,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/enquiries/enquiries.controller.ts",
+      "line": 22,
+      "method": "GET",
+      "path": "/enquiry/getall",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/enquiries/enquiries.controller.ts",
+      "line": 27,
+      "method": "GET",
+      "path": "/enquiry/get/:id",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/enquiries/enquiries.controller.ts",
+      "line": 32,
+      "method": "PUT",
+      "path": "/enquiry/edit/:id",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/enquiries/enquiries.controller.ts",
+      "line": 37,
+      "method": "DELETE",
+      "path": "/enquiry/delete/:id",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/health/health.controller.ts",
+      "line": 24,
+      "method": "GET",
+      "path": "/",
+      "public": true,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/health/health.controller.ts",
+      "line": 36,
+      "method": "GET",
+      "path": "/health",
+      "public": true,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/invoices/invoices.controller.ts",
+      "line": 12,
+      "method": "POST",
+      "path": "/invoice/add",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/invoices/invoices.controller.ts",
+      "line": 17,
+      "method": "GET",
+      "path": "/invoice/all",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/invoices/invoices.controller.ts",
+      "line": 22,
+      "method": "PUT",
+      "path": "/invoice/edit/:id",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/invoices/invoices.controller.ts",
+      "line": 27,
+      "method": "PATCH",
+      "path": "/invoice/generate-bill/:id",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/invoices/invoices.controller.ts",
+      "line": 32,
+      "method": "POST",
+      "path": "/invoice/send-email/:id",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/invoices/invoices.controller.ts",
+      "line": 37,
+      "method": "PATCH",
+      "path": "/invoice/send-whatsapp/:id",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/invoices/invoices.controller.ts",
+      "line": 42,
+      "method": "DELETE",
+      "path": "/invoice/delete/:id",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/invoices/invoices.controller.ts",
+      "line": 48,
+      "method": "GET",
+      "path": "/invoice/:id",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/mail/mail-preview.controller.ts",
+      "line": 19,
+      "method": "GET",
+      "path": "/mail/preview",
+      "public": true,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/mail/mail-preview.controller.ts",
+      "line": 32,
+      "method": "GET",
+      "path": "/mail/preview/:template",
+      "public": true,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/newsletters/newsletters.controller.ts",
+      "line": 16,
+      "method": "POST",
+      "path": "/news/add",
+      "public": true,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/newsletters/newsletters.controller.ts",
+      "line": 24,
+      "method": "GET",
+      "path": "/news/get",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/newsletters/newsletters.controller.ts",
+      "line": 29,
+      "method": "DELETE",
+      "path": "/news/delete",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/newsletters/unsubscribe.controller.ts",
+      "line": 19,
+      "method": "GET",
+      "path": "/news/unsubscribe",
+      "public": true,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/newsletters/unsubscribe.controller.ts",
+      "line": 26,
+      "method": "POST",
+      "path": "/news/unsubscribe",
+      "public": true,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/previews/previews.controller.ts",
+      "line": 16,
+      "method": "POST",
+      "path": "/previews/add",
+      "public": true,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/previews/previews.controller.ts",
+      "line": 45,
+      "method": "GET",
+      "path": "/previews/public/:id",
+      "public": true,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/previews/previews.controller.ts",
+      "line": 52,
+      "method": "GET",
+      "path": "/previews/getall",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/previews/previews.controller.ts",
+      "line": 57,
+      "method": "GET",
+      "path": "/previews/get/:id",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/previews/previews.controller.ts",
+      "line": 62,
+      "method": "PUT",
+      "path": "/previews/edit/:id",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/previews/previews.controller.ts",
+      "line": 67,
+      "method": "DELETE",
+      "path": "/previews/delete/:id",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/projects/projects.controller.ts",
+      "line": 14,
+      "method": "POST",
+      "path": "/project/add",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/projects/projects.controller.ts",
+      "line": 19,
+      "method": "GET",
+      "path": "/project/all",
+      "public": true,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/projects/projects.controller.ts",
+      "line": 25,
+      "method": "PUT",
+      "path": "/project/edit/:id",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/projects/projects.controller.ts",
+      "line": 30,
+      "method": "DELETE",
+      "path": "/project/delete/:id",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/projects/projects.controller.ts",
+      "line": 37,
+      "method": "GET",
+      "path": "/project/:id",
+      "public": true,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/reviews/reviews.controller.ts",
+      "line": 17,
+      "method": "POST",
+      "path": "/review/add",
+      "public": true,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/reviews/reviews.controller.ts",
+      "line": 28,
+      "method": "GET",
+      "path": "/review/all",
+      "public": true,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/reviews/reviews.controller.ts",
+      "line": 38,
+      "method": "PUT",
+      "path": "/review/edit/:id",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/reviews/reviews.controller.ts",
+      "line": 43,
+      "method": "DELETE",
+      "path": "/review/delete/:id",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/settings/settings.controller.ts",
+      "line": 15,
+      "method": "GET",
+      "path": "/settings/contact",
+      "public": true,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/settings/settings.controller.ts",
+      "line": 23,
+      "method": "PUT",
+      "path": "/settings/contact",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/storage/storage.controller.ts",
+      "line": 31,
+      "method": "POST",
+      "path": "/img/upload",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/storage/storage.controller.ts",
+      "line": 50,
+      "method": "DELETE",
+      "path": "/img/delete",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/team/team.controller.ts",
+      "line": 16,
+      "method": "POST",
+      "path": "/team/add",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/team/team.controller.ts",
+      "line": 25,
+      "method": "GET",
+      "path": "/team/get",
+      "public": true,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/team/team.controller.ts",
+      "line": 34,
+      "method": "GET",
+      "path": "/team/get/:id",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/team/team.controller.ts",
+      "line": 39,
+      "method": "PUT",
+      "path": "/team/edit/:id",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/team/team.controller.ts",
+      "line": 44,
+      "method": "DELETE",
+      "path": "/team/delete/:id",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/thirukkural/thirukkural.controller.ts",
+      "line": 15,
+      "method": "GET",
+      "path": "/thirukkural/today",
+      "public": true,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/thirukkural/thirukkural.controller.ts",
+      "line": 23,
+      "method": "GET",
+      "path": "/thirukkural/about",
+      "public": true,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/thirukkural/thirukkural.controller.ts",
+      "line": 30,
+      "method": "GET",
+      "path": "/thirukkural/chapters/:number",
+      "public": true,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/thirukkural/thirukkural.controller.ts",
+      "line": 37,
+      "method": "GET",
+      "path": "/thirukkural/kurals",
+      "public": true,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/thirukkural/thirukkural.controller.ts",
+      "line": 44,
+      "method": "GET",
+      "path": "/thirukkural/kurals/:number",
+      "public": true,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/thirukkural/thirukkural.controller.ts",
+      "line": 51,
+      "method": "PATCH",
+      "path": "/thirukkural/kurals/:number/highlight",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/vouchers/vouchers.controller.ts",
+      "line": 13,
+      "method": "POST",
+      "path": "/voucher/add",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/vouchers/vouchers.controller.ts",
+      "line": 23,
+      "method": "GET",
+      "path": "/voucher/all",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/vouchers/vouchers.controller.ts",
+      "line": 28,
+      "method": "DELETE",
+      "path": "/voucher/delete/:id",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/vouchers/vouchers.controller.ts",
+      "line": 34,
+      "method": "GET",
+      "path": "/voucher/:id",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/works/works.controller.ts",
+      "line": 14,
+      "method": "POST",
+      "path": "/work/add",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/works/works.controller.ts",
+      "line": 19,
+      "method": "GET",
+      "path": "/work/get",
+      "public": true,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/works/works.controller.ts",
+      "line": 25,
+      "method": "GET",
+      "path": "/work/get/:id",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/works/works.controller.ts",
+      "line": 30,
+      "method": "PUT",
+      "path": "/work/edit/:id",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "Meca-Server/src/works/works.controller.ts",
+      "line": 35,
+      "method": "DELETE",
+      "path": "/work/delete/:id",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/admins/admins.controller.ts",
+      "line": 20,
+      "method": "POST",
+      "path": "/admin/add_admin",
+      "public": false,
+      "roles": [
+        "AdminRole.SUPERADMIN"
+      ]
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/admins/admins.controller.ts",
+      "line": 26,
+      "method": "GET",
+      "path": "/admin/get_all_admins",
+      "public": false,
+      "roles": [
+        "AdminRole.SUPERADMIN"
+      ]
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/admins/admins.controller.ts",
+      "line": 32,
+      "method": "GET",
+      "path": "/admin/get_admin/:id",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/admins/admins.controller.ts",
+      "line": 37,
+      "method": "PUT",
+      "path": "/admin/update_admin/:id",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/admins/admins.controller.ts",
+      "line": 42,
+      "method": "DELETE",
+      "path": "/admin/delete_admin/:id",
+      "public": false,
+      "roles": [
+        "AdminRole.SUPERADMIN"
+      ]
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/auth/auth.controller.ts",
+      "line": 23,
+      "method": "POST",
+      "path": "/auth/login",
+      "public": true,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/auth/auth.controller.ts",
+      "line": 33,
+      "method": "GET",
+      "path": "/auth/check_login",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/auth/auth.controller.ts",
+      "line": 38,
+      "method": "POST",
+      "path": "/auth/change_password",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/auth/auth.controller.ts",
+      "line": 45,
+      "method": "POST",
+      "path": "/auth/logout",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/auth/auth.controller.ts",
+      "line": 52,
+      "method": "POST",
+      "path": "/auth/forgot_password",
+      "public": true,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/auth/auth.controller.ts",
+      "line": 61,
+      "method": "POST",
+      "path": "/auth/verifyresettoken",
+      "public": true,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/auth/auth.controller.ts",
+      "line": 69,
+      "method": "POST",
+      "path": "/auth/reset_password",
+      "public": true,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/auth/reset-password-page.controller.ts",
+      "line": 23,
+      "method": "GET",
+      "path": "/auth/reset-password/:token",
+      "public": true,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/auth/reset-password-page.controller.ts",
+      "line": 29,
+      "method": "POST",
+      "path": "/auth/reset-password/:token",
+      "public": true,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/banners/banners.controller.ts",
+      "line": 15,
+      "method": "POST",
+      "path": "/banner/add",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/banners/banners.controller.ts",
+      "line": 20,
+      "method": "GET",
+      "path": "/banner/get",
+      "public": true,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/banners/banners.controller.ts",
+      "line": 26,
+      "method": "GET",
+      "path": "/banner/get/:id",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/banners/banners.controller.ts",
+      "line": 31,
+      "method": "PUT",
+      "path": "/banner/edit/:id",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/banners/banners.controller.ts",
+      "line": 36,
+      "method": "DELETE",
+      "path": "/banner/delete/:id",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/blogs/blogs.controller.ts",
+      "line": 14,
+      "method": "POST",
+      "path": "/blogs/add",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/blogs/blogs.controller.ts",
+      "line": 19,
+      "method": "GET",
+      "path": "/blogs/all",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/blogs/blogs.controller.ts",
+      "line": 25,
+      "method": "GET",
+      "path": "/blogs/published",
+      "public": true,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/blogs/blogs.controller.ts",
+      "line": 31,
+      "method": "PUT",
+      "path": "/blogs/edit/:id",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/blogs/blogs.controller.ts",
+      "line": 36,
+      "method": "DELETE",
+      "path": "/blogs/delete/:id",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/clients/clients.controller.ts",
+      "line": 14,
+      "method": "POST",
+      "path": "/clients/add_client",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/clients/clients.controller.ts",
+      "line": 19,
+      "method": "GET",
+      "path": "/clients/get_all_clients",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/clients/clients.controller.ts",
+      "line": 24,
+      "method": "GET",
+      "path": "/clients/get_all_clients_company",
+      "public": true,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/clients/clients.controller.ts",
+      "line": 30,
+      "method": "GET",
+      "path": "/clients/get_client/:id",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/clients/clients.controller.ts",
+      "line": 35,
+      "method": "PUT",
+      "path": "/clients/edit_client/:id",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/clients/clients.controller.ts",
+      "line": 40,
+      "method": "DELETE",
+      "path": "/clients/delete_client/:id",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/dashboard/dashboard.controller.ts",
+      "line": 11,
+      "method": "GET",
+      "path": "/dash/all",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/enquiries/enquiries.controller.ts",
+      "line": 15,
+      "method": "POST",
+      "path": "/enquiry/add",
+      "public": true,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/enquiries/enquiries.controller.ts",
+      "line": 22,
+      "method": "GET",
+      "path": "/enquiry/getall",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/enquiries/enquiries.controller.ts",
+      "line": 27,
+      "method": "GET",
+      "path": "/enquiry/get/:id",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/enquiries/enquiries.controller.ts",
+      "line": 32,
+      "method": "PUT",
+      "path": "/enquiry/edit/:id",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/enquiries/enquiries.controller.ts",
+      "line": 37,
+      "method": "DELETE",
+      "path": "/enquiry/delete/:id",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/health/health.controller.ts",
+      "line": 24,
+      "method": "GET",
+      "path": "/",
+      "public": true,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/health/health.controller.ts",
+      "line": 36,
+      "method": "GET",
+      "path": "/health",
+      "public": true,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/invoices/invoices.controller.ts",
+      "line": 12,
+      "method": "POST",
+      "path": "/invoice/add",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/invoices/invoices.controller.ts",
+      "line": 17,
+      "method": "GET",
+      "path": "/invoice/all",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/invoices/invoices.controller.ts",
+      "line": 22,
+      "method": "PUT",
+      "path": "/invoice/edit/:id",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/invoices/invoices.controller.ts",
+      "line": 27,
+      "method": "PATCH",
+      "path": "/invoice/generate-bill/:id",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/invoices/invoices.controller.ts",
+      "line": 32,
+      "method": "POST",
+      "path": "/invoice/send-email/:id",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/invoices/invoices.controller.ts",
+      "line": 37,
+      "method": "PATCH",
+      "path": "/invoice/send-whatsapp/:id",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/invoices/invoices.controller.ts",
+      "line": 42,
+      "method": "DELETE",
+      "path": "/invoice/delete/:id",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/invoices/invoices.controller.ts",
+      "line": 48,
+      "method": "GET",
+      "path": "/invoice/:id",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/mail/mail-preview.controller.ts",
+      "line": 19,
+      "method": "GET",
+      "path": "/mail/preview",
+      "public": true,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/mail/mail-preview.controller.ts",
+      "line": 32,
+      "method": "GET",
+      "path": "/mail/preview/:template",
+      "public": true,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/newsletters/newsletters.controller.ts",
+      "line": 16,
+      "method": "POST",
+      "path": "/news/add",
+      "public": true,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/newsletters/newsletters.controller.ts",
+      "line": 24,
+      "method": "GET",
+      "path": "/news/get",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/newsletters/newsletters.controller.ts",
+      "line": 29,
+      "method": "DELETE",
+      "path": "/news/delete",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/newsletters/unsubscribe.controller.ts",
+      "line": 19,
+      "method": "GET",
+      "path": "/news/unsubscribe",
+      "public": true,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/newsletters/unsubscribe.controller.ts",
+      "line": 26,
+      "method": "POST",
+      "path": "/news/unsubscribe",
+      "public": true,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/previews/previews.controller.ts",
+      "line": 16,
+      "method": "POST",
+      "path": "/previews/add",
+      "public": true,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/previews/previews.controller.ts",
+      "line": 45,
+      "method": "GET",
+      "path": "/previews/public/:id",
+      "public": true,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/previews/previews.controller.ts",
+      "line": 52,
+      "method": "GET",
+      "path": "/previews/getall",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/previews/previews.controller.ts",
+      "line": 57,
+      "method": "GET",
+      "path": "/previews/get/:id",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/previews/previews.controller.ts",
+      "line": 62,
+      "method": "PUT",
+      "path": "/previews/edit/:id",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/previews/previews.controller.ts",
+      "line": 67,
+      "method": "DELETE",
+      "path": "/previews/delete/:id",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/projects/project-media.controller.ts",
+      "line": 28,
+      "method": "GET",
+      "path": "/project/media",
+      "public": true,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/projects/project-media.controller.ts",
+      "line": 37,
+      "method": "PUT",
+      "path": "/project/media/:slug",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/projects/project-media.controller.ts",
+      "line": 45,
+      "method": "POST",
+      "path": "/project/media/upload-ticket",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/projects/project-media.controller.ts",
+      "line": 52,
+      "method": "POST",
+      "path": "/project/media/upload",
+      "public": true,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/projects/projects.controller.ts",
+      "line": 15,
+      "method": "POST",
+      "path": "/project/add",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/projects/projects.controller.ts",
+      "line": 20,
+      "method": "GET",
+      "path": "/project/all",
+      "public": true,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/projects/projects.controller.ts",
+      "line": 26,
+      "method": "PUT",
+      "path": "/project/edit/:id",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/projects/projects.controller.ts",
+      "line": 31,
+      "method": "DELETE",
+      "path": "/project/delete/:id",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/projects/projects.controller.ts",
+      "line": 37,
+      "method": "GET",
+      "path": "/project/publication",
+      "public": true,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/projects/projects.controller.ts",
+      "line": 44,
+      "method": "GET",
+      "path": "/project/:id",
+      "public": true,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/reviews/reviews.controller.ts",
+      "line": 17,
+      "method": "POST",
+      "path": "/review/add",
+      "public": true,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/reviews/reviews.controller.ts",
+      "line": 28,
+      "method": "GET",
+      "path": "/review/all",
+      "public": true,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/reviews/reviews.controller.ts",
+      "line": 38,
+      "method": "PUT",
+      "path": "/review/edit/:id",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/reviews/reviews.controller.ts",
+      "line": 43,
+      "method": "DELETE",
+      "path": "/review/delete/:id",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/settings/settings.controller.ts",
+      "line": 21,
+      "method": "GET",
+      "path": "/settings/contact",
+      "public": true,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/settings/settings.controller.ts",
+      "line": 29,
+      "method": "PUT",
+      "path": "/settings/contact",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/settings/settings.controller.ts",
+      "line": 35,
+      "method": "GET",
+      "path": "/settings/tech",
+      "public": true,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/settings/settings.controller.ts",
+      "line": 43,
+      "method": "PUT",
+      "path": "/settings/tech",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/settings/settings.controller.ts",
+      "line": 49,
+      "method": "GET",
+      "path": "/settings/meca-board",
+      "public": true,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/settings/settings.controller.ts",
+      "line": 57,
+      "method": "PUT",
+      "path": "/settings/meca-board",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/storage/storage.controller.ts",
+      "line": 31,
+      "method": "POST",
+      "path": "/img/upload",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/storage/storage.controller.ts",
+      "line": 50,
+      "method": "DELETE",
+      "path": "/img/delete",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/team/team.controller.ts",
+      "line": 16,
+      "method": "POST",
+      "path": "/team/add",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/team/team.controller.ts",
+      "line": 22,
+      "method": "GET",
+      "path": "/team/all",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/team/team.controller.ts",
+      "line": 31,
+      "method": "GET",
+      "path": "/team/get",
+      "public": true,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/team/team.controller.ts",
+      "line": 40,
+      "method": "GET",
+      "path": "/team/get/:id",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/team/team.controller.ts",
+      "line": 45,
+      "method": "PUT",
+      "path": "/team/edit/:id",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/team/team.controller.ts",
+      "line": 50,
+      "method": "DELETE",
+      "path": "/team/delete/:id",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/thirukkural/thirukkural.controller.ts",
+      "line": 15,
+      "method": "GET",
+      "path": "/thirukkural/today",
+      "public": true,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/thirukkural/thirukkural.controller.ts",
+      "line": 23,
+      "method": "GET",
+      "path": "/thirukkural/about",
+      "public": true,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/thirukkural/thirukkural.controller.ts",
+      "line": 30,
+      "method": "GET",
+      "path": "/thirukkural/chapters/:number",
+      "public": true,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/thirukkural/thirukkural.controller.ts",
+      "line": 37,
+      "method": "GET",
+      "path": "/thirukkural/kurals",
+      "public": true,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/thirukkural/thirukkural.controller.ts",
+      "line": 44,
+      "method": "GET",
+      "path": "/thirukkural/kurals/:number",
+      "public": true,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/thirukkural/thirukkural.controller.ts",
+      "line": 51,
+      "method": "PATCH",
+      "path": "/thirukkural/kurals/:number/highlight",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/vouchers/vouchers.controller.ts",
+      "line": 13,
+      "method": "POST",
+      "path": "/voucher/add",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/vouchers/vouchers.controller.ts",
+      "line": 23,
+      "method": "GET",
+      "path": "/voucher/all",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/vouchers/vouchers.controller.ts",
+      "line": 28,
+      "method": "DELETE",
+      "path": "/voucher/delete/:id",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/vouchers/vouchers.controller.ts",
+      "line": 34,
+      "method": "GET",
+      "path": "/voucher/:id",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/works/works.controller.ts",
+      "line": 15,
+      "method": "POST",
+      "path": "/work/add",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/works/works.controller.ts",
+      "line": 20,
+      "method": "GET",
+      "path": "/work/get",
+      "public": true,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/works/works.controller.ts",
+      "line": 26,
+      "method": "GET",
+      "path": "/work/get/:id",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/works/works.controller.ts",
+      "line": 31,
+      "method": "PUT",
+      "path": "/work/edit/:id",
+      "public": false,
+      "roles": []
+    },
+    {
+      "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+      "file": "src/works/works.controller.ts",
+      "line": 36,
+      "method": "DELETE",
+      "path": "/work/delete/:id",
+      "public": false,
+      "roles": []
+    }
+  ],
+  "publicPages": [
+    "/about",
+    "/blogs",
+    "/blogs/[slug]",
+    "/careers",
+    "/contact",
+    "/industries",
+    "/industries/[slug]",
+    "/",
+    "/preview",
+    "/preview/[id]",
+    "/privacy",
+    "/process",
+    "/services",
+    "/services/[slug]",
+    "/software-development-tamil-nadu",
+    "/work",
+    "/work/[slug]"
+  ],
+  "duplicateSources": [
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Meca AdminUi\\Meca-Adminui",
+        "file": "src/pages/previews/site/color.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca-UI\\Meca-UI",
+        "file": "src/components/preview/color.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/admins/admins.controller.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/admins/admins.controller.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/admins/admins.module.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/admins/admins.module.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/admins/entities/admin.entity.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/admins/entities/admin.entity.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/auth/auth.module.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/auth/auth.module.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/auth/entities/password-reset.entity.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/auth/entities/password-reset.entity.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/auth/reset-password-page.controller.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/auth/reset-password-page.controller.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/banners/banners.module.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/banners/banners.module.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/banners/dto/banner.dto.spec.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/banners/dto/banner.dto.spec.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/banners/dto/banner.dto.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/banners/dto/banner.dto.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/banners/entities/banner.entity.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/banners/entities/banner.entity.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/blogs/blogs.controller.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/blogs/blogs.controller.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/blogs/blogs.module.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/blogs/blogs.module.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/blogs/blogs.service.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/blogs/blogs.service.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/blogs/dto/blog.dto.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/blogs/dto/blog.dto.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/blogs/entities/blog.entity.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/blogs/entities/blog.entity.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/clients/clients.controller.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/clients/clients.controller.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/clients/clients.module.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/clients/clients.module.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/clients/clients.service.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/clients/clients.service.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/clients/dto/client.dto.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/clients/dto/client.dto.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/clients/entities/client.entity.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/clients/entities/client.entity.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/common/api-response.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/common/api-response.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/common/app-urls.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/common/app-urls.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/common/base.entity.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/common/base.entity.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/common/decorators/auth.decorators.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/common/decorators/auth.decorators.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/common/guards/roles.guard.spec.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/common/guards/roles.guard.spec.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/common/guards/roles.guard.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/common/guards/roles.guard.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/common/guards/site-throttler.guard.spec.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/common/guards/site-throttler.guard.spec.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/common/guards/site-throttler.guard.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/common/guards/site-throttler.guard.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/common/interceptors/response.interceptor.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/common/interceptors/response.interceptor.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/common/interceptors/site-revalidate.interceptor.spec.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/common/interceptors/site-revalidate.interceptor.spec.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/common/pagination.spec.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/common/pagination.spec.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/common/pagination.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/common/pagination.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/config/environment.spec.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/config/environment.spec.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/config/environment.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/config/environment.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/dashboard/dashboard.controller.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/dashboard/dashboard.controller.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/database/create-database.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/database/create-database.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/database/data-source.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/database/data-source.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/database/migrations/1700000000000-InitialSchema.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/database/migrations/1700000000000-InitialSchema.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/database/migrations/1792900000000-LookupIndexes.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/database/migrations/1792900000000-LookupIndexes.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/database/migrations/1793000000000-SitePreviews.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/database/migrations/1793000000000-SitePreviews.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/database/migrations/1793100000000-SiteSettings.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/database/migrations/1793100000000-SiteSettings.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/database/migrations/1793200000000-Thirukkural.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/database/migrations/1793200000000-Thirukkural.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/database/migrations/1793300000000-BannerDetails.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/database/migrations/1793300000000-BannerDetails.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/database/migrations/1793400000000-TeamMembers.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/database/migrations/1793400000000-TeamMembers.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/database/seeds/run-seed.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/database/seeds/run-seed.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/database/seeds/superadmin.seed.spec.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/database/seeds/superadmin.seed.spec.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/database/seeds/superadmin.seed.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/database/seeds/superadmin.seed.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/enquiries/enquiries.controller.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/enquiries/enquiries.controller.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/enquiries/enquiries.module.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/enquiries/enquiries.module.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/enquiries/enquiries.service.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/enquiries/enquiries.service.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/health/health.controller.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/health/health.controller.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/invoices/dto/invoice.dto.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/invoices/dto/invoice.dto.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/invoices/entities/invoice.entity.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/invoices/entities/invoice.entity.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/invoices/invoice-totals.spec.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/invoices/invoice-totals.spec.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/invoices/invoice-totals.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/invoices/invoice-totals.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/invoices/invoices.controller.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/invoices/invoices.controller.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/invoices/invoices.module.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/invoices/invoices.module.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/invoices/invoices.service.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/invoices/invoices.service.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/mail/mail-preview.controller.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/mail/mail-preview.controller.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/mail/mail-samples.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/mail/mail-samples.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/mail/mail.module.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/mail/mail.module.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/mail/mail.service.spec.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/mail/mail.service.spec.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/mail/mail.service.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/mail/mail.service.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/main.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/main.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/newsletters/entities/newsletter.entity.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/newsletters/entities/newsletter.entity.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/newsletters/newsletters.controller.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/newsletters/newsletters.controller.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/newsletters/newsletters.module.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/newsletters/newsletters.module.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/newsletters/newsletters.service.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/newsletters/newsletters.service.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/newsletters/unsubscribe-token.spec.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/newsletters/unsubscribe-token.spec.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/newsletters/unsubscribe-token.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/newsletters/unsubscribe-token.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/newsletters/unsubscribe.controller.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/newsletters/unsubscribe.controller.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/previews/dto/site-preview.dto.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/previews/dto/site-preview.dto.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/previews/entities/site-preview.entity.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/previews/entities/site-preview.entity.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/previews/previews.controller.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/previews/previews.controller.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/previews/previews.module.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/previews/previews.module.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/previews/previews.service.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/previews/previews.service.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/projects/dto/project.dto.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/projects/dto/project.dto.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/projects/entities/project.entity.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/projects/entities/project.entity.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/reviews/dto/review.dto.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/reviews/dto/review.dto.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/reviews/entities/review.entity.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/reviews/entities/review.entity.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/reviews/reviews.controller.spec.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/reviews/reviews.controller.spec.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/reviews/reviews.module.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/reviews/reviews.module.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/settings/entities/site-setting.entity.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/settings/entities/site-setting.entity.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/settings/settings.module.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/settings/settings.module.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/storage/file-type.spec.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/storage/file-type.spec.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/storage/file-type.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/storage/file-type.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/storage/storage.controller.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/storage/storage.controller.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/storage/storage.module.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/storage/storage.module.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/team/dto/team-member.dto.spec.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/team/dto/team-member.dto.spec.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/team/dto/team-member.dto.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/team/dto/team-member.dto.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/team/entities/team-member.entity.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/team/entities/team-member.entity.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/team/team.module.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/team/team.module.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/team/team.service.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/team/team.service.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/thirukkural/daily-kural.spec.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/thirukkural/daily-kural.spec.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/thirukkural/daily-kural.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/thirukkural/daily-kural.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/thirukkural/dto/thirukkural.dto.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/thirukkural/dto/thirukkural.dto.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/thirukkural/entities/thirukkural-chapter.entity.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/thirukkural/entities/thirukkural-chapter.entity.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/thirukkural/entities/thirukkural.entity.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/thirukkural/entities/thirukkural.entity.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/thirukkural/thirukkural.controller.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/thirukkural/thirukkural.controller.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/thirukkural/thirukkural.data.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/thirukkural/thirukkural.data.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/thirukkural/thirukkural.module.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/thirukkural/thirukkural.module.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/thirukkural/thirukkural.service.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/thirukkural/thirukkural.service.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/vouchers/dto/voucher.dto.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/vouchers/dto/voucher.dto.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/vouchers/entities/voucher.entity.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/vouchers/entities/voucher.entity.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/vouchers/vouchers.controller.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/vouchers/vouchers.controller.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/vouchers/vouchers.module.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/vouchers/vouchers.module.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/vouchers/vouchers.service.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/vouchers/vouchers.service.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/works/dto/work.dto.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/works/dto/work.dto.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/works/entities/work.entity.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/works/entities/work.entity.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/src/works/works.module.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "src/works/works.module.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/test/app.e2e-spec.ts"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "test/app.e2e-spec.ts"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/views/emails/adminDeleted.ejs"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "views/emails/adminDeleted.ejs"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/views/emails/enquiry.ejs"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "views/emails/enquiry.ejs"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/views/emails/enquiryUser.ejs"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "views/emails/enquiryUser.ejs"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/views/emails/invoice.ejs"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "views/emails/invoice.ejs"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/views/emails/newsletter.ejs"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "views/emails/newsletter.ejs"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/views/emails/partials/button.ejs"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "views/emails/partials/button.ejs"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/views/emails/partials/details.ejs"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "views/emails/partials/details.ejs"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/views/emails/partials/footer.ejs"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "views/emails/partials/footer.ejs"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/views/emails/partials/header.ejs"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "views/emails/partials/header.ejs"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/views/emails/partials/notice.ejs"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "views/emails/partials/notice.ejs"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/views/emails/passwordChanged.ejs"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "views/emails/passwordChanged.ejs"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/views/emails/passwordReset.ejs"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "views/emails/passwordReset.ejs"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/views/emails/passwordSuccess.ejs"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "views/emails/passwordSuccess.ejs"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/views/emails/voucher.ejs"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "views/emails/voucher.ejs"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/views/pages/home.ejs"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "views/pages/home.ejs"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/views/pages/message.ejs"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "views/pages/message.ejs"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/views/pages/partials/top.ejs"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "views/pages/partials/top.ejs"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/views/pages/reset-password.ejs"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "views/pages/reset-password.ejs"
+      }
+    ],
+    [
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "Meca-Server/views/pages/unsubscribe.ejs"
+      },
+      {
+        "root": "D:\\Mecatronix Projects\\Mecatronix Web\\Meca Server\\Meca-Server",
+        "file": "views/pages/unsubscribe.ejs"
+      }
+    ]
+  ]
+}

@@ -5,6 +5,7 @@ import { useFeedback } from "../../components/ui/feedback-context";
 import { toPayload, toValues, validate, type FieldDef, type Values } from "../../components/ui/fields";
 import { FormFields } from "../../components/ui/FormFields";
 import { Alert, Avatar, Badge, Button, Card, Field, Input, PageHeader } from "../../components/ui/ui";
+import { useUnsavedChanges } from "../../lib/useUnsavedChanges";
 import { formatDate } from "../../lib/format";
 import type { Admin } from "../../lib/types";
 
@@ -17,9 +18,11 @@ const profileFields: FieldDef[] = [
 
 export default function Account() {
   const { user, setUser } = useSession();
+  const [uploads, setUploads] = useState(0);
   const { toast } = useFeedback();
 
   const [profile, setProfile] = useState<Values>(() => toValues(profileFields, user as unknown as Record<string, unknown>));
+  const [savedProfile, setSavedProfile] = useState(() => JSON.stringify(profile));
   const [savingProfile, setSavingProfile] = useState(false);
   const [profileError, setProfileError] = useState<string | null>(null);
 
@@ -27,8 +30,11 @@ export default function Account() {
   const [savingPassword, setSavingPassword] = useState(false);
   const [passwordError, setPasswordError] = useState<string | null>(null);
 
+  useUnsavedChanges(JSON.stringify(profile) !== savedProfile || Object.values(passwords).some(Boolean) || savingProfile || savingPassword || uploads > 0);
+
   const saveProfile = async (event: FormEvent) => {
     event.preventDefault();
+    if (savingProfile || uploads) return;
     const problem = validate(profileFields, profile);
     if (problem) return setProfileError(problem);
     setSavingProfile(true);
@@ -36,6 +42,7 @@ export default function Account() {
     try {
       const { data, message } = await api<Admin>(`admin/update_admin/${user.id}`, { method: "PUT", body: toPayload(profileFields, profile) });
       setUser({ ...user, ...data });
+      setSavedProfile(JSON.stringify(profile));
       toast.success(message || "Profile updated");
     } catch (error) {
       setProfileError((error as Error).message);
@@ -45,6 +52,8 @@ export default function Account() {
 
   const changePassword = async (event: FormEvent) => {
     event.preventDefault();
+    if (savingPassword) return;
+    if (new TextEncoder().encode(passwords.newPassword).length > 72) return setPasswordError("Use a shorter password.");
     if (passwords.newPassword !== passwords.confirm) return setPasswordError("The new passwords don't match.");
     if (passwords.newPassword === passwords.oldPassword) return setPasswordError("Choose a password different from your current one.");
     setSavingPassword(true);
@@ -77,13 +86,13 @@ export default function Account() {
         </div>
       </Card>
 
-      <div className="grid gap-6 lg:grid-cols-[1fr_380px]">
-        <Card className="p-5 sm:p-6">
+      <div className="grid grid-cols-1 gap-6 lg:grid-cols-[minmax(0,1fr)_380px]">
+        <Card className="min-w-0 p-5 sm:p-6">
           <h2 className="mb-5 font-display text-base font-semibold text-ink">Profile</h2>
           <form onSubmit={saveProfile} className="flex flex-col gap-5">
             {profileError && <Alert onDismiss={() => setProfileError(null)}>{profileError}</Alert>}
-            <FormFields fields={profileFields} values={profile} onChange={setProfile} />
-            <Button type="submit" loading={savingProfile} className="self-start">
+            <fieldset className="min-w-0" disabled={savingProfile || uploads > 0}><FormFields fields={profileFields} values={profile} onChange={setProfile} onUploadStateChange={delta => setUploads(count => Math.max(0, count + delta))} /></fieldset>
+            <Button type="submit" disabled={uploads > 0} loading={savingProfile} className="self-start">
               Save profile
             </Button>
           </form>

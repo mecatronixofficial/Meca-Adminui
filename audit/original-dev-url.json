@@ -1,0 +1,12 @@
+[
+  {
+    "path": "/mec-admin/work",
+    "status": 200,
+    "contentType": "text/html"
+  },
+  {
+    "path": "/mec-api/auth/check_login",
+    "status": 401,
+    "contentType": "application/json; charset=utf-8"
+  }
+]

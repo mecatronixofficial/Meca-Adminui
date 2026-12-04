@@ -1,0 +1,457 @@
+[
+  {
+    "name": "lighthouse-public",
+    "url": "http://localhost:3002/",
+    "version": "13.6.0",
+    "fetchTime": "2026-11-28T08:49:56.876Z",
+    "scores": {
+      "performance": 41,
+      "accessibility": 91,
+      "best-practices": 73,
+      "seo": 100
+    },
+    "metrics": {
+      "first-contentful-paint": {
+        "value": 1991.0479999999998,
+        "display": "2.0 s"
+      },
+      "largest-contentful-paint": {
+        "value": 5828.333999999999,
+        "display": "5.8 s"
+      },
+      "total-blocking-time": {
+        "value": 1649.000000000001,
+        "display": "1,650 ms"
+      },
+      "cumulative-layout-shift": {
+        "value": 1.123177682567229e-7,
+        "display": "0"
+      },
+      "total-byte-weight": {
+        "value": 11995532,
+        "display": "Total size was 11,714 KiB"
+      }
+    },
+    "failingAudits": [
+      {
+        "id": "first-contentful-paint",
+        "title": "First Contentful Paint",
+        "value": "2.0 s"
+      },
+      {
+        "id": "largest-contentful-paint",
+        "title": "Largest Contentful Paint",
+        "value": "5.8 s"
+      },
+      {
+        "id": "speed-index",
+        "title": "Speed Index",
+        "value": "12.2 s"
+      },
+      {
+        "id": "total-blocking-time",
+        "title": "Total Blocking Time",
+        "value": "1,650 ms"
+      },
+      {
+        "id": "max-potential-fid",
+        "title": "Max Potential First Input Delay",
+        "value": "530 ms"
+      },
+      {
+        "id": "interactive",
+        "title": "Time to Interactive",
+        "value": "16.8 s"
+      },
+      {
+        "id": "image-aspect-ratio",
+        "title": "Displays images with incorrect aspect ratio"
+      },
+      {
+        "id": "third-party-cookies",
+        "title": "Uses third-party cookies",
+        "value": "1 cookie found"
+      },
+      {
+        "id": "mainthread-work-breakdown",
+        "title": "Minimize main-thread work",
+        "value": "22.9 s"
+      },
+      {
+        "id": "bootup-time",
+        "title": "Reduce JavaScript execution time",
+        "value": "6.3 s"
+      },
+      {
+        "id": "valid-source-maps",
+        "title": "Missing source maps for large first-party JavaScript"
+      },
+      {
+        "id": "definition-list",
+        "title": "`<dl>`'s do not contain only properly-ordered `<dt>` and `<dd>` groups, `<script>`, `<template>` or `<div>` elements."
+      },
+      {
+        "id": "dlitem",
+        "title": "Definition list items are not wrapped in `<dl>` elements"
+      },
+      {
+        "id": "label-content-name-mismatch",
+        "title": "Elements with visible text labels do not have matching accessible names."
+      },
+      {
+        "id": "target-size",
+        "title": "Touch targets do not have sufficient size or spacing."
+      },
+      {
+        "id": "total-byte-weight",
+        "title": "Avoid enormous network payloads",
+        "value": "Total size was 11,714 KiB"
+      },
+      {
+        "id": "unused-javascript",
+        "title": "Reduce unused JavaScript",
+        "value": "Est savings of 137 KiB"
+      },
+      {
+        "id": "inspector-issues",
+        "title": "Issues were logged in the `Issues` panel in Chrome Devtools"
+      },
+      {
+        "id": "agent-accessibility-tree",
+        "title": "Accessibility tree is not well-formed"
+      },
+      {
+        "id": "forced-reflow-insight",
+        "title": "Forced reflow"
+      },
+      {
+        "id": "image-delivery-insight",
+        "title": "Improve image delivery",
+        "value": "Est savings of 10,375 KiB"
+      },
+      {
+        "id": "lcp-discovery-insight",
+        "title": "LCP request discovery"
+      },
+      {
+        "id": "legacy-javascript-insight",
+        "title": "Legacy JavaScript",
+        "value": "Est savings of 14 KiB"
+      },
+      {
+        "id": "modern-http-insight",
+        "title": "Modern HTTP"
+      },
+      {
+        "id": "network-dependency-tree-insight",
+        "title": "Network dependency tree"
+      },
+      {
+        "id": "render-blocking-insight",
+        "title": "Render-blocking requests",
+        "value": "Est savings of 550 ms"
+      }
+    ]
+  },
+  {
+    "name": "lighthouse-public-final",
+    "url": "http://localhost:3002/",
+    "version": "13.6.0",
+    "fetchTime": "2026-11-28T08:59:11.066Z",
+    "scores": {
+      "performance": 75,
+      "accessibility": 100,
+      "best-practices": 77,
+      "seo": 100
+    },
+    "metrics": {
+      "first-contentful-paint": {
+        "value": 1974.4247999999998,
+        "display": "2.0 s"
+      },
+      "largest-contentful-paint": {
+        "value": 4998.8496,
+        "display": "5.0 s"
+      },
+      "total-blocking-time": {
+        "value": 196.5,
+        "display": "200 ms"
+      },
+      "cumulative-layout-shift": {
+        "value": 0,
+        "display": "0"
+      },
+      "total-byte-weight": {
+        "value": 973876,
+        "display": "Total size was 951 KiB"
+      }
+    },
+    "failingAudits": [
+      {
+        "id": "first-contentful-paint",
+        "title": "First Contentful Paint",
+        "value": "2.0 s"
+      },
+      {
+        "id": "largest-contentful-paint",
+        "title": "Largest Contentful Paint",
+        "value": "5.0 s"
+      },
+      {
+        "id": "speed-index",
+        "title": "Speed Index",
+        "value": "4.1 s"
+      },
+      {
+        "id": "total-blocking-time",
+        "title": "Total Blocking Time",
+        "value": "200 ms"
+      },
+      {
+        "id": "max-potential-fid",
+        "title": "Max Potential First Input Delay",
+        "value": "170 ms"
+      },
+      {
+        "id": "interactive",
+        "title": "Time to Interactive",
+        "value": "5.5 s"
+      },
+      {
+        "id": "third-party-cookies",
+        "title": "Uses third-party cookies",
+        "value": "1 cookie found"
+      },
+      {
+        "id": "mainthread-work-breakdown",
+        "title": "Minimize main-thread work",
+        "value": "7.7 s"
+      },
+      {
+        "id": "bootup-time",
+        "title": "Reduce JavaScript execution time",
+        "value": "1.4 s"
+      },
+      {
+        "id": "unused-javascript",
+        "title": "Reduce unused JavaScript",
+        "value": "Est savings of 85 KiB"
+      },
+      {
+        "id": "inspector-issues",
+        "title": "Issues were logged in the `Issues` panel in Chrome Devtools"
+      },
+      {
+        "id": "forced-reflow-insight",
+        "title": "Forced reflow"
+      },
+      {
+        "id": "legacy-javascript-insight",
+        "title": "Legacy JavaScript",
+        "value": "Est savings of 14 KiB"
+      },
+      {
+        "id": "network-dependency-tree-insight",
+        "title": "Network dependency tree"
+      },
+      {
+        "id": "render-blocking-insight",
+        "title": "Render-blocking requests",
+        "value": "Est savings of 560 ms"
+      }
+    ]
+  },
+  {
+    "name": "lighthouse-public-final-v2",
+    "url": "http://localhost:3002/",
+    "version": "13.6.0",
+    "fetchTime": "2026-11-28T09:08:26.482Z",
+    "scores": {
+      "performance": 68,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "metrics": {
+      "first-contentful-paint": {
+        "value": 1972.946,
+        "display": "2.0 s"
+      },
+      "largest-contentful-paint": {
+        "value": 5032.1285,
+        "display": "5.0 s"
+      },
+      "total-blocking-time": {
+        "value": 232.5,
+        "display": "230 ms"
+      },
+      "cumulative-layout-shift": {
+        "value": 1.123177682567229e-7,
+        "display": "0"
+      },
+      "total-byte-weight": {
+        "value": 1094114,
+        "display": "Total size was 1,068 KiB"
+      }
+    },
+    "failingAudits": [
+      {
+        "id": "first-contentful-paint",
+        "title": "First Contentful Paint",
+        "value": "2.0 s"
+      },
+      {
+        "id": "largest-contentful-paint",
+        "title": "Largest Contentful Paint",
+        "value": "5.0 s"
+      },
+      {
+        "id": "speed-index",
+        "title": "Speed Index",
+        "value": "8.1 s"
+      },
+      {
+        "id": "total-blocking-time",
+        "title": "Total Blocking Time",
+        "value": "230 ms"
+      },
+      {
+        "id": "max-potential-fid",
+        "title": "Max Potential First Input Delay",
+        "value": "210 ms"
+      },
+      {
+        "id": "interactive",
+        "title": "Time to Interactive",
+        "value": "6.2 s"
+      },
+      {
+        "id": "mainthread-work-breakdown",
+        "title": "Minimize main-thread work",
+        "value": "13.6 s"
+      },
+      {
+        "id": "bootup-time",
+        "title": "Reduce JavaScript execution time",
+        "value": "1.5 s"
+      },
+      {
+        "id": "unused-javascript",
+        "title": "Reduce unused JavaScript",
+        "value": "Est savings of 85 KiB"
+      },
+      {
+        "id": "forced-reflow-insight",
+        "title": "Forced reflow"
+      },
+      {
+        "id": "lcp-discovery-insight",
+        "title": "LCP request discovery"
+      },
+      {
+        "id": "legacy-javascript-insight",
+        "title": "Legacy JavaScript",
+        "value": "Est savings of 14 KiB"
+      },
+      {
+        "id": "network-dependency-tree-insight",
+        "title": "Network dependency tree"
+      },
+      {
+        "id": "render-blocking-insight",
+        "title": "Render-blocking requests",
+        "value": "Est savings of 620 ms"
+      }
+    ]
+  },
+  {
+    "name": "lighthouse-admin",
+    "url": "http://localhost:4184/",
+    "version": "13.6.0",
+    "fetchTime": "2026-11-28T08:51:48.857Z",
+    "scores": {
+      "performance": 90,
+      "accessibility": 100,
+      "best-practices": 96,
+      "seo": 69
+    },
+    "metrics": {
+      "first-contentful-paint": {
+        "value": 911.3984,
+        "display": "0.9 s"
+      },
+      "largest-contentful-paint": {
+        "value": 3709.0976,
+        "display": "3.7 s"
+      },
+      "total-blocking-time": {
+        "value": 63.5,
+        "display": "60 ms"
+      },
+      "cumulative-layout-shift": {
+        "value": 0,
+        "display": "0"
+      },
+      "total-byte-weight": {
+        "value": 375548,
+        "display": "Total size was 367 KiB"
+      }
+    },
+    "failingAudits": [
+      {
+        "id": "largest-contentful-paint",
+        "title": "Largest Contentful Paint",
+        "value": "3.7 s"
+      },
+      {
+        "id": "max-potential-fid",
+        "title": "Max Potential First Input Delay",
+        "value": "80 ms"
+      },
+      {
+        "id": "errors-in-console",
+        "title": "Browser errors were logged to the console"
+      },
+      {
+        "id": "interactive",
+        "title": "Time to Interactive",
+        "value": "3.7 s"
+      },
+      {
+        "id": "unused-javascript",
+        "title": "Reduce unused JavaScript",
+        "value": "Est savings of 102 KiB"
+      },
+      {
+        "id": "is-crawlable",
+        "title": "Page is blocked from indexing"
+      },
+      {
+        "id": "llms-txt",
+        "title": "llms.txt does not follow recommendations"
+      },
+      {
+        "id": "ard-schema",
+        "title": "ARD manifest is invalid"
+      },
+      {
+        "id": "forced-reflow-insight",
+        "title": "Forced reflow"
+      },
+      {
+        "id": "image-delivery-insight",
+        "title": "Improve image delivery",
+        "value": "Est savings of 7 KiB"
+      },
+      {
+        "id": "network-dependency-tree-insight",
+        "title": "Network dependency tree"
+      },
+      {
+        "id": "render-blocking-insight",
+        "title": "Render-blocking requests",
+        "value": "Est savings of 300 ms"
+      }
+    ]
+  }
+]
