@@ -1,26 +1,27 @@
 import { ArrowUpRight, Clock, Globe, Mail, MapPin, MessageCircle, Phone, RotateCcw, Save, Star } from "lucide-react";
 import { useState, type FormEvent, type ReactNode } from "react";
+import { useSearchParams } from "react-router-dom";
 import { api, CLIENT_URL, useApiData } from "../../api/api";
+import { useSession } from "../../components/layout/session";
 import { buttonClass } from "../../components/ui/button-class";
 import { useFeedback } from "../../components/ui/feedback-context";
 import { toPayload, toValues, validate, type FieldDef, type Values } from "../../components/ui/fields";
 import { FormFields } from "../../components/ui/FormFields";
+import { SocialIcon } from "../../components/ui/SocialIcon";
 import { Alert, Badge, Button, Card, CardHeader, ErrorState, PageHeader, Spinner } from "../../components/ui/ui";
 import { cn } from "../../lib/cn";
-import { useUnsavedChanges } from "../../lib/useUnsavedChanges";
 import { formatDateTime, timeAgo } from "../../lib/format";
+import { canUse } from "../../lib/pages";
+import { SOCIAL_PLATFORMS, socialPlatform } from "../../lib/socials";
 import type { ContactSettings as Contact, SocialPlatform } from "../../lib/types";
+import { useUnsavedChanges } from "../../lib/useUnsavedChanges";
+import Team from "../team/Team";
+import { ContactTabs } from "./ContactTabs";
+import { SocialLinks } from "./SocialLinks";
 
 /* Contact details shown on the public website: header, footer, contact page and structured data. */
 
-const PLATFORMS: { value: SocialPlatform; label: string }[] = [
-  { value: "linkedin", label: "LinkedIn" },
-  { value: "instagram", label: "Instagram" },
-  { value: "facebook", label: "Facebook" },
-  { value: "youtube", label: "YouTube" },
-  { value: "github", label: "GitHub" },
-  { value: "twitter", label: "X (Twitter)" },
-];
+const PLATFORMS = SOCIAL_PLATFORMS.map(({ value, label }) => ({ value, label }));
 
 const sections: { key: string; title: string; description: string; icon: ReactNode; field: FieldDef }[] = [
   {
@@ -91,7 +92,7 @@ const sections: { key: string; title: string; description: string; icon: ReactNo
   {
     key: "socials",
     title: "Social media",
-    description: "Icons in the footer and contact page, in this order. Leave empty to hide them.",
+    description: "Icons in the website footer and contact page, in this order. Click an icon to add its link.",
     icon: <Globe />,
     field: {
       name: "socials",
@@ -173,7 +174,15 @@ function problems(values: Values): string | null {
   return null;
 }
 
-export default function ContactSettings() {
+/** Contact details: the website's contact information and the team & founders, as two tabs (each needs its own page access). */
+export default function ContactPage() {
+  const { user } = useSession();
+  const [params] = useSearchParams();
+  const showTeam = canUse(user, "team") && (params.get("tab") === "team" || !canUse(user, "contact"));
+  return showTeam ? <Team /> : <ContactSettings />;
+}
+
+function ContactSettings() {
   const { toast, confirm } = useFeedback();
   const settings = useApiData<Contact>("settings/contact");
   const [values, setValues] = useState<Values | null>(null);
@@ -241,6 +250,8 @@ export default function ContactSettings() {
         }
       />
 
+      <ContactTabs active="contact" />
+
       {settings.error && !values ? (
         <Card>
           <ErrorState message={settings.error} onRetry={settings.reload} />
@@ -273,7 +284,11 @@ export default function ContactSettings() {
                 <Card key={section.key}>
                   <CardHeader title={section.title} description={section.description} actions={<SectionIcon>{section.icon}</SectionIcon>} />
                   <div className="p-5">
-                    <FormFields fields={[{ ...section.field, label: "" }]} values={values} onChange={setValues} />
+                    {section.key === "socials" ? (
+                      <SocialLinks value={(values.socials as Values[]) ?? []} onChange={(socials) => setValues({ ...values, socials })} />
+                    ) : (
+                      <FormFields fields={[{ ...section.field, label: "" }]} values={values} onChange={setValues} />
+                    )}
                   </div>
                 </Card>
               ))}
@@ -365,7 +380,17 @@ function Preview({ values }: { values: Values }) {
           {socials.length ? (
             <span className="flex flex-wrap gap-1.5 pt-0.5">
               {socials.map((s) => (
-                <Badge key={String(s.platform)}>{PLATFORMS.find((p) => p.value === s.platform)?.label ?? String(s.platform)}</Badge>
+                <a
+                  key={String(s.platform)}
+                  href={String(s.url)}
+                  target="_blank"
+                  rel="noreferrer"
+                  title={`${socialPlatform(s.platform)?.label ?? String(s.platform)}: ${String(s.url)}`}
+                  className="flex size-8 items-center justify-center rounded-full text-white transition hover:-translate-y-0.5 hover:shadow-md"
+                  style={{ backgroundColor: socialPlatform(s.platform)?.color ?? "#64748b" }}
+                >
+                  <SocialIcon platform={s.platform as SocialPlatform} className="size-4" />
+                </a>
               ))}
             </span>
           ) : (

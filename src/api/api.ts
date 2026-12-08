@@ -10,6 +10,16 @@ import type { UploadFolder } from "../lib/types";
 const BASE_URL = (String(import.meta.env.VITE_API_BASE_URL ?? "").trim() || "/mec-api").replace(/\/+$/, "");
 export const CLIENT_URL: string | undefined = String(import.meta.env.VITE_API_CUSTOMER_BASE_URL ?? "").trim() || (import.meta.env.DEV ? "http://localhost:3000" : undefined);
 
+/**
+ * Image URL as the admin can load it. Uploads are absolute URLs; a site path such as
+ * "/assets/careers/team.jpg" is a file on the website, so it is loaded from CLIENT_URL.
+ */
+export function siteAsset(src: string | null | undefined): string | undefined {
+  if (!src) return undefined;
+  if (!src.startsWith("/") || src.startsWith("//") || !CLIENT_URL) return src;
+  return CLIENT_URL.replace(/\/+$/, "") + src;
+}
+
 export type Query = Record<string, string | number | boolean | null | undefined>;
 
 export class ApiError extends Error {

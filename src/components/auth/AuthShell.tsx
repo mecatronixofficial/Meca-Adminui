@@ -1,6 +1,6 @@
 import { useEffect, useState, type ReactNode } from "react";
 import { motion, MotionConfig } from "motion/react";
-import { ArrowUpRight, FolderKanban, Inbox, Newspaper, ReceiptText, ShieldCheck } from "lucide-react";
+import { ArrowUpRight, BriefcaseBusiness, FolderKanban, Inbox, Newspaper, ShieldCheck } from "lucide-react";
 import logo from "../../assets/logos/mecatronix-logo.webp";
 import { CLIENT_URL } from "../../api/api";
 import { cn } from "../../lib/cn";
@@ -12,8 +12,8 @@ const ease = [0.16, 1, 0.3, 1] as const;
 
 const modules = [
   { icon: Inbox, title: "Enquiries", caption: "Leads & follow-ups" },
-  { icon: ReceiptText, title: "Invoices & quotes", caption: "Billing & vouchers" },
-  { icon: FolderKanban, title: "Projects & work", caption: "Portfolio" },
+  { icon: FolderKanban, title: "Our works", caption: "Case studies & clients" },
+  { icon: BriefcaseBusiness, title: "Careers", caption: "Roles & applications" },
   { icon: Newspaper, title: "Blogs & banners", caption: "Website content" },
 ];
 

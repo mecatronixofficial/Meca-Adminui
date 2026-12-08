@@ -1,13 +1,18 @@
 import { ArrowUpRight, Cpu, RotateCcw, Save } from "lucide-react";
 import { useState, type FormEvent } from "react";
+import { useSearchParams } from "react-router-dom";
 import { api, CLIENT_URL, useApiData } from "../../api/api";
+import { useSession } from "../../components/layout/session";
 import { buttonClass } from "../../components/ui/button-class";
 import { useFeedback } from "../../components/ui/feedback-context";
 import { toPayload, toValues, validate, type FieldDef, type Values } from "../../components/ui/fields";
 import { FormFields } from "../../components/ui/FormFields";
 import { Alert, Badge, Button, Card, CardHeader, ErrorState, PageHeader, Spinner } from "../../components/ui/ui";
 import { formatDateTime, timeAgo } from "../../lib/format";
+import { canUse } from "../../lib/pages";
 import { useUnsavedChanges } from "../../lib/useUnsavedChanges";
+import MecaBoard from "../meca-board/MecaBoard";
+import { TechTabs } from "./TechTabs";
 
 /* The website's "Technology" list: home page, hero and About page. */
 
@@ -52,7 +57,15 @@ function problems(values: Values): string | null {
   return null;
 }
 
-export default function TechStackPage() {
+/** Technology: the tech stack and the MECA robot board, as two tabs (each needs its own page access). */
+export default function TechPage() {
+  const { user } = useSession();
+  const [params] = useSearchParams();
+  const showBoard = canUse(user, "meca-board") && (params.get("tab") === "meca-board" || !canUse(user, "tech"));
+  return showBoard ? <MecaBoard /> : <TechStackPage />;
+}
+
+function TechStackPage() {
   const { toast, confirm } = useFeedback();
   const source = useApiData<TechStack>("settings/tech");
   const [values, setValues] = useState<Values | null>(null);
@@ -118,6 +131,8 @@ export default function TechStackPage() {
           </>
         }
       />
+
+      <TechTabs active="tech" />
 
       {source.error && !values ? (
         <Card>

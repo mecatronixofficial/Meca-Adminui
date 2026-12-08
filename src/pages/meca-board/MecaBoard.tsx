@@ -4,10 +4,12 @@ import { api, useApiData } from "../../api/api";
 import { useFeedback } from "../../components/ui/feedback-context";
 import { Alert, Button, Card, CardHeader, ErrorState, Field, Input, PageHeader, Spinner, Switch } from "../../components/ui/ui";
 import { useUnsavedChanges } from "../../lib/useUnsavedChanges";
+import { TechTabs } from "../tech/TechTabs";
 
 interface Board { enabled: boolean; text: string; highlight: string; link: string; interval_minutes: number }
 const SAFE_LINK = /^(\/(?!\/)[\w\-./?=&#%~]*|https?:\/\/[^\s]+)$/;
 
+/** The message the MECA robot holds up on the website; the MECA robot board tab of Technology. */
 export default function MecaBoard() {
   const source = useApiData<Board>("settings/meca-board");
   const [board, setBoard] = useState<Board | null>(null);
@@ -38,13 +40,19 @@ export default function MecaBoard() {
     } catch (failure) { setError((failure as Error).message); }
     finally { setBusy(false); }
   }
-  if (source.loading && !board) return <Spinner />;
-  if (source.error && !board) return <ErrorState message={source.error} onRetry={source.reload} />;
-  if (!board) return <ErrorState message="The robot board could not be loaded." onRetry={source.reload} />;
+  const header = (
+    <>
+      <PageHeader title="Technology" eyebrow="Website" description="Choose the message MECA holds up when visitors open your website." />
+      <TechTabs active="meca-board" />
+    </>
+  );
+  if (source.loading && !board) return <>{header}<Spinner /></>;
+  if (source.error && !board) return <>{header}<ErrorState message={source.error} onRetry={source.reload} /></>;
+  if (!board) return <>{header}<ErrorState message="The robot board could not be loaded." onRetry={source.reload} /></>;
   const at = board.highlight ? board.text.toLowerCase().indexOf(board.highlight.toLowerCase()) : -1;
   const update = (patch: Partial<Board>) => setBoard({ ...board, ...patch });
   return <>
-    <PageHeader title="MECA robot board" eyebrow="Website" description="Choose the message MECA holds up when visitors open your website." />
+    {header}
     <form onSubmit={save} className="grid gap-6 lg:grid-cols-[1fr_20rem]">
       <Card>
         <CardHeader title="Board settings" description="Saved changes appear on the website within a minute." />

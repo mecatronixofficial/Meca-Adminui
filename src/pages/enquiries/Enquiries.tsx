@@ -10,8 +10,20 @@ import { ResourcePage, type ResourceConfig } from "../../components/ui/ResourceP
 import { Badge, Button, Detail, ErrorState, IconButton, Spinner, Stack } from "../../components/ui/ui";
 import { dialDigits, formatDateTime, timeAgo } from "../../lib/format";
 import type { Enquiry } from "../../lib/types";
+import { canUse } from "../../lib/pages";
+import Previews from "../previews/Previews";
+import { EnquiriesTabs } from "./EnquiriesTabs";
 
+/** Enquiries: contact form messages and website preview leads, as two tabs (each needs its own page access). */
 export default function Enquiries() {
+  const { user } = useSession();
+  const [params] = useSearchParams();
+  const showPreviews = canUse(user, "previews") && (params.get("tab") === "previews" || !canUse(user, "enquiries"));
+  return showPreviews ? <Previews /> : <ContactEnquiries />;
+}
+
+/** Messages from the website contact form. */
+function ContactEnquiries() {
   const [params, setParams] = useSearchParams();
   const { toast } = useFeedback();
   const { refreshCounts } = useSession();
@@ -36,6 +48,7 @@ export default function Enquiries() {
 
   const config: ResourceConfig<Enquiry> = {
     title: "Enquiries",
+    tabs: <EnquiriesTabs active="enquiries" refreshKey={refreshKey} />,
     noun: "enquiry",
     description: "Messages from the website contact form. Opening one marks it as read.",
     listPath: "enquiry/getall",

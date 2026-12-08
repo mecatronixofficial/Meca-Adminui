@@ -2,6 +2,7 @@ import { Handshake } from "lucide-react";
 import { ResourcePage, type ResourceConfig } from "../../components/ui/ResourcePage";
 import { Badge, Stack, Thumb } from "../../components/ui/ui";
 import type { Client } from "../../lib/types";
+import { WorksTabs } from "../works/WorksTabs";
 
 const config: ResourceConfig<Client> = {
   title: "Clients",
@@ -12,9 +13,10 @@ const config: ResourceConfig<Client> = {
   updatePath: (row) => `clients/edit_client/${row.id}`,
   deletePath: (row) => `clients/delete_client/${row.id}`,
   label: (row) => row.client_name,
+  tabs: <WorksTabs active="clients" />,
   formSize: "xl",
   emptyIcon: <Handshake aria-hidden />,
-  emptyHint: "Add a client before creating projects for them.",
+  emptyHint: "Add a client, then link it to a work in Our works.",
   searchPlaceholder: "Search client name",
   fields: [
     { name: "client_name", label: "Client name", type: "text", required: true, wide: true },

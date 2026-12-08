@@ -1,6 +1,6 @@
 import { ArrowDown, ArrowUp, ImagePlus, LoaderCircle, Plus, Trash2, Upload } from "lucide-react";
 import { createContext, useContext, useId, useRef, useState, type DragEvent } from "react";
-import { uploadFile } from "../../api/api";
+import { siteAsset, uploadFile } from "../../api/api";
 import { cn } from "../../lib/cn";
 import type { UploadFolder } from "../../lib/types";
 import { useFeedback } from "./feedback-context";
@@ -217,7 +217,7 @@ function ImageInput({ id, folder, value, onChange }: { id: string; folder: Uploa
         aria-label={value ? "Replace image" : "Upload image"}
         disabled={busy}
       >
-        {busy ? <LoaderCircle className="size-5 animate-spin" /> : value ? <img src={value} alt="" className="size-full object-cover" /> : <ImagePlus className="size-6" />}
+        {busy ? <LoaderCircle className="size-5 animate-spin" /> : value ? <img src={siteAsset(value)} alt="" className="size-full object-cover" /> : <ImagePlus className="size-6" />}
       </button>
       <div className="flex min-w-0 flex-col gap-2">
         <div className="flex flex-wrap gap-2">
@@ -267,7 +267,7 @@ function ImagesInput({ id, folder, value, onChange }: { id: string; folder: Uplo
     <div className="grid grid-cols-3 gap-3 sm:grid-cols-5">
       {value.map((url, index) => (
         <div key={url + index} className="group relative aspect-square overflow-hidden rounded-xl border border-line bg-paper">
-          <img src={url} alt={`Image ${index + 1}`} className="size-full object-cover" />
+          <img src={siteAsset(url)} alt={`Image ${index + 1}`} className="size-full object-cover" />
           {index === 0 && <span className="absolute top-1.5 left-1.5 rounded-md bg-ink/80 px-1.5 py-0.5 text-[10px] font-medium text-white">Cover</span>}
           <div className="absolute inset-x-1.5 bottom-1.5 flex justify-end gap-1 opacity-100 transition-opacity sm:opacity-0 sm:group-focus-within:opacity-100 sm:group-hover:opacity-100">
             {index > 0 && (

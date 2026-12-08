@@ -47,15 +47,17 @@ export interface ResourceConfig<T extends { id: string }> {
   filters?: { name: string; label: string; options: Option[] }[];
   searchPlaceholder?: string;
   rowActions?: (row: T, ctx: RowContext) => ReactNode;
-  /** Extra content under the form fields, e.g. live invoice totals. */
+  /** Extra content under the form fields, e.g. a live preview. */
   formExtra?: (values: Values) => ReactNode;
   formSize?: "md" | "lg" | "xl";
-  /** Asked before a create is sent (e.g. vouchers email every subscriber). */
+  /** Asked before a create is sent (e.g. when saving emails people). */
   confirmCreate?: { title: string; message: string; confirmLabel: string };
   createLabel?: string;
   emptyHint?: string;
   emptyIcon?: ReactNode;
   headerActions?: ReactNode;
+  /** Shown between the page header and the list, e.g. tabs between related lists. */
+  tabs?: ReactNode;
   /** Called after a successful create, update or delete. */
   onChange?: () => void;
 }
@@ -193,6 +195,8 @@ export function ResourcePage<T extends { id: string }>({ config, refreshKey = 0 
           )
         }
       />
+
+      {config.tabs}
 
       <Card className="overflow-hidden">
         <div className="flex flex-col gap-3 border-b border-line p-4 sm:flex-row sm:flex-wrap sm:items-center">
