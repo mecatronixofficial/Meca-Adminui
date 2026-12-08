@@ -124,15 +124,13 @@ export default function AdminShell() {
   }, [toLogin, toast]);
 
   const refreshCounts = useCallback(() => {
-    Promise.all([
-      api<DashboardStats>("dash/all"),
-      // New job applications; 0 until the API has the applications module
-      api<{ new: number }>("job-application/count").then(({ data }) => data.new, () => 0),
-    ]).then(
-      ([{ data }, applications]) =>
-        setCounts({ enquiries: data.enquiries.unopened, reviews: data.reviews.unverified, previews: data.previews?.uncontacted ?? 0, applications }),
-      () => undefined,
-    );
+    api<DashboardStats>("dash/all")
+      .then(async ({ data }) => {
+        // New job applications come with the stats; an older API only has the separate count (0 without the module)
+        const applications = data.applications?.new ?? (await api<{ new: number }>("job-application/count").then(({ data }) => data.new, () => 0));
+        setCounts({ enquiries: data.enquiries.unopened, reviews: data.reviews.unverified, previews: data.previews?.uncontacted ?? 0, applications });
+      })
+      .catch(() => undefined);
   }, []);
 
   // Badge counts follow navigation, so reading an enquiry updates them

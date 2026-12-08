@@ -249,6 +249,12 @@ export interface DashboardStats {
   admins: Split<"superadmin", "admin">;
   /** Present once the API has the website-previews module. */
   previews?: Split<"contacted", "uncontacted">;
+  /** Job openings shown on the Careers page vs. hidden. Present once the API counts careers. */
+  careers?: Split<"active", "hidden">;
+  /** Job applications with status "new" vs. the rest. */
+  applications?: Split<"new", "reviewed">;
+  /** Team members shown on the website vs. hidden. */
+  team?: Split<"active", "hidden">;
 }
 
 /** Folders the upload endpoint accepts (img/upload). */
