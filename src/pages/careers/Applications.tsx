@@ -7,20 +7,11 @@ import { buttonClass } from "../../components/ui/button-class";
 import { useFeedback } from "../../components/ui/feedback-context";
 import { Modal } from "../../components/ui/Modal";
 import { ResourcePage, type ResourceConfig } from "../../components/ui/ResourcePage";
-import { Badge, Button, Detail, ErrorState, IconButton, Select, Spinner, Stack, Textarea, type Tone } from "../../components/ui/ui";
+import { Badge, Button, Detail, ErrorState, IconButton, Select, Spinner, Stack, Textarea } from "../../components/ui/ui";
 import { dialDigits, formatDateTime, timeAgo } from "../../lib/format";
+import { APPLICATION_STATUSES as STATUSES, statusOf } from "../../lib/applications";
 import type { ApplicationStatus, JobApplication, JobOpening } from "../../lib/types";
 import { CareersTabs } from "./CareersTabs";
-
-const STATUSES: { value: ApplicationStatus; label: string; tone: Tone }[] = [
-  { value: "new", label: "New", tone: "accent" },
-  { value: "reviewing", label: "Reviewing", tone: "info" },
-  { value: "shortlisted", label: "Shortlisted", tone: "warning" },
-  { value: "hired", label: "Hired", tone: "success" },
-  { value: "rejected", label: "Not selected", tone: "neutral" },
-];
-
-const statusOf = (value: ApplicationStatus) => STATUSES.find((s) => s.value === value) ?? STATUSES[0];
 
 function StatusBadge({ status }: { status: ApplicationStatus }) {
   const s = statusOf(status);
