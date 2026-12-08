@@ -26,7 +26,25 @@ export interface Admin extends Entity {
   phone: string;
   img?: string | null;
   role: Role;
+  /** Pages this admin may use; null or missing means every page. Superadmins always have every page. */
+  permissions?: AdminPage[] | null;
 }
+
+export type AdminPage =
+  | "enquiries"
+  | "applications"
+  | "previews"
+  | "reviews"
+  | "subscribers"
+  | "banners"
+  | "blogs"
+  | "projects"
+  | "meca-board"
+  | "tech"
+  | "clients"
+  | "team"
+  | "careers"
+  | "contact";
 
 export interface Enquiry extends Entity {
   name: string;
@@ -77,14 +95,56 @@ export interface Client extends Entity {
   is_active: boolean;
 }
 
+/** One case-study section on a work's page. */
+export interface ProjectSection {
+  heading: string;
+  details: string;
+  img?: string;
+}
+
+/** A client work on the website ("Our works"): details, case study and media in one record. */
+export interface WorkScreenshot {
+  src: string;
+  alt: string;
+}
+
+export interface WorkVideo {
+  src: string;
+  title: string;
+  poster?: string;
+}
+
+export interface WorkSection {
+  heading: string;
+  details: string;
+  img?: string;
+}
+
+/** A client work on the website (Our works): details, case study and media in one record. */
 export interface Project extends Entity {
   project_name: string;
+  /** Website address: /work/<slug>. */
+  slug: string;
+  /** Card image; the API keeps it in step with the first screenshot. */
   project_image: string;
   short_description: string;
   project_url: string;
-  client_id: string;
+  client_id?: string | null;
   work_id?: string | null;
   is_active: boolean;
+  industry: string;
+  industry_key: string;
+  services: string[];
+  overview: string;
+  challenge: string;
+  solution: string;
+  results: string[];
+  scope: string[];
+  stack: string[];
+  sections: WorkSection[];
+  position: number;
+  images: WorkScreenshot[];
+  videos: WorkVideo[];
   client?: { id: string; client_name: string } | null;
   work?: { id: string; title: string } | null;
 }
@@ -102,6 +162,11 @@ export interface Blog extends Entity {
   blog_images: string[];
   short_description: string;
   blog_descriptions: { heading?: string; content?: string; image?: string }[];
+  /** Website category; "" shows as "From the team". */
+  category: string;
+  /** Related website service slug, or "". */
+  service: string;
+  is_featured: boolean;
   is_active: boolean;
 }
 
@@ -131,31 +196,43 @@ export interface TeamMember extends Entity {
   is_active: boolean;
 }
 
-export type InvoiceStatus = "draft" | "bill_generated" | "sent" | "paid" | "cancelled";
-
-export interface Invoice extends Entity {
-  invoiceNo: string;
-  invoiceDate: string;
-  dueDate?: string | null;
-  clientName: string;
-  clientEmail: string;
-  clientPhone: string;
-  items: { desc: string; qty: number; rate: number; amount: number }[];
-  pageCount: number;
-  subtotal: number;
-  total: number;
-  status: InvoiceStatus;
-  billGeneratedAt?: string | null;
-  sentAt?: string | null;
-  sentBy: { email: boolean; whatsapp: boolean };
-  notes: string;
+/** An open role on the website's Careers page. */
+export interface JobOpening extends Entity {
+  title: string;
+  team: string;
+  /** e.g. "Full-time". */
+  type: string;
+  location: string;
+  experience: string;
+  image: string | null;
+  summary: string;
+  responsibilities: string[];
+  requirements: string[];
+  nice_to_have: string[];
+  position: number;
+  is_active: boolean;
 }
 
-export interface Voucher extends Entity {
-  title: string;
-  img: string[];
-  heading: string[];
-  msg: string[];
+export type ApplicationStatus = "new" | "reviewing" | "shortlisted" | "rejected" | "hired";
+
+/** A job application from the website's Careers page. */
+export interface JobApplication extends Entity {
+  /** Null for a general application (or once the role is deleted). */
+  job_opening_id: string | null;
+  role_title: string;
+  name: string;
+  email: string;
+  phone: string;
+  city: string;
+  experience: string;
+  notice_period: string;
+  portfolio_url: string;
+  /** Uploaded PDF, or null when they didn't attach one. */
+  resume_url: string | null;
+  cover_letter: string;
+  status: ApplicationStatus;
+  /** Internal notes; never shown to the applicant. */
+  notes: string;
 }
 
 type Split<Y extends string, N extends string> = Record<Y | N | "total", number>;
@@ -175,9 +252,29 @@ export interface DashboardStats {
 }
 
 /** Folders the upload endpoint accepts (img/upload). */
-export type UploadFolder = "uploads" | "admins" | "banners" | "blogs" | "clients" | "projects" | "works" | "vouchers" | "invoices" | "previews" | "team";
+export type UploadFolder = "uploads" | "admins" | "banners" | "blogs" | "clients" | "projects" | "works" | "previews" | "team" | "careers";
 
-export type SocialPlatform = "linkedin" | "instagram" | "facebook" | "youtube" | "github" | "twitter";
+export type SocialPlatform =
+  | "linkedin"
+  | "instagram"
+  | "facebook"
+  | "youtube"
+  | "whatsapp"
+  | "twitter"
+  | "github"
+  | "telegram"
+  | "threads"
+  | "pinterest"
+  | "tiktok"
+  | "snapchat"
+  | "discord"
+  | "reddit"
+  | "medium"
+  | "behance"
+  | "dribbble"
+  | "vimeo"
+  | "spotify"
+  | "quora";
 
 /** Website contact details (settings/contact). The first email, phone and address are primary. */
 export interface ContactSettings {

@@ -1,12 +1,16 @@
 import { BadgeCheck, CircleSlash, MessageSquareQuote, Star } from "lucide-react";
 import { useState } from "react";
+import { useSearchParams } from "react-router-dom";
 import { api } from "../../api/api";
 import { useSession } from "../../components/layout/session";
 import { useFeedback } from "../../components/ui/feedback-context";
 import { ResourcePage, type ResourceConfig } from "../../components/ui/ResourcePage";
 import { Badge, IconButton, Stack } from "../../components/ui/ui";
 import { formatDate } from "../../lib/format";
+import { canUse } from "../../lib/pages";
 import type { Review } from "../../lib/types";
+import Subscribers from "../subscribers/Subscribers";
+import { ReviewsTabs } from "./ReviewsTabs";
 
 function Stars({ value }: { value: number }) {
   return (
@@ -18,7 +22,15 @@ function Stars({ value }: { value: number }) {
   );
 }
 
+/** Reviews: client testimonials and newsletter subscribers, as two tabs (each needs its own page access). */
 export default function Reviews() {
+  const { user } = useSession();
+  const [params] = useSearchParams();
+  const showSubscribers = canUse(user, "subscribers") && (params.get("tab") === "subscribers" || !canUse(user, "reviews"));
+  return showSubscribers ? <Subscribers /> : <ReviewList />;
+}
+
+function ReviewList() {
   const { toast } = useFeedback();
   const { refreshCounts } = useSession();
   const [refreshKey, setRefreshKey] = useState(0);
@@ -36,6 +48,7 @@ export default function Reviews() {
 
   const config: ResourceConfig<Review> = {
     title: "Reviews",
+    tabs: <ReviewsTabs active="reviews" refreshKey={refreshKey} />,
     noun: "review",
     description: "Client testimonials. Only verified reviews appear on the website.",
     listPath: "review/all",

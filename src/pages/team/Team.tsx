@@ -5,9 +5,12 @@ import { ResourcePage, type ResourceConfig } from "../../components/ui/ResourceP
 import { Badge, Stack, Thumb } from "../../components/ui/ui";
 import type { Values } from "../../components/ui/fields";
 import type { TeamMember } from "../../lib/types";
+import { ContactTabs } from "../contact/ContactTabs";
 
 const config: ResourceConfig<TeamMember> = {
-  title: "Team & founders",
+  title: "Contact details",
+  tabs: <ContactTabs active="team" />,
+  searchPlaceholder: "Search team members",
   noun: "team member",
   description: "Manage the people shown on the About page. Hidden people stay in this list so you can publish them later.",
   listPath: "team/all",
@@ -61,6 +64,7 @@ const config: ResourceConfig<TeamMember> = {
   ],
 };
 
+/** Team members and founders; the Team & founders tab of Contact details. */
 export default function Team() {
   return <ResourcePage config={config} />;
 }

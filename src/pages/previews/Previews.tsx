@@ -13,6 +13,7 @@ import type { SitePreview } from "../../lib/types";
 import { ScaledFrame } from "./site/ScaledFrame";
 import { SiteTemplate } from "./site/SiteTemplate";
 import { TEMPLATES, getTemplate } from "./site/templates";
+import { EnquiriesTabs } from "../enquiries/EnquiriesTabs";
 
 /** Public link to the visitor's full website preview on the main site. */
 const previewUrl = (id: string) => (CLIENT_URL ? `${CLIENT_URL.replace(/\/+$/, "")}/preview/${id}` : null);
@@ -22,6 +23,7 @@ const industryName = (slug: string) => getTemplate(slug)?.short ?? slug;
  * Leads from "Preview your own website" on the public site: who they are, their brand,
  * and the website they generated, rendered live from the same templates.
  */
+/** The Website previews tab of Enquiries. */
 export default function Previews() {
   const [params, setParams] = useSearchParams();
   const { toast } = useFeedback();
@@ -46,7 +48,8 @@ export default function Previews() {
   };
 
   const config: ResourceConfig<SitePreview> = {
-    title: "Website previews",
+    title: "Enquiries",
+    tabs: <EnquiriesTabs active="previews" refreshKey={refreshKey} />,
     noun: "preview",
     description: "Visitors who generated a preview of their own website on the main site. Each one is a warm lead: follow up while they're interested.",
     listPath: "previews/getall",

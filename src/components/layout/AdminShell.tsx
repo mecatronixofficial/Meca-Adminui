@@ -1,94 +1,47 @@
-import {
-  UsersRound,
-  Bot,
-  Cpu,
-  Images,
-  ArrowUpRight,
-  BadgePercent,
-  Contact,
-  FileSignature,
-  FileText,
-  FolderKanban,
-  GalleryHorizontalEnd,
-  Handshake,
-  LayoutDashboard,
-  LogOut,
-  Mail,
-  MonitorSmartphone,
-  Menu,
-  MessageSquareQuote,
-  Newspaper,
-  Receipt,
-  ShieldCheck,
-  UserRound,
-  Wrench,
-  X,
-  type LucideIcon,
-} from "lucide-react";
+import { ArrowUpRight, LayoutDashboard, LogOut, Menu, UserRound, X, type LucideIcon } from "lucide-react";
 import { Suspense, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { Link, NavLink, Outlet, useLocation, useNavigate } from "react-router-dom";
 import { api, ApiError, CLIENT_URL, UNAUTHORIZED_EVENT } from "../../api/api";
 import ErrorPage from "../feedback/ErrorPage";
 import logo from "../../assets/logos/mecatronix-logo.webp";
 import { cn } from "../../lib/cn";
-import type { Admin, DashboardStats } from "../../lib/types";
+import { ADMIN_PAGES, canUse, PAGE_SECTIONS } from "../../lib/pages";
+import type { Admin, AdminPage, DashboardStats } from "../../lib/types";
 import { useFeedback } from "../ui/feedback-context";
 import { Avatar, Spinner } from "../ui/ui";
 import { SessionContext, type Session } from "./session";
 
-type Counts = { enquiries: number; reviews: number; previews: number };
+type Counts = { enquiries: number; reviews: number; previews: number; applications: number };
 
 interface NavItem {
   to: string;
   label: string;
   icon: LucideIcon;
-  superadmin?: boolean;
-  count?: keyof Counts;
+  /** Page access needed to see the item (any of them); none means everyone. */
+  pages?: AdminPage[];
 }
 
 const ROOT = "/mec-admin";
 
+/** Pages with a "needs attention" badge. A sidebar item adds up the badges of its own page and its tabs. */
+const COUNTS: Partial<Record<AdminPage, keyof Counts>> = { enquiries: "enquiries", previews: "previews", reviews: "reviews", applications: "applications" };
+
 const NAV: { heading: string; items: NavItem[] }[] = [
   { heading: "Overview", items: [{ to: ROOT, label: "Dashboard", icon: LayoutDashboard }] },
-  {
-    heading: "Inbox",
-    items: [
-      { to: `${ROOT}/enquiries`, label: "Enquiries", icon: Mail, count: "enquiries" },
-      { to: `${ROOT}/previews`, label: "Website previews", icon: MonitorSmartphone, count: "previews" },
-      { to: `${ROOT}/reviews`, label: "Reviews", icon: MessageSquareQuote, count: "reviews" },
-      { to: `${ROOT}/subscribers`, label: "Subscribers", icon: Newspaper },
-    ],
-  },
-  {
-    heading: "Website",
-    items: [
-      { to: `${ROOT}/banners`, label: "Banners", icon: GalleryHorizontalEnd },
-      { to: `${ROOT}/blogs`, label: "Blogs", icon: FileText },
-      { to: `${ROOT}/work`, label: "Works", icon: Wrench },
-      { to: `${ROOT}/project`, label: "Projects", icon: FolderKanban },
-      { to: `${ROOT}/project-media`, label: "Work details & media", icon: Images },
-      { to: `${ROOT}/meca-board`, label: "MECA robot board", icon: Bot },
-      { to: `${ROOT}/tech`, label: "Technology", icon: Cpu },
-      { to: `${ROOT}/clients`, label: "Clients", icon: Handshake },
-      { to: `${ROOT}/team`, label: "Team & founders", icon: UsersRound },
-      { to: `${ROOT}/contact`, label: "Contact details", icon: Contact },
-    ],
-  },
-  {
-    heading: "Business",
-    items: [
-      { to: `${ROOT}/invoice`, label: "Invoices", icon: Receipt },
-      { to: `${ROOT}/quotation`, label: "Quotations", icon: FileSignature },
-      { to: `${ROOT}/voucher`, label: "Vouchers", icon: BadgePercent },
-    ],
-  },
-  {
-    heading: "Settings",
-    items: [
-      { to: `${ROOT}/admin`, label: "Admins", icon: ShieldCheck, superadmin: true },
-      { to: `${ROOT}/account`, label: "My account", icon: UserRound },
-    ],
-  },
+  ...PAGE_SECTIONS.map((section) => ({
+    heading: section,
+    items: ADMIN_PAGES.filter((page) => page.section === section && !page.tabOf).map((page) => {
+      // Pages shown as tabs (applications in Careers, website previews in Enquiries, subscribers in Reviews, team in Contact details, robot board in Technology) open from their parent's sidebar item.
+      const tabs = ADMIN_PAGES.filter((tab) => tab.tabOf === page.key).map((tab) => tab.key);
+      return {
+        to: `${ROOT}/${page.path}`,
+        label: page.label,
+        icon: page.icon,
+        pages: [page.key, ...tabs],
+      };
+    }),
+  })),
+  { heading: "Settings", items: [{ to: `${ROOT}/account`, label: "My account", icon: UserRound }] },
 ];
 
 function Wordmark({ compact }: { compact?: boolean }) {
@@ -171,8 +124,13 @@ export default function AdminShell() {
   }, [toLogin, toast]);
 
   const refreshCounts = useCallback(() => {
-    api<DashboardStats>("dash/all").then(
-      ({ data }) => setCounts({ enquiries: data.enquiries.unopened, reviews: data.reviews.unverified, previews: data.previews?.uncontacted ?? 0 }),
+    Promise.all([
+      api<DashboardStats>("dash/all"),
+      // New job applications; 0 until the API has the applications module
+      api<{ new: number }>("job-application/count").then(({ data }) => data.new, () => 0),
+    ]).then(
+      ([{ data }, applications]) =>
+        setCounts({ enquiries: data.enquiries.unopened, reviews: data.reviews.unverified, previews: data.previews?.uncontacted ?? 0, applications }),
       () => undefined,
     );
   }, []);
@@ -193,6 +151,13 @@ export default function AdminShell() {
   if (sessionError !== null && !user) return <ErrorPage statusCode={sessionError} />;
   if (!session || !user) return <Spinner label="Checking your session" className="min-h-dvh bg-paper" />;
 
+  /** Sum of the badge counts for the pages (and tabs) of a sidebar item that this admin can use. */
+  const badgeFor = (pages?: AdminPage[]) =>
+    (pages ?? []).reduce((sum, page) => {
+      const key = COUNTS[page];
+      return key && counts && canUse(user, page) ? sum + counts[key] : sum;
+    }, 0);
+
   const sidebar = (
     <nav aria-label="Admin" className="flex h-full flex-col">
       <div className="px-5 pt-5 pb-6">
@@ -200,14 +165,14 @@ export default function AdminShell() {
       </div>
       <div className="scrollbar-thin flex-1 overflow-y-auto px-3 pb-4">
         {NAV.map((group) => {
-          const items = group.items.filter((item) => !item.superadmin || user.role === "superadmin");
+          const items = group.items.filter((item) => !item.pages || item.pages.some((page) => canUse(user, page)));
           if (!items.length) return null;
           return (
             <div key={group.heading} className="mb-5">
               <p className="mb-1.5 px-3 font-mono text-[10px] tracking-[0.16em] text-muted uppercase">{group.heading}</p>
               <ul className="flex flex-col gap-0.5">
-                {items.map(({ to, label, icon: Icon, count }) => {
-                  const value = count && counts ? counts[count] : 0;
+                {items.map(({ to, label, icon: Icon, pages }) => {
+                  const value = badgeFor(pages);
                   return (
                     <li key={to}>
                       <NavLink
@@ -298,7 +263,7 @@ export default function AdminShell() {
             className="relative rounded-lg p-2 text-ink hover:bg-paper"
           >
             <Menu className="size-5" />
-            {!!counts && counts.enquiries + counts.reviews + counts.previews > 0 && <span aria-hidden className="absolute top-1.5 right-1.5 size-2 rounded-full bg-accent" />}
+            {!!counts && NAV.some((group) => group.items.some((item) => badgeFor(item.pages) > 0)) && <span aria-hidden className="absolute top-1.5 right-1.5 size-2 rounded-full bg-accent" />}
           </button>
         </div>
 

@@ -9,6 +9,7 @@ import {
   type SelectHTMLAttributes,
   type TextareaHTMLAttributes,
 } from "react";
+import { siteAsset } from "../../api/api";
 import { cn } from "../../lib/cn";
 import type { PageMeta } from "../../lib/types";
 import { buttonClass, type ButtonVariant } from "./button-class";
@@ -358,7 +359,7 @@ export function Pagination({ meta, onPage }: { meta: PageMeta; onPage: (page: nu
 export function Thumb({ src, alt = "", className }: { src?: string | null; alt?: string; className?: string }) {
   return (
     <span className={cn("flex size-10 shrink-0 items-center justify-center overflow-hidden rounded-lg border border-line bg-paper", className)}>
-      {src ? <img src={src} alt={alt} loading="lazy" className="size-full object-cover" /> : null}
+      {src ? <img src={siteAsset(src)} alt={alt} loading="lazy" className="size-full object-cover" /> : null}
     </span>
   );
 }

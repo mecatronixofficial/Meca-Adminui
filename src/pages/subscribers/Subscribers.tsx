@@ -7,9 +7,11 @@ import { cn } from "../../lib/cn";
 import { csvCell } from "../../lib/csv";
 import { formatDateTime, timeAgo } from "../../lib/format";
 import type { SubscriberStats } from "../../lib/types";
+import { ReviewsTabs } from "../reviews/ReviewsTabs";
 
 const PAGE_SIZE = 25;
 
+/** Newsletter subscribers; the Subscribers tab of Reviews. */
 export default function Subscribers() {
   const { toast, confirm } = useFeedback();
   const [page, setPage] = useState(1);
@@ -36,7 +38,7 @@ export default function Subscribers() {
     const ids = [...selected];
     const ok = await confirm({
       title: `Remove ${ids.length} subscriber${ids.length === 1 ? "" : "s"}?`,
-      message: "They will stop receiving the newsletter and voucher emails. This can't be undone.",
+      message: "They will stop receiving the newsletter. This can't be undone.",
       confirmLabel: "Remove",
     });
     if (!ok) return;
@@ -71,14 +73,16 @@ export default function Subscribers() {
   return (
     <>
       <PageHeader
-        title="Subscribers"
-        description="People signed up to the newsletter. Vouchers are emailed to everyone on this list."
+        title="Reviews"
+        description="People signed up to the newsletter on the website."
         actions={
           <Button variant="secondary" icon={<Download className="size-4" />} loading={exporting} onClick={exportCsv} disabled={!result?.total}>
             Export CSV
           </Button>
         }
       />
+
+      <ReviewsTabs active="subscribers" />
 
       {result && (
         <div className="mb-4 grid grid-cols-2 gap-3 sm:max-w-md">

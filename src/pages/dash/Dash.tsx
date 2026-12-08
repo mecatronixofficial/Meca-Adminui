@@ -1,6 +1,5 @@
 import {
   ArrowRight,
-  FileSignature,
   FileText,
   FolderKanban,
   GalleryHorizontalEnd,
@@ -9,9 +8,8 @@ import {
   MessageSquareQuote,
   MonitorSmartphone,
   Newspaper,
-  Receipt,
   ShieldCheck,
-  Wrench,
+  UserRound,
   type LucideIcon,
 } from "lucide-react";
 import { lazy, Suspense, useMemo, type ReactNode } from "react";
@@ -20,9 +18,9 @@ import { useApiData } from "../../api/api";
 import { useSession } from "../../components/layout/session";
 import { Badge, Card, CardHeader, ErrorState, PageHeader, SkeletonRows, Spinner, Stack } from "../../components/ui/ui";
 import { cn } from "../../lib/cn";
-import { formatMoney, timeAgo } from "../../lib/format";
-import type { DashboardStats, Enquiry, Invoice, Paginated, SubscriberStats } from "../../lib/types";
-import StatusBadge from "../invoice/StatusBadge";
+import { timeAgo } from "../../lib/format";
+import { canUse } from "../../lib/pages";
+import type { AdminPage, DashboardStats, Enquiry, Paginated, SubscriberStats } from "../../lib/types";
 import type { DayCount } from "./SignupsChart";
 
 // recharts is heavy: load it after the rest of the dashboard
@@ -52,9 +50,9 @@ function lastDays(stats: SubscriberStats | undefined): DayCount[] {
 export default function Dash() {
   const { user } = useSession();
   const stats = useApiData<DashboardStats>("dash/all");
-  const enquiries = useApiData<Paginated<Enquiry>>("enquiry/getall", { page: 1, limit: 6 });
-  const subscribers = useApiData<SubscriberStats>("news/get", { page: 1, limit: 1 });
-  const invoices = useApiData<Paginated<Invoice>>("invoice/all", { page: 1, limit: 5 });
+  const can = (page: AdminPage) => canUse(user, page);
+  const enquiries = useApiData<Paginated<Enquiry>>(can("enquiries") ? "enquiry/getall" : null, { page: 1, limit: 6 });
+  const subscribers = useApiData<SubscriberStats>(can("subscribers") ? "news/get" : null, { page: 1, limit: 1 });
   const s = stats.data;
 
   const days = useMemo(() => lastDays(subscribers.data), [subscribers.data]);
@@ -74,98 +72,110 @@ export default function Dash() {
       ) : (
         <>
           <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
-            <Attention
-              to={`${ROOT}/enquiries`}
-              icon={<Mail className="size-5" />}
-              value={s.enquiries.unopened}
-              label="Unread enquiries"
-              detail={`${s.enquiries.total} total`}
-              highlight={s.enquiries.unopened > 0}
-            />
-            <Attention
-              to={`${ROOT}/previews`}
-              icon={<MonitorSmartphone className="size-5" />}
-              value={s.previews?.uncontacted ?? 0}
-              label="New website previews"
-              detail={`${s.previews?.total ?? 0} total leads`}
-              highlight={(s.previews?.uncontacted ?? 0) > 0}
-            />
-            <Attention
-              to={`${ROOT}/reviews`}
-              icon={<MessageSquareQuote className="size-5" />}
-              value={s.reviews.unverified}
-              label="Reviews to verify"
-              detail={`${s.reviews.verified} published`}
-              highlight={s.reviews.unverified > 0}
-            />
-            <Attention
-              to={`${ROOT}/subscribers`}
-              icon={<Newspaper className="size-5" />}
-              value={s.subscribers}
-              label="Newsletter subscribers"
-              detail={subscribers.data ? `${weekSignups} new this week` : "…"}
-            />
+            {can("enquiries") && (
+              <Attention
+                to={`${ROOT}/enquiries`}
+                icon={<Mail className="size-5" />}
+                value={s.enquiries.unopened}
+                label="Unread enquiries"
+                detail={`${s.enquiries.total} total`}
+                highlight={s.enquiries.unopened > 0}
+              />
+            )}
+            {can("previews") && (
+              <Attention
+                to={`${ROOT}/enquiries?tab=previews`}
+                icon={<MonitorSmartphone className="size-5" />}
+                value={s.previews?.uncontacted ?? 0}
+                label="New website previews"
+                detail={`${s.previews?.total ?? 0} total leads`}
+                highlight={(s.previews?.uncontacted ?? 0) > 0}
+              />
+            )}
+            {can("reviews") && (
+              <Attention
+                to={`${ROOT}/reviews`}
+                icon={<MessageSquareQuote className="size-5" />}
+                value={s.reviews.unverified}
+                label="Reviews to verify"
+                detail={`${s.reviews.verified} published`}
+                highlight={s.reviews.unverified > 0}
+              />
+            )}
+            {can("subscribers") && (
+              <Attention
+                to={`${ROOT}/reviews?tab=subscribers`}
+                icon={<Newspaper className="size-5" />}
+                value={s.subscribers}
+                label="Newsletter subscribers"
+                detail={subscribers.data ? `${weekSignups} new this week` : "…"}
+              />
+            )}
           </div>
 
           <div className="mt-6 grid gap-6 lg:grid-cols-[1fr_320px]">
             <div className="flex min-w-0 flex-col gap-6">
-              <Card>
-                <CardHeader
-                  title="Newsletter sign-ups"
-                  description={`Last ${DAYS} days`}
-                  actions={
-                    <span className="text-right">
-                      <span className="block font-display text-2xl font-semibold text-ink tabular-nums">{subscribers.data ? monthSignups : "–"}</span>
-                    </span>
-                  }
-                />
-                <div className="px-3 pt-4 pb-3">
-                  {subscribers.error ? (
-                    <p className="py-10 text-center text-sm text-muted">{subscribers.error}</p>
-                  ) : !subscribers.data ? (
-                    <div className="h-44 animate-pulse rounded-xl bg-paper" />
-                  ) : (
-                    <Suspense fallback={<div className="h-44 animate-pulse rounded-xl bg-paper" />}>
-                      <SignupsChart data={days} />
-                    </Suspense>
-                  )}
-                </div>
-              </Card>
+              {can("subscribers") && (
+                <Card>
+                  <CardHeader
+                    title="Newsletter sign-ups"
+                    description={`Last ${DAYS} days`}
+                    actions={
+                      <span className="text-right">
+                        <span className="block font-display text-2xl font-semibold text-ink tabular-nums">{subscribers.data ? monthSignups : "–"}</span>
+                      </span>
+                    }
+                  />
+                  <div className="px-3 pt-4 pb-3">
+                    {subscribers.error ? (
+                      <p className="py-10 text-center text-sm text-muted">{subscribers.error}</p>
+                    ) : !subscribers.data ? (
+                      <div className="h-44 animate-pulse rounded-xl bg-paper" />
+                    ) : (
+                      <Suspense fallback={<div className="h-44 animate-pulse rounded-xl bg-paper" />}>
+                        <SignupsChart data={days} />
+                      </Suspense>
+                    )}
+                  </div>
+                </Card>
+              )}
 
-              <Card>
-                <CardHeader title="Latest enquiries" actions={<ViewAll to={`${ROOT}/enquiries`} />} />
-                {enquiries.error ? (
-                  <ErrorState message={enquiries.error} onRetry={enquiries.reload} />
-                ) : !enquiries.data ? (
-                  <SkeletonRows rows={4} />
-                ) : enquiries.data.items.length === 0 ? (
-                  <p className="px-5 py-10 text-center text-sm text-muted">No enquiries yet. They appear here when someone uses the contact form.</p>
-                ) : (
-                  <ul>
-                    {enquiries.data.items.map((e) => (
-                      <li key={e.id} className="border-b border-line last:border-0">
-                        <Link to={`${ROOT}/enquiries?open=${e.id}`} className="flex items-start gap-3 px-5 py-3.5 transition-colors hover:bg-paper/60">
-                          <span className={cn("mt-2 size-2 shrink-0 rounded-full", e.is_opened ? "bg-transparent" : "bg-accent")} aria-label={e.is_opened ? undefined : "Unread"} />
-                          <span className="min-w-0 flex-1">
-                            <Stack primary={e.name || e.email} secondary={e.message} />
-                          </span>
-                          <span className="shrink-0 text-xs text-muted">{timeAgo(e.createdAt)}</span>
-                        </Link>
-                      </li>
-                    ))}
-                  </ul>
-                )}
-              </Card>
+              {can("enquiries") && (
+                <Card>
+                  <CardHeader title="Latest enquiries" actions={<ViewAll to={`${ROOT}/enquiries`} />} />
+                  {enquiries.error ? (
+                    <ErrorState message={enquiries.error} onRetry={enquiries.reload} />
+                  ) : !enquiries.data ? (
+                    <SkeletonRows rows={4} />
+                  ) : enquiries.data.items.length === 0 ? (
+                    <p className="px-5 py-10 text-center text-sm text-muted">No enquiries yet. They appear here when someone uses the contact form.</p>
+                  ) : (
+                    <ul>
+                      {enquiries.data.items.map((e) => (
+                        <li key={e.id} className="border-b border-line last:border-0">
+                          <Link to={`${ROOT}/enquiries?open=${e.id}`} className="flex items-start gap-3 px-5 py-3.5 transition-colors hover:bg-paper/60">
+                            <span className={cn("mt-2 size-2 shrink-0 rounded-full", e.is_opened ? "bg-transparent" : "bg-accent")} aria-label={e.is_opened ? undefined : "Unread"} />
+                            <span className="min-w-0 flex-1">
+                              <Stack primary={e.name || e.email} secondary={e.message} />
+                            </span>
+                            <span className="shrink-0 text-xs text-muted">{timeAgo(e.createdAt)}</span>
+                          </Link>
+                        </li>
+                      ))}
+                    </ul>
+                  )}
+                </Card>
+              )}
             </div>
 
             <div className="flex flex-col gap-6">
               <Card>
                 <CardHeader title="Quick actions" />
                 <div className="grid grid-cols-2 gap-2 p-3">
-                  <QuickAction to={`${ROOT}/invoice`} icon={Receipt} label="Invoices" />
-                  <QuickAction to={`${ROOT}/quotation`} icon={FileSignature} label="Quotation" />
-                  <QuickAction to={`${ROOT}/blogs`} icon={FileText} label="Blogs" />
-                  <QuickAction to={`${ROOT}/banners`} icon={GalleryHorizontalEnd} label="Banners" />
+                  {can("projects") && <QuickAction to={`${ROOT}/works/new`} icon={FolderKanban} label="Add work" />}
+                  {can("blogs") && <QuickAction to={`${ROOT}/blogs`} icon={FileText} label="Blogs" />}
+                  {can("banners") && <QuickAction to={`${ROOT}/banners`} icon={GalleryHorizontalEnd} label="Banners" />}
+                  <QuickAction to={`${ROOT}/account`} icon={UserRound} label="My account" />
                 </div>
               </Card>
 
@@ -174,13 +184,12 @@ export default function Dash() {
                 <div className="divide-y divide-line">
                   {(
                     [
-                      ["Banners", s.banners, `${ROOT}/banners`, GalleryHorizontalEnd],
-                      ["Blogs", s.blogs, `${ROOT}/blogs`, FileText],
-                      ["Works", s.works, `${ROOT}/work`, Wrench],
-                      ["Projects", s.projects, `${ROOT}/project`, FolderKanban],
-                      ["Clients", s.clients, `${ROOT}/clients`, Handshake],
+                      ["Banners", s.banners, `${ROOT}/banners`, GalleryHorizontalEnd, "banners"],
+                      ["Blogs", s.blogs, `${ROOT}/blogs`, FileText, "blogs"],
+                      ["Our works", s.projects, `${ROOT}/works`, FolderKanban, "projects"],
+                      ["Clients", s.clients, `${ROOT}/works?tab=clients`, Handshake, "clients"],
                     ] as const
-                  ).map(([label, value, to, Icon]) => (
+                  ).filter(([, , , , page]) => can(page)).map(([label, value, to, Icon]) => (
                     <Link key={label} to={to} className="flex items-center gap-3 px-5 py-3 text-sm transition-colors hover:bg-paper/60">
                       <Icon aria-hidden className="size-4 text-muted" />
                       <span className="flex-1 text-muted-ink">{label}</span>
@@ -188,41 +197,14 @@ export default function Dash() {
                     </Link>
                   ))}
                   {user.role === "superadmin" && (
-                    <Link to={`${ROOT}/admin`} className="flex items-center gap-3 px-5 py-3 text-sm transition-colors hover:bg-paper/60">
+                    <Link to={`${ROOT}/account#team`} className="flex items-center gap-3 px-5 py-3 text-sm transition-colors hover:bg-paper/60">
                       <ShieldCheck aria-hidden className="size-4 text-muted" />
-                      <span className="flex-1 text-muted-ink">Admins</span>
+                      <span className="flex-1 text-muted-ink">My team</span>
                       <Badge tone="accent">{s.admins.superadmin} super</Badge>
                       <span className="font-display text-base font-semibold text-ink tabular-nums">{s.admins.total}</span>
                     </Link>
                   )}
                 </div>
-              </Card>
-
-              <Card>
-                <CardHeader title="Recent invoices" actions={<ViewAll to={`${ROOT}/invoice`} />} />
-                {invoices.error ? (
-                  <p className="px-5 py-8 text-center text-sm text-muted">{invoices.error}</p>
-                ) : !invoices.data ? (
-                  <SkeletonRows rows={3} />
-                ) : invoices.data.items.length === 0 ? (
-                  <p className="px-5 py-8 text-center text-sm text-muted">No invoices yet.</p>
-                ) : (
-                  <ul className="divide-y divide-line">
-                    {invoices.data.items.map((inv) => (
-                      <li key={inv.id}>
-                        <Link to={`${ROOT}/invoice/${inv.id}`} className="flex items-center gap-3 px-5 py-3 transition-colors hover:bg-paper/60">
-                          <span className="min-w-0 flex-1">
-                            <Stack primary={inv.invoiceNo} secondary={inv.clientName} />
-                          </span>
-                          <span className="flex flex-col items-end gap-1">
-                            <span className="text-sm font-medium text-ink tabular-nums">{formatMoney(inv.total)}</span>
-                            <StatusBadge status={inv.status} />
-                          </span>
-                        </Link>
-                      </li>
-                    ))}
-                  </ul>
-                )}
               </Card>
             </div>
           </div>

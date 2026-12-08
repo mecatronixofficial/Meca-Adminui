@@ -10,14 +10,14 @@ const MAX_HIGHLIGHTS = 4;
 const config: ResourceConfig<Banner> = {
   title: "Banners",
   noun: "banner",
-  description: "Highlights shown on the website's home page. Each banner needs its own position number.",
+  description: "Highlights on the website's home page: visitors open them from a small tab on the left edge and can step through them. Each banner needs its own position number.",
   listPath: "banner/get",
   createPath: "banner/add",
   updatePath: (row) => `banner/edit/${row.id}`,
   deletePath: (row) => `banner/delete/${row.id}`,
   label: (row) => row.name,
   emptyIcon: <GalleryHorizontalEnd aria-hidden />,
-  emptyHint: "Add a banner to show it in the Highlights section of the home page.",
+  emptyHint: "Add a banner and a Highlights tab appears on the left edge of the home page.",
   formSize: "xl",
   fields: [
     { name: "name", label: "Title", type: "text", required: true, maxLength: 100, placeholder: "e.g. Your business website in 4 weeks" },
